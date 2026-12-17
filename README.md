@@ -15,6 +15,11 @@ Edit the texts in `tools/i18n_*.py` (never the generated `Website/xx/index.html`
 python tools/build_site.py
 ```
 
+## Fonts and drawings
+
+- Archivo (variable font, latin subset) is self-hosted in `Website/assets/fonts/`, under the SIL Open Font License 1.1 (`Website/assets/fonts/OFL-Archivo.txt`). The wordmark in the logo images uses it too.
+- `Website/assets/chart-raw.svg` and `chart-clean.svg`, the depth lines behind the hero, draw an invented dental arch computed from a formula, not a patient scan. Regenerate them with `node tools/contours.mjs Website/assets`.
+
 ## Netlify
 
 Until the site is linked, deploys stay manual. To deploy from this repository (Netlify → the site → Site configuration → Build & deploy → Link repository): choose GitHub, authorize Netlify on `letitflow-tech` for this repository only, pick `website`, branch `main`, **build command empty, publish directory `Website`**. Check that a deploy preview shows the same pages as the live site before switching.

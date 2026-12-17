@@ -6,6 +6,7 @@ Run:  python build_site.py
 - generates one indexable page per other language: fr/, de/, es/, it/
 - writes sitemap.xml
 Edit texts in the i18n_*.py files, never directly in the generated xx/index.html pages.
+Files are written with LF line endings, also on Windows.
 """
 import json
 import re
@@ -39,7 +40,7 @@ def update_main_js():
     start = s.index("const i18n = {")
     end = s.index("\n};", start) + 3
     body = json.dumps({l: TEXTS[l] for l in LANGS}, ensure_ascii=False, indent=2)
-    p.write_text(s[:start] + "const i18n = " + body + ";" + s[end:], encoding="utf8")
+    p.write_text(s[:start] + "const i18n = " + body + ";" + s[end:], encoding="utf8", newline="\n")
 
 
 def apply_strings(html, d):
@@ -125,11 +126,11 @@ def localize_paths(h, lang):
 def build():
     en_path = SITE / "index.html"
     en = set_common(en_path.read_text(encoding="utf8"), "en")
-    en_path.write_text(en, encoding="utf8")
+    en_path.write_text(en, encoding="utf8", newline="\n")
     for lang in LANGS[1:]:
         page = localize_paths(set_common(en, lang), lang)
         (SITE / lang).mkdir(exist_ok=True)
-        (SITE / lang / "index.html").write_text(page, encoding="utf8")
+        (SITE / lang / "index.html").write_text(page, encoding="utf8", newline="\n")
 
 
 def write_sitemap():
@@ -142,7 +143,7 @@ def write_sitemap():
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-        + body + "</urlset>\n", encoding="utf8")
+        + body + "</urlset>\n", encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":
