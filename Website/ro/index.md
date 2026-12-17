@@ -1,6 +1,6 @@
 ---
-title: "Curățarea cu IA a scanărilor intraorale | Let It Flow Dental Tech"
-description: "Software cu IA pentru laboratoare de tehnică dentară. Scanările intraorale sosesc curățate, cu limita subgingivală deja trasată, gata de folosit în exocad lângă scanarea originală."
+title: "Limita de preparație cu IA, în exocad | Let It Flow"
+description: "Software cu IA pentru laboratoare de tehnică dentară. Curăță scanarea intraorală, trasează limita subgingivală, decupează bontul și deschide cazul în exocad."
 url: https://letitflow.tech/ro/
 language: ro
 ---
@@ -124,6 +124,10 @@ Sângele, saliva sau gingia pot acoperi limita în momentul scanării. Dintre er
 ### Cum pregătește Let It Flow o scanare pentru CAD?
 
 Programul se configurează o singură dată pentru fiecare laborator, citind setările proiectelor sale exocad. Pentru fiecare caz, îndepărtează resturile de pe bont, dă la o parte gingia, pune în evidență limita subgingivală și o trasează după setările laboratorului. Apoi decupează bontul exact ca laboratorul, umple retențiile, adaugă spațiul pentru ciment și deschide cazul în exocad pentru verificare.
+
+### Let It Flow detectează automat limita de preparație?
+
+Da. Pe fiecare dinte preparat din scanarea intraorală, Let It Flow găsește limita de preparație, numită și marginea preparației sau linie de finisare, chiar și atunci când se află sub gingie. Trasează limita și axul de inserție după setările laboratorului, decupează bontul mobil, blochează retențiile și adaugă spațiul pentru ciment. Apoi cazul se deschide în exocad DentalCAD pentru proiectarea coroanei, lângă scanarea originală.
 
 ### Unde vă puteți întâlni cu Let It Flow la IDS 2027?
 

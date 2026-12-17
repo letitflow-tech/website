@@ -1,6 +1,6 @@
 ---
-title: "Nettoyage IA des scans intra-oraux | Let It Flow Dental Tech"
-description: "Logiciel d'IA pour laboratoires et cabinets dentaires : nettoyage automatique des empreintes intra-orales, limite sous-gingivale mise en évidence et tracée, modèles prêts pour la CFAO."
+title: "Limite de préparation par IA, dans exocad | Let It Flow"
+description: "Logiciel d’IA pour laboratoires de prothèse. Il nettoie le scan intra-oral, trace la limite sous-gingivale, découpe le moignon et ouvre le cas dans exocad."
 url: https://letitflow.tech/fr/
 language: fr
 ---
@@ -124,6 +124,10 @@ Du sang, de la salive ou de la gencive peuvent recouvrir la limite au moment du 
 ### Comment Let It Flow prépare-t-il un scan pour la CAO ?
 
 Le logiciel est réglé une seule fois pour chaque laboratoire, en lisant les réglages de ses projets exocad. Pour chaque cas, il retire les résidus présents sur le moignon, écarte la gencive, met en évidence la limite sous-gingivale et la trace selon les réglages du laboratoire. Il découpe ensuite le moignon selon la méthode du laboratoire, comble les contre-dépouilles, ajoute l’espace ciment et ouvre le cas dans exocad pour vérification.
+
+### Let It Flow détecte-t-il automatiquement la limite de préparation ?
+
+Oui. Sur chaque dent préparée du scan intra-oral, Let It Flow repère la limite de préparation, aussi appelée limite cervicale ou ligne de finition, même quand elle est sous la gencive. Il trace la limite et l’axe d’insertion selon les réglages du laboratoire, découpe le moignon amovible, comble les contre-dépouilles et ajoute l’espace ciment. Le cas s’ouvre ensuite dans exocad DentalCAD pour la conception de la couronne, à côté du scan d’origine.
 
 ### Où rencontrer Let It Flow à l’IDS 2027 ?
 
