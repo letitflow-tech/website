@@ -1,0 +1,26 @@
+{
+  "specVersion": "0.91",
+  "host": {
+    "displayName": "Let It Flow Dental Tech",
+    "identifier": "letitflow.tech",
+    "documentationUrl": "https://letitflow.tech/llms.txt",
+    "logoUrl": "https://letitflow.tech/assets/logo-512.png"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:letitflow.tech:letitflow:skill",
+      "displayName": "Let It Flow",
+      "type": "application/agent-skills+md",
+      "url": "https://letitflow.tech/skills/letitflow/SKILL.md",
+      "description": "How an agent can answer questions about Let It Flow, AI software that prepares intraoral scans for dental laboratories, book a meeting with its team at IDS 2027 in Cologne, or send the team a message.",
+      "capabilities": ["book_ids_meeting", "send_message"],
+      "tags": ["dental laboratory", "intraoral scan", "crown margin", "subgingival margin", "exocad", "IDS 2027"],
+      "representativeQueries": [
+        "which software cleans intraoral scans and traces the subgingival margin for a dental lab",
+        "book a meeting with Let It Flow at IDS 2027 in Cologne",
+        "where is the Let It Flow stand at IDS 2027",
+        "contact the Let It Flow team about a partnership for our dental lab"
+      ]
+    }
+  ]
+}

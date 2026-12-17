@@ -7,8 +7,9 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/"/>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -18,8 +19,9 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/"/>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -29,8 +31,9 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/"/>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -40,8 +43,9 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/"/>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -51,18 +55,31 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/"/>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/"/>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://letitflow.tech/mentions-legales.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://letitflow.tech/confidentialite.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.2</priority>
   </url>
 </urlset>
