@@ -48,6 +48,42 @@
   --line:   rgba(0, 25, 91, 0.16);
   --pad-x:  clamp(20px, 5.5vw, 80px);
   --font:   Archivo, 'Archivo Fallback', 'Arial Narrow', Arial, sans-serif;
+
+  /* States: an error said to the visitor, a confirmation (its check mark takes the same color) */
+  --state-error:   #b3261e;
+  --state-success: #047857;
+
+  /* Drawings: the same thing has the same color in the section drawings, the small icons and the 3D viewer.
+     Removed and added are never told apart by color alone: their lines are dashed and a word names them. */
+  --draw-removed:       #db211f;                 /* removed line, dashed; debris */
+  --draw-removed-text:  #c81e1b;                 /* the "removed" label, darker for contrast on white */
+  --draw-removed-fill:  rgba(219, 33, 31, 0.2);
+  --draw-debris-fill:   rgba(219, 33, 31, 0.14);
+  --draw-added:         #13864a;                 /* added line, dashed, and its label */
+  --draw-added-fill:    rgba(22, 150, 80, 0.28);
+  --draw-added-solid:   #b9e5c9;
+  --draw-undercut:      rgba(22, 150, 80, 0.5);
+  --draw-margin:        var(--blue);             /* margin and cement gap */
+  --draw-scan:          #e7ecf5;                 /* raw scan */
+  --draw-gum:           #f6d6dc;
+  --draw-tooth:         #fffaf0;
+  --draw-root:          #d8c7a6;
+  --draw-crown:         #d7e6fb;
+  --draw-ghost-fill:    #eef1f7;                 /* the shape before the change */
+  --draw-ghost-line:    #9aa6bf;
+  --draw-kept:          #ccced4;                 /* slider legend: kept, and the light end of the cut gradient */
+  --draw-cut-light:     #fab8ad;
+
+  /* Logo: three waves, the name and DENTAL TECH */
+  --logo-wave-1: #5fc7fe;
+  --logo-wave-2: #1f8ae6;
+  --logo-wave-3: #0a327d;
+  --logo-text:   #0d3f96;
+  --logo-sub:    #6b7890;
+
+  /* Booking calendar */
+  --day-open:     #eaf3fe;
+  --day-disabled: #646d89;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -139,17 +175,18 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   font-weight: 800;
   font-stretch: 75%;
   letter-spacing: -0.01em;
-  fill: #0d3f96;
+  fill: var(--logo-text);
 }
 .lif-sub {
   font-family: var(--font);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 3.4px;
-  fill: #6b7890;
+  fill: var(--logo-sub);
 }
 /* the logo's waves keep their slow swell */
 .lif-wave { transform-box: fill-box; transform-origin: center; }
+.logo-wave-1 { fill: var(--logo-wave-1); } .logo-wave-2 { fill: var(--logo-wave-2); } .logo-wave-3 { fill: var(--logo-wave-3); }
 .lif-wave-1 { animation: lifSwell 3.6s ease-in-out infinite; }
 .lif-wave-2 { animation: lifSwell 4.7s ease-in-out infinite -0.6s; }
 .lif-wave-3 { animation: lifSwell 5.9s ease-in-out infinite -1.2s; }
@@ -293,8 +330,8 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .cmp-legend { display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; margin-top: 20px; font-size: 15px; color: var(--ink); }
 .lg { display: inline-flex; align-items: center; gap: 8px; }
 .lg-swatch { flex: none; width: 18px; height: 12px; }
-.lg-kept { background: #ccced4; }
-.lg-cut { width: 120px; background: linear-gradient(90deg, #fab8ad, #db211f); }
+.lg-kept { background: var(--draw-kept); }
+.lg-cut { width: 120px; background: linear-gradient(90deg, var(--draw-cut-light), var(--draw-removed)); }
 
 .gains {
   list-style: none;
@@ -337,38 +374,38 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .sec-lbl { position: absolute; transform: translateY(-50%); padding: 0.07em 0.36em; background: var(--white); border-radius: 2px; font-size: 14px; font-size: clamp(9px, 2.84cqi, 14px); font-weight: 700; line-height: 1.2; color: var(--navy); white-space: nowrap; }
 .sec-lbl[data-i18n="hiw-l-gumline"] { white-space: pre; }
 @container (max-width: 320px) { .sec-lbl { white-space: pre; } }   /* line breaks written in the text (\n) apply here only */
-.sec-lbl--rm { color: #c81e1b; } .sec-lbl--add { color: #13864a; } .sec-lbl--gap { color: var(--blue); }
+.sec-lbl--rm { color: var(--draw-removed-text); } .sec-lbl--add { color: var(--draw-added); } .sec-lbl--gap { color: var(--draw-margin); }
 .sec-art { width: 100%; height: auto; display: block; overflow: hidden; }
 .sec-art path { stroke-linecap: round; stroke-linejoin: round; }
-.sec-art .sx-gum { fill: #f6d6dc; stroke: none; }
-.sec-art .sx-tooth { fill: #fffaf0; stroke: none; }
-.sec-art .sx-root { fill: none; stroke: #d8c7a6; stroke-width: 1.4; }
-.sec-art .sx-scan { fill: #e7ecf5; stroke: none; }
+.sec-art .sx-gum { fill: var(--draw-gum); stroke: none; }
+.sec-art .sx-tooth { fill: var(--draw-tooth); stroke: none; }
+.sec-art .sx-root { fill: none; stroke: var(--draw-root); stroke-width: 1.4; }
+.sec-art .sx-scan { fill: var(--draw-scan); stroke: none; }
 .sec-art .sx-surf { fill: none; stroke: var(--navy); stroke-width: 2.6; }
-.sec-art .sx-crown { fill: #d7e6fb; stroke: var(--blue); stroke-width: 2; }
-.sec-art .sx-gapband { fill: var(--blue); stroke: none; }
-.sec-art .sx-gap { fill: none; stroke: var(--blue); stroke-width: 3; }
-.sec-art .sx-rm-fill { fill: rgba(219, 33, 31, 0.2); stroke: none; }
-.sec-art .sx-rm-line { fill: none; stroke: #db211f; stroke-width: 2.6; stroke-dasharray: 7 5; }
-.sec-art .sx-add-fill { fill: rgba(22, 150, 80, 0.28); stroke: none; }
-.sec-art .sx-uz { fill: none; stroke: rgba(22, 150, 80, 0.5); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
-.sec-art .sx-add-fill-solid { fill: #b9e5c9; stroke: none; }
-.sec-art .sx-add-line, .sec-art .sx-add-line-c { fill: none; stroke: #13864a; stroke-width: 2.6; stroke-dasharray: 7 5; }
-.sec-art .sx-ghost-fill { fill: #eef1f7; stroke: none; }
-.sec-art .sx-ghost-line { fill: none; stroke: #9aa6bf; stroke-width: 1.6; stroke-dasharray: 5 5; }
+.sec-art .sx-crown { fill: var(--draw-crown); stroke: var(--draw-margin); stroke-width: 2; }
+.sec-art .sx-gapband { fill: var(--draw-margin); stroke: none; }
+.sec-art .sx-gap { fill: none; stroke: var(--draw-margin); stroke-width: 3; }
+.sec-art .sx-rm-fill { fill: var(--draw-removed-fill); stroke: none; }
+.sec-art .sx-rm-line { fill: none; stroke: var(--draw-removed); stroke-width: 2.6; stroke-dasharray: 7 5; }
+.sec-art .sx-add-fill { fill: var(--draw-added-fill); stroke: none; }
+.sec-art .sx-uz { fill: none; stroke: var(--draw-undercut); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+.sec-art .sx-add-fill-solid { fill: var(--draw-added-solid); stroke: none; }
+.sec-art .sx-add-line, .sec-art .sx-add-line-c { fill: none; stroke: var(--draw-added); stroke-width: 2.6; stroke-dasharray: 7 5; }
+.sec-art .sx-ghost-fill { fill: var(--draw-ghost-fill); stroke: none; }
+.sec-art .sx-ghost-line { fill: none; stroke: var(--draw-ghost-line); stroke-width: 1.6; stroke-dasharray: 5 5; }
 .sec-art .sx-lead { fill: none; stroke: var(--ink-3); stroke-width: 1.2; }
-.sec-art .sx-dot { fill: var(--blue); stroke: #fff; stroke-width: 2.5; }
+.sec-art .sx-dot { fill: var(--draw-margin); stroke: var(--white); stroke-width: 2.5; }
 .sec-art .sx-loupe { fill: none; stroke: var(--navy); stroke-width: 2; }
-.sec-art .sx-loupe-bg { fill: #fff; }
+.sec-art .sx-loupe-bg { fill: var(--white); }
 .sec-art .sx-focus { fill: none; stroke: var(--navy); stroke-width: 1.5; }
 .sec-art .sx-mag { fill: var(--ink-3); font: 700 20px Archivo, sans-serif; }
 .sec-art .sx-axis { fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-dasharray: 8 6; }
 .sec-art .sx-axis-solid { fill: none; stroke: var(--navy); stroke-width: 2.4; }
 .sec-art .sx-axis-head { fill: var(--navy); stroke: none; }
-.sec-art .sx-seal { stroke: #f6d6dc; stroke-width: 1.4; stroke-linejoin: round; }
-.sec-art .sx-lead-halo { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; }
+.sec-art .sx-seal { stroke: var(--draw-gum); stroke-width: 1.4; stroke-linejoin: round; }
+.sec-art .sx-lead-halo { fill: none; stroke: var(--white); stroke-width: 5; stroke-linecap: round; }
 .sec-art .sx-pointer { stroke: var(--navy); stroke-width: 1.4; }
-.sec-art .sx-pin { fill: var(--navy); stroke: #fff; stroke-width: 1.5; }
+.sec-art .sx-pin { fill: var(--navy); stroke: var(--white); stroke-width: 1.5; }
 .wf-fig.will-draw .sec-art > g > .sx-surf { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
 .wf-fig.will-draw.is-drawn .sec-art > g > .sx-surf { animation: sx-draw 1.4s cubic-bezier(0.3, 0.6, 0.2, 1) forwards; }
 @keyframes sx-draw { to { stroke-dashoffset: 0; } }
@@ -479,7 +516,7 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   padding: 22px 28px 18px; border-bottom: 1px solid var(--line);
 }
 .booking-head h3 { font-size: 22px; font-weight: 800; font-stretch: 75%; }
-.booking-confirm-badge { font-size: 14px; font-weight: 600; color: #047857; }
+.booking-confirm-badge { font-size: 14px; font-weight: 600; color: var(--state-success); }
 .booking-body { display: grid; grid-template-columns: 1fr 1fr; }
 .booking-cal { padding: 24px; border-right: 1px solid var(--line); }
 .cal-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
@@ -497,10 +534,10 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   border: 1.5px solid transparent; border-radius: 3px;
   font-size: 15px; color: var(--ink-2); cursor: pointer;
 }
-.cal-day--available { color: var(--ink); font-weight: 700; background: #eaf3fe; }
+.cal-day--available { color: var(--ink); font-weight: 700; background: var(--day-open); }
 .cal-day--available:hover { border-color: var(--navy); }
 .cal-day--selected { background: var(--navy) !important; color: var(--on-navy) !important; border-color: var(--navy) !important; }
-.cal-day--disabled { color: #646d89; cursor: not-allowed; }
+.cal-day--disabled { color: var(--day-disabled); cursor: not-allowed; }
 .cal-day--empty { cursor: default; }
 .booking-slots { display: flex; flex-direction: column; gap: 14px; padding: 24px; }
 .slots-title { font-size: 15px; font-weight: 600; color: var(--ink-2); }
@@ -645,15 +682,15 @@ body.has-dock { padding-bottom: 84px; }
 .dock-panel-art { float: right; width: 128px; margin: -6px -4px 8px 20px; }
 .art{width:100%;height:auto;display:block;overflow:visible}
 .art .a-gum{fill:none;stroke:var(--ink-3,#55658c);stroke-width:1.2}
-.art .a-tooth{fill:#fff;stroke:var(--navy,#00195b);stroke-width:1.4}
-.art .a-prep{fill:#fff;stroke:var(--navy,#00195b);stroke-width:1.4}
+.art .a-tooth{fill:var(--white);stroke:var(--navy,#00195b);stroke-width:1.4}
+.art .a-prep{fill:var(--white);stroke:var(--navy,#00195b);stroke-width:1.4}
 .art .a-margin,.art .a-margin-line{fill:none;stroke:var(--sky,#5fc7fe);stroke-width:2.4}
-.art .a-debris{fill:rgba(219,33,31,.14);stroke:#db211f;stroke-width:1.3}
+.art .a-debris{fill:var(--draw-debris-fill);stroke:var(--draw-removed);stroke-width:1.3}
 .art .a-gone{fill:none;stroke-dasharray:3 3;opacity:.55}
 .art .a-wand rect{fill:var(--mist,#f3f6fb);stroke:var(--navy,#00195b);stroke-width:1.5}
 .art .a-ray{stroke:var(--sky,#5fc7fe);stroke-width:1.6;stroke-linecap:round}
-.art .a-prep-side{fill:#fff;stroke:var(--navy,#00195b);stroke-width:1.5}
-.art .a-crown{fill:#fff;stroke:var(--blue,#0163d5);stroke-width:1.6}
+.art .a-prep-side{fill:var(--white);stroke:var(--navy,#00195b);stroke-width:1.5}
+.art .a-crown{fill:var(--white);stroke:var(--blue,#0163d5);stroke-width:1.6}
 .art .a-fit{stroke:var(--blue,#0163d5);stroke-width:1.2;stroke-dasharray:2 3}
 .dock-title { max-width: 14em; font-size: 28px; line-height: 1.05; font-weight: 800; font-stretch: 75%; color: var(--navy); }
 .dock-panel p { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
@@ -729,7 +766,7 @@ a.dock-tab { text-decoration: none; }
 .contact-form .dock-actions { margin-top: 0; }
 .dock-panel .contact-note { margin-top: 0; font-size: 14px; color: var(--ink-3); }
 .dock-panel .contact-status { margin-top: 0; font-size: 15px; font-weight: 600; color: var(--navy); }
-.dock-panel .contact-status.is-error { color: #b3261e; }
+.dock-panel .contact-status.is-error { color: var(--state-error); }
 .cf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .dock-panel .contact-alt { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
 .contact-alt a { color: var(--blue); font-weight: 600; }
