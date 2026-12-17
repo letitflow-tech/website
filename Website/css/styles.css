@@ -681,3 +681,49 @@ a.dock-tab { text-decoration: none; }
 .dock-mini:hover { background: var(--mist); }
 .dock-mini:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .dock, .dock.is-folded, .dock-mini, .dock-mini.is-on { transition: none; } }
+/* Hero: the whole first screen, bigger buttons */
+.hero { min-height: calc(100svh - 72px); display: flex; align-items: center; }
+.hero-inner { width: 100%; }
+.hero-content { padding: clamp(48px, 8vh, 110px) 0; }
+.hero-title { font-size: clamp(50px, 7.8vw, 116px); text-wrap: balance; }
+.hero-actions { gap: 16px; margin-top: clamp(36px, 6vh, 60px); }
+.hero .btn-lg { min-height: 66px; padding: 0 36px; font-size: 21px; border-width: 2px; }
+.hero-ids { margin-top: 26px; font-size: 17px; }
+@media (max-width: 760px) {
+  .hero { min-height: calc(100svh - 64px); }
+  .hero .btn-lg { min-height: 60px; padding: 0 24px; font-size: 19px; flex: 1 1 100%; }
+}
+/* Dock: Contact us, a message form */
+.dock-panel--contact { max-height: calc(100svh - 110px); overflow-y: auto; }
+.contact-form { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; }
+.contact-form .bform-field { min-width: 0; }
+.contact-form textarea {
+  min-height: 108px; padding: 12px 14px; resize: vertical;
+  border: 1.5px solid var(--line); border-radius: 3px; background: var(--white);
+  font-family: inherit; font-size: 16px; line-height: 1.45; color: var(--ink);
+}
+.contact-form textarea:hover { border-color: rgba(0, 25, 91, 0.4); }
+.contact-form textarea:focus { border-color: var(--navy); outline: none; box-shadow: 0 0 0 3px rgba(1, 99, 213, 0.25); }
+.contact-form .dock-actions { margin-top: 0; }
+.dock-panel .contact-note { margin-top: 0; font-size: 14px; color: var(--ink-3); }
+.dock-panel .contact-status { margin-top: 0; font-size: 15px; font-weight: 600; color: var(--navy); }
+.dock-panel .contact-status.is-error { color: #b3261e; }
+.cf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.dock-panel .contact-alt { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
+.contact-alt a { color: var(--blue); font-weight: 600; }
+.contact-copy { margin-left: 6px; min-height: 36px; padding: 0 12px; border: 1.5px solid var(--navy); border-radius: 3px;
+  background: transparent; color: var(--navy); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.contact-copy:hover { background: var(--navy); color: var(--on-navy); }
+/* Hero v3: a wide title over the full width, lines zoomed in and kept faint enough for full contrast */
+.hero-content { max-width: none; padding: clamp(36px, 6vh, 84px) 0; }
+.hero-title { font-size: clamp(54px, min(8.9vw, 13.4vh), 142px); line-height: 1.0; font-stretch: 84%; letter-spacing: -0.01em; text-wrap: balance; }
+.hero-chart { left: 0; width: 100%; opacity: 0.3;
+  -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.6) 45%, #000 85%); mask-image: linear-gradient(90deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.6) 45%, #000 85%);
+  animation-name: hero-swell-big-in; }
+.hero-chart img { object-position: 60% 45%; transform: scale(1.55); transform-origin: 62% 50%; animation-name: hero-swell-big; }
+@keyframes hero-swell-big-in { from { opacity: 0; } to { opacity: 0.3; } }
+@keyframes hero-swell-big { from { transform: translateX(0) scale(1.55); } to { transform: translateX(-3%) scale(1.55); } }
+.hero-ids { max-width: none; }
+html[lang="de"] .hero-title { font-size: clamp(46px, min(7.6vw, 10.8vh), 124px); }   /* the German title runs to five lines */
+@media (max-width: 900px) { .hero-chart { display: block; opacity: 0.22; } .hero-chart img { object-position: 70% 50%; transform: scale(1.9); animation: none; } }
+.hero-content { padding-bottom: clamp(84px, 12vh, 128px); }   /* keeps the IDS line clear of the dock */

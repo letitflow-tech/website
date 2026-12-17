@@ -1,0 +1,6 @@
+# Static site in Website/, no build step. The contact form posts to a function in netlify/functions.
+[build]
+  publish = "Website"
+
+[functions]
+  directory = "netlify/functions"
