@@ -40,15 +40,15 @@ La línea de terminación es lo primero que debe revisarse, y es ahí donde act�
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
-**0,5 mm** bajo la encía, el escaneo empieza a perder precisión en el margen.
+**0,5 mm** bajo la encía es la profundidad más allá de la cual, sin hilo de retracción, dos escáneres intraorales perdían precisión en el margen.
 
 Bajo la encía, el escaneo puede ser inexacto justo en la línea de terminación. Let It Flow resalta ese margen subgingival, y cada caso se entrega con el escaneo original intacto, para que el técnico vea lo que el escáner registró realmente antes de diseñar.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), estudio de laboratorio
 
-**1.777** dentistas de EE. UU. encuestados sitúan el mal ajuste en el margen en el primer puesto de los motivos para rehacer coronas.
+**1.777** dentistas de EE. UU. respondieron a la encuesta. De media, situaron el mal ajuste en el margen en el primer puesto de los motivos para rehacer coronas.
 
-Let It Flow trata primero el margen. Al abrir el caso, el técnico encuentra el margen subgingival ya resaltado y trazado, lo que mejora el ajuste de la corona.
+Let It Flow trata primero el margen. Al abrir el caso, el técnico encuentra el margen subgingival ya resaltado y trazado.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), encuesta
 
@@ -119,7 +119,7 @@ La beta abre el 15 de junio de 2027. Cada producto se ofrecerá con suscripción
 
 ### ¿Por qué cuesta leer la línea de terminación en un escaneo intraoral?
 
-La sangre, la saliva o la encía pueden cubrir la línea de terminación en el momento del escaneo. De los errores hallados en 1.157 impresiones, el 55 % fueron errores críticos en la línea de terminación, y el más frecuente fue la encía que cubría la línea (Rau et al., JADA, 2017). Un estudio de laboratorio muestra además que el escaneo empieza a perder precisión en el margen a 0,5 mm bajo la encía (Son, Son y Lee, Scientific Reports, 2022).
+La sangre, la saliva o la encía pueden cubrir la línea de terminación en el momento del escaneo. De los errores hallados en 1.157 impresiones, el 55 % fueron errores críticos en la línea de terminación, y el más frecuente fue la encía que cubría la línea (Rau et al., JADA, 2017). Un estudio de laboratorio muestra además que, sin hilo de retracción, dos escáneres intraorales perdían precisión en el margen a más de 0,5 mm bajo la encía (Son, Son y Lee, Scientific Reports, 2022).
 
 ### ¿Cómo prepara Let It Flow un escaneo para el CAD?
 

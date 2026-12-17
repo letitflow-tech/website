@@ -40,15 +40,15 @@ The finish line is the first place to look, and it is where Let It Flow works. O
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
-**0.5 mm** below the gingiva, the scan starts to lose accuracy at the margin.
+**0.5 mm** below the gingiva is the depth past which, without a retraction cord, two intraoral scanners lost accuracy at the margin.
 
 Below the gingiva, the scan can be inaccurate precisely at the margin. Let It Flow highlights this subgingival margin, and every case comes with the untouched original scan, so that the technician sees what the scanner really recorded before designing.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), laboratory study
 
-**1,777** US dentists surveyed put poor fit at the margin at the top of the reasons crowns are remade.
+**1,777** US dentists answered the survey. On average, they ranked poor fit at the margin first among the reasons crowns are remade.
 
-Let It Flow handles the margin first. When the technician opens the case, the subgingival margin is already highlighted and traced, which improves the fit of the crown.
+Let It Flow handles the margin first. When the technician opens the case, the subgingival margin is already highlighted and traced.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), survey
 
@@ -119,7 +119,7 @@ The beta opens on June 15, 2027. Each product will be sold as a monthly or yearl
 
 ### Why is the margin hard to read on an intraoral scan?
 
-Blood, saliva or gingiva can cover the margin when the scan is taken. Of the errors found on 1,157 impressions, 55% were critical errors at the finish line, and the most common was gingiva covering the line (Rau et al., JADA, 2017). A laboratory study also found that the scan starts to lose accuracy at the margin 0.5 mm below the gingiva (Son, Son and Lee, Scientific Reports, 2022).
+Blood, saliva or gingiva can cover the margin when the scan is taken. Of the errors found on 1,157 impressions, 55% were critical errors at the finish line, and the most common was gingiva covering the line (Rau et al., JADA, 2017). A laboratory study also found that, without a retraction cord, two intraoral scanners lost accuracy at the margin deeper than 0.5 mm below the gingiva (Son, Son and Lee, Scientific Reports, 2022).
 
 ### How does Let It Flow prepare a scan for CAD?
 

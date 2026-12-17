@@ -40,15 +40,15 @@ La linea di finitura è il primo punto da controllare, ed è lì che interviene 
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
-**0,5 mm** sotto la gengiva, la scansione inizia a perdere precisione al margine.
+**0,5 mm** sotto la gengiva è la profondità oltre la quale, senza filo retrattore, due scanner intraorali perdevano precisione al margine.
 
 Sotto la gengiva, la scansione può essere imprecisa proprio sulla linea di finitura. Let It Flow evidenzia questo margine sottogengivale, e ogni caso viene consegnato con la scansione originale intatta, perché l’odontotecnico veda ciò che lo scanner ha realmente acquisito prima della progettazione.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), studio di laboratorio
 
-**1.777** dentisti statunitensi intervistati mettono il cattivo adattamento al margine in cima ai motivi di rifacimento delle corone.
+**1.777** dentisti statunitensi hanno risposto al sondaggio. In media, hanno messo il cattivo adattamento al margine al primo posto tra i motivi di rifacimento delle corone.
 
-Let It Flow tratta per primo il margine. All’apertura del caso, l’odontotecnico trova il margine sottogengivale già evidenziato e tracciato, il che migliora l’adattamento della corona.
+Let It Flow tratta per primo il margine. All’apertura del caso, l’odontotecnico trova il margine sottogengivale già evidenziato e tracciato.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), sondaggio
 
@@ -119,7 +119,7 @@ La beta apre il 15 giugno 2027. Ogni prodotto sarà offerto in abbonamento mensi
 
 ### Perché il margine è difficile da leggere su una scansione intraorale?
 
-Sangue, saliva o gengiva possono coprire il margine al momento della scansione. Degli errori rilevati su 1.157 impronte, il 55% erano errori critici sulla linea di finitura, e il più frequente era la gengiva che copriva la linea (Rau et al., JADA, 2017). Uno studio di laboratorio mostra inoltre che la scansione inizia a perdere precisione al margine già 0,5 mm sotto la gengiva (Son, Son e Lee, Scientific Reports, 2022).
+Sangue, saliva o gengiva possono coprire il margine al momento della scansione. Degli errori rilevati su 1.157 impronte, il 55% erano errori critici sulla linea di finitura, e il più frequente era la gengiva che copriva la linea (Rau et al., JADA, 2017). Uno studio di laboratorio mostra inoltre che, senza filo retrattore, due scanner intraorali perdevano precisione al margine oltre 0,5 mm sotto la gengiva (Son, Son e Lee, Scientific Reports, 2022).
 
 ### Come prepara Let It Flow una scansione per il CAD?
 

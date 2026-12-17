@@ -40,15 +40,15 @@ La limite est l’endroit où il faut regarder en premier, et c’est là qu’i
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
-**0,5 mm** sous la gencive, le scan commence à perdre en précision à la limite.
+**0,5 mm** sous la gencive, c’est la profondeur au-delà de laquelle, sans fil de rétraction, deux scanners intra-oraux perdaient en précision à la limite.
 
 Sous la gencive, le scan peut être inexact précisément à la limite. Let It Flow met en évidence cette limite sous-gingivale, et chaque cas est livré avec le scan d’origine intact, afin que le prothésiste voie ce que le scanner a réellement enregistré avant la conception.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), étude en laboratoire
 
-**1 777** dentistes américains interrogés placent le défaut d’adaptation à la limite en tête des causes de refabrication des couronnes.
+**1 777** dentistes américains ont répondu à l’enquête. En moyenne, ils ont placé le défaut d’adaptation à la limite en premier parmi les causes de refabrication des couronnes.
 
-Let It Flow traite la limite en premier. À l’ouverture du dossier, le prothésiste trouve la limite sous-gingivale déjà mise en évidence et tracée, ce qui améliore l’adaptation de la couronne.
+Let It Flow traite la limite en premier. À l’ouverture du dossier, le prothésiste trouve la limite sous-gingivale déjà mise en évidence et tracée.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), enquête
 
@@ -119,7 +119,7 @@ La bêta ouvre le 15 juin 2027. Chaque produit sera proposé en abonnement mensu
 
 ### Pourquoi la limite est-elle difficile à lire sur un scan intra-oral ?
 
-Du sang, de la salive ou de la gencive peuvent recouvrir la limite au moment du scan. Parmi les erreurs relevées sur 1 157 empreintes, 55 % étaient des erreurs critiques à la limite, et la plus fréquente était la présence de gencive sur la limite (Rau et al., JADA, 2017). Une étude en laboratoire montre aussi que le scan commence à perdre en précision à la limite dès 0,5 mm sous la gencive (Son, Son et Lee, Scientific Reports, 2022).
+Du sang, de la salive ou de la gencive peuvent recouvrir la limite au moment du scan. Parmi les erreurs relevées sur 1 157 empreintes, 55 % étaient des erreurs critiques à la limite, et la plus fréquente était la présence de gencive sur la limite (Rau et al., JADA, 2017). Une étude en laboratoire montre aussi que, sans fil de rétraction, deux scanners intra-oraux perdaient en précision à la limite au-delà de 0,5 mm sous la gencive (Son, Son et Lee, Scientific Reports, 2022).
 
 ### Comment Let It Flow prépare-t-il un scan pour la CAO ?
 

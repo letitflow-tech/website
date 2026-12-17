@@ -40,15 +40,15 @@ Limita este primul loc care trebuie verificat, iar acolo intervine Let It Flow. 
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
-**0,5 mm** sub gingie, scanarea începe să piardă din precizie la limită.
+**0,5 mm** sub gingie este adâncimea dincolo de care, fără fir de retracție, două scannere intraorale pierdeau din precizie la limită.
 
 Sub gingie, scanarea poate fi imprecisă exact la limită. Let It Flow pune în evidență această limită subgingivală, iar fiecare caz este livrat împreună cu scanarea originală neatinsă, pentru ca tehnicianul să vadă ce a înregistrat de fapt scannerul înainte de proiectare.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), studiu de laborator
 
-**1.777** medici dentiști din SUA chestionați pun adaptarea proastă la limită pe primul loc între motivele de refacere a coroanelor.
+**1.777** medici dentiști din SUA au răspuns la sondaj. În medie, au pus adaptarea deficitară la limită pe primul loc între motivele de refacere a coroanelor.
 
-Let It Flow tratează mai întâi limita. La deschiderea cazului, tehnicianul găsește limita subgingivală deja pusă în evidență și trasată, ceea ce îmbunătățește adaptarea coroanei.
+Let It Flow tratează mai întâi limita. La deschiderea cazului, tehnicianul găsește limita subgingivală deja pusă în evidență și trasată.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), sondaj
 
@@ -119,7 +119,7 @@ Versiunea beta se deschide pe 15 iunie 2027. Fiecare produs va fi vândut ca abo
 
 ### De ce este greu de citit limita pe o scanare intraorală?
 
-Sângele, saliva sau gingia pot acoperi limita în momentul scanării. Dintre erorile găsite pe 1.157 de amprente, 55% au fost erori critice la limita preparației, iar cea mai frecventă a fost gingia care acoperea limita (Rau et al., JADA, 2017). Un studiu de laborator arată, de asemenea, că scanarea începe să piardă din precizie la limită la 0,5 mm sub gingie (Son, Son și Lee, Scientific Reports, 2022).
+Sângele, saliva sau gingia pot acoperi limita în momentul scanării. Dintre erorile găsite pe 1.157 de amprente, 55% au fost erori critice la limita preparației, iar cea mai frecventă a fost gingia care acoperea limita (Rau et al., JADA, 2017). Un studiu de laborator arată, de asemenea, că, fără fir de retracție, două scannere intraorale pierdeau din precizie la limită la peste 0,5 mm sub gingie (Son, Son și Lee, Scientific Reports, 2022).
 
 ### Cum pregătește Let It Flow o scanare pentru CAD?
 

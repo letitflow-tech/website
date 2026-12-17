@@ -40,15 +40,15 @@ Die Präparationsgrenze ist die Stelle, die zuerst geprüft werden muss, und gen
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
-**0,5 mm** unter dem Zahnfleisch beginnt der Scan an der Präparationsgrenze an Genauigkeit zu verlieren.
+**0,5 mm** unter dem Zahnfleisch ist die Tiefe, über die hinaus zwei Intraoralscanner ohne Retraktionsfaden an der Präparationsgrenze an Genauigkeit verloren.
 
 Unter dem Zahnfleisch kann der Scan gerade an der Präparationsgrenze ungenau sein. Let It Flow hebt diese subgingivale Grenze hervor, und jeder Fall wird mit dem unveränderten Originalscan geliefert, damit der Techniker vor der Konstruktion sieht, was der Scanner tatsächlich erfasst hat.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), Laborstudie
 
-**1.777** befragte US-Zahnärzte setzen die mangelhafte Passung am Rand an die Spitze der Gründe, warum Kronen neu angefertigt werden.
+**1.777** US-Zahnärzte haben an der Umfrage teilgenommen. Im Durchschnitt setzten sie die mangelhafte Passung am Rand an die erste Stelle der Gründe, warum Kronen neu angefertigt werden.
 
-Let It Flow bearbeitet zuerst die Präparationsgrenze. Beim Öffnen des Falls findet der Techniker die subgingivale Grenze bereits hervorgehoben und eingezeichnet, was die Passung der Krone verbessert.
+Let It Flow bearbeitet zuerst die Präparationsgrenze. Beim Öffnen des Falls findet der Techniker die subgingivale Grenze bereits hervorgehoben und eingezeichnet.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), Umfrage
 
@@ -119,7 +119,7 @@ Die Beta startet am 15. Juni 2027. Jedes Produkt wird als Monats- oder Jahresabo
 
 ### Warum ist die Präparationsgrenze auf einem Intraoralscan schwer zu erkennen?
 
-Blut, Speichel oder Zahnfleisch können die Präparationsgrenze beim Scannen verdecken. Von den Fehlern, die an 1.157 Abformungen gefunden wurden, waren 55 % kritische Fehler an der Präparationsgrenze. Am häufigsten verdeckte Zahnfleisch die Grenze (Rau et al., JADA, 2017). Eine Laborstudie zeigt außerdem, dass der Scan 0,5 mm unter dem Zahnfleisch an der Präparationsgrenze an Genauigkeit zu verlieren beginnt (Son, Son und Lee, Scientific Reports, 2022).
+Blut, Speichel oder Zahnfleisch können die Präparationsgrenze beim Scannen verdecken. Von den Fehlern, die an 1.157 Abformungen gefunden wurden, waren 55 % kritische Fehler an der Präparationsgrenze. Am häufigsten verdeckte Zahnfleisch die Grenze (Rau et al., JADA, 2017). Eine Laborstudie zeigt außerdem, dass zwei Intraoralscanner ohne Retraktionsfaden an der Präparationsgrenze an Genauigkeit verloren, sobald diese mehr als 0,5 mm unter dem Zahnfleisch lag (Son, Son und Lee, Scientific Reports, 2022).
 
 ### Wie bereitet Let It Flow einen Scan für die CAD-Konstruktion vor?
 
