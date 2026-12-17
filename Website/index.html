@@ -48,7 +48,7 @@
     "image": "https://letitflow.tech/assets/og-image.jpg",
     "description": "AI software that prepares and analyses digital dental impressions for dental labs and clinics.",
     "foundingDate": "2026-07-01",
-    "email": "contact@letitflow.tech",
+    "email": "support@letitflow.tech",
     "taxID": "107 342 354 00019",
     "address": {
       "@type": "PostalAddress",
@@ -138,7 +138,7 @@
           <a class="btn btn-primary btn-lg" href="#rdv" data-i18n="hero-cta">Book a demo</a>
           <a class="btn btn-ghost btn-lg" href="#demo" data-i18n="hero-cta2">See the proof</a>
         </div>
-        <p class="hero-beta"><span data-i18n="hero-beta">Private beta opens on June 15, 2027.</span> <a href="mailto:contact@letitflow.tech">contact@letitflow.tech</a></p>
+        <p class="hero-beta"><span data-i18n="hero-beta">Private beta opens on June 15, 2027.</span> <a href="mailto:support@letitflow.tech">support@letitflow.tech</a></p>
       </div>
     </div>
     <div class="hero-chart" id="hero-chart" aria-hidden="true">
@@ -153,22 +153,28 @@
   <section class="section proof" id="demo" aria-labelledby="proof-title">
     <div class="wrap">
       <h2 class="section-title" id="proof-title" data-i18n="proof-title">Every case, someone clears the margins by hand.</h2>
-      <p class="lede" data-i18n="proof-text">Left of the line, a raw intraoral scan as it arrives at the lab. Right of it, the same case processed: soft tissue cut away and the finish line of each preparation cleared.</p>
+      <p class="lede" data-i18n="proof-text">Real lab cases. Left of the line, the raw intraoral scan; right of it, the model the lab cleaned from it, in exactly the same position. Red is what the technician cut away: the redder, the farther it lay from the final surface. The pale ring around each preparation is gum cleared off the finish line.</p>
+
+      <span class="sr-only" id="cases-label" data-i18n="cases-label">Choose a case</span>
+      <div class="cases" role="group" aria-labelledby="cases-label">
+        <button type="button" class="case-btn" data-case="1" aria-pressed="true" data-i18n="case-1">Upper, 14 to 24</button>
+        <button type="button" class="case-btn" data-case="2" aria-pressed="false" data-i18n="case-2">Upper, 13 to 23</button>
+        <button type="button" class="case-btn" data-case="3" aria-pressed="false" data-i18n="case-3">Lower, 34 to 46</button>
+      </div>
 
       <div class="cmp" id="compare">
-        <picture>
-          <source srcset="assets/scan-processed.webp" type="image/webp"/>
-          <img src="assets/scan-processed.jpg" alt="Processed dental scan: clean model with the cervical margin revealed" width="1400" height="693" loading="lazy" decoding="async"/>
-        </picture>
-        <picture class="cmp-before">
-          <source srcset="assets/scan-raw.webp" type="image/webp"/>
-          <img src="assets/scan-raw.jpg" alt="Raw dental scan with soft tissue around the preparations" width="1161" height="550" loading="lazy" decoding="async"/>
-        </picture>
+        <img class="cmp-after" src="assets/cases/case-1-clean.webp" alt="" width="1125" height="668" decoding="async"/>
+        <img class="cmp-before" src="assets/cases/case-1-raw.webp" alt="" width="1125" height="668" decoding="async"/>
         <div class="cmp-line" aria-hidden="true"></div>
         <div class="cmp-knob" aria-hidden="true"><svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 1L1 7l6 6M15 1l6 6-6 6"/></svg></div>
-        <span class="cmp-badge cmp-badge-before" data-i18n="badge-before">Raw scan</span>
-        <span class="cmp-badge cmp-badge-after" data-i18n="badge-after">Processed</span>
-        <input class="cmp-range" id="compare-range" type="range" min="0" max="100" step="1" value="50" aria-label="Compare the raw scan with the processed model"/>
+        <span class="cmp-tag cmp-tag-before" aria-hidden="true" data-i18n="badge-before">Raw, as scanned</span>
+        <span class="cmp-tag cmp-tag-after" aria-hidden="true" data-i18n="badge-after">Cleaned by the lab</span>
+        <span class="sr-only" id="compare-label" data-i18n="compare-label">Compare the raw scan with the model cleaned by the lab</span>
+        <input class="cmp-range" id="compare-range" type="range" min="0" max="100" step="1" value="50" aria-labelledby="compare-label"/>
+      </div>
+      <div class="cmp-legend">
+        <span class="lg"><span class="lg-swatch lg-kept" aria-hidden="true"></span><span data-i18n="legend-kept">Kept</span></span>
+        <span class="lg"><span class="lg-swatch lg-cut" aria-hidden="true"></span><span data-i18n="legend-cut">Cut away, from 0.05 mm to 1 mm and more off the final surface</span></span>
       </div>
       <p class="quip" data-i18n="proof-quip">Drag the line. The scan doesn’t bite.</p>
 
@@ -186,7 +192,7 @@
           <p data-i18n="gain3-text">Undercuts around each preparation are blocked out, so the model is ready for design.</p>
         </li>
       </ul>
-      <p class="proof-stat" data-i18n="proof-stat">Let It Flow is built to do this before the case reaches you. On 30 real cases we measured, the lab cut away a median 36.5% of the raw scan surface.</p>
+      <p class="proof-stat" data-i18n="proof-stat">Let It Flow is built to do this before the case reaches you.</p>
     </div>
   </section>
 
@@ -224,13 +230,30 @@
   <!-- ── HOW IT WORKS ──────────────────────────────── -->
   <section class="section hiw" id="how-it-works" aria-labelledby="hiw-title">
     <div class="wrap">
-      <h2 class="section-title" id="hiw-title" data-i18n="hiw-title">Zero clicks between the scan and the design.</h2>
-      <ol class="steps">
-        <li><span class="step-num" aria-hidden="true">1</span><p data-i18n="hiw-s1">The dentist scans as usual, with Medit or Alliedstar.</p></li>
-        <li><span class="step-num" aria-hidden="true">2</span><p data-i18n="hiw-s2">Let It Flow cleans the case: excess cut away, gum cleared from every finish line.</p></li>
-        <li><span class="step-num" aria-hidden="true">3</span><p data-i18n="hiw-s3">The case arrives in your lab, ready for crown design.</p></li>
+      <div class="hiw-head">
+        <h2 class="section-title" id="hiw-title" data-i18n="hiw-title">Zero clicks between the scan and the design.</h2>
+        <p class="sounding"><span class="sounding-num">0</span> <span class="sounding-text" data-i18n="hiw-zero">clicks on your side. We counted twice.</span></p>
+      </div>
+      <ol class="route">
+        <li class="leg">
+          <div class="leg-art"><svg class="art" viewBox="0 0 180 124" aria-hidden="true" focusable="false"><path class="a-gum" d="M31.0 112.0 L31.2 104.5 L31.8 97.1 L32.7 89.7 L34.0 82.5 L35.7 75.5 L37.8 68.8 L40.1 62.3 L42.8 56.1 L45.8 50.3 L49.1 44.9 L52.7 40.0 L56.5 35.5 L60.5 31.5 L64.7 28.0 L69.1 25.0 L73.6 22.7 L78.2 20.9 L82.9 19.7 L87.6 19.1 L92.4 19.1 L97.1 19.7 L101.8 20.9 L106.4 22.7 L110.9 25.0 L115.3 28.0 L119.5 31.5 L123.5 35.5 L127.3 40.0 L130.9 44.9 L134.2 50.3 L137.2 56.1 L139.9 62.3 L142.2 68.8 L144.3 75.5 L146.0 82.5 L147.3 89.7 L148.2 97.1 L148.8 104.5 L149.0 112.0"/><path class="a-gum" d="M57.0 112.0 L57.1 106.6 L57.4 101.3 L58.0 96.0 L58.7 90.8 L59.6 85.7 L60.8 80.9 L62.1 76.2 L63.6 71.8 L65.3 67.6 L67.1 63.7 L69.1 60.1 L71.3 56.9 L73.5 54.0 L75.9 51.5 L78.3 49.4 L80.8 47.6 L83.4 46.4 L86.0 45.5 L88.7 45.1 L91.3 45.1 L94.0 45.5 L96.6 46.4 L99.2 47.6 L101.7 49.4 L104.1 51.5 L106.5 54.0 L108.7 56.9 L110.9 60.1 L112.9 63.7 L114.7 67.6 L116.4 71.8 L117.9 76.2 L119.2 80.9 L120.4 85.7 L121.3 90.8 L122.0 96.0 L122.6 101.3 L122.9 106.6 L123.0 112.0"/><circle class="a-tooth" cx="44.3" cy="103.6" r="9.0"/><circle class="a-tooth" cx="47.1" cy="83.0" r="8.5"/><circle class="a-tooth" cx="53.0" cy="64.4" r="7.5"/><circle class="a-tooth" cx="61.6" cy="49.1" r="6.5"/><circle class="a-tooth" cx="72.1" cy="38.3" r="5.5"/><circle class="a-tooth" cx="83.9" cy="32.7" r="5.0"/><circle class="a-tooth" cx="96.1" cy="32.7" r="5.0"/><circle class="a-tooth" cx="107.9" cy="38.3" r="5.5"/><circle class="a-tooth" cx="118.4" cy="49.1" r="6.5"/><circle class="a-tooth" cx="127.0" cy="64.4" r="7.5"/><circle class="a-tooth" cx="132.9" cy="83.0" r="8.5"/><circle class="a-tooth" cx="135.7" cy="103.6" r="9.0"/><path class="a-debris" d="M22 76 C14 70 16 58 26 60 C32 54 40 62 34 70 C32 78 26 80 22 76 Z"/><path class="a-debris" d="M150 52 C146 44 156 38 162 44 C170 46 168 58 160 60 C154 62 150 58 150 52 Z"/><path class="a-debris" d="M152 96 C150 90 158 86 162 92 C166 98 160 104 156 102 Z"/><path class="a-debris" d="M58 20 C56 14 64 10 68 14 C74 16 72 24 66 24 C62 26 58 24 58 20 Z"/><g class="a-wand" transform="translate(128 78) rotate(-38)"><rect x="6" y="-7" width="66" height="14" rx="7"/><rect x="-12" y="-5.5" width="20" height="11" rx="3"/></g><path class="a-ray" d="M114 87 L96 92"/><path class="a-ray" d="M114 87 L100 102"/><path class="a-ray" d="M114 87 L108 108"/></svg></div>
+          <span class="wp" aria-hidden="true">1</span>
+          <h3 class="leg-title" data-i18n="hiw-s1-t">Scan</h3>
+          <p data-i18n="hiw-s1">The dentist scans as usual, with Medit or Alliedstar.</p>
+        </li>
+        <li class="leg">
+          <div class="leg-art"><svg class="art" viewBox="0 0 180 124" aria-hidden="true" focusable="false"><path class="a-gum" d="M31.0 112.0 L31.2 104.5 L31.8 97.1 L32.7 89.7 L34.0 82.5 L35.7 75.5 L37.8 68.8 L40.1 62.3 L42.8 56.1 L45.8 50.3 L49.1 44.9 L52.7 40.0 L56.5 35.5 L60.5 31.5 L64.7 28.0 L69.1 25.0 L73.6 22.7 L78.2 20.9 L82.9 19.7 L87.6 19.1 L92.4 19.1 L97.1 19.7 L101.8 20.9 L106.4 22.7 L110.9 25.0 L115.3 28.0 L119.5 31.5 L123.5 35.5 L127.3 40.0 L130.9 44.9 L134.2 50.3 L137.2 56.1 L139.9 62.3 L142.2 68.8 L144.3 75.5 L146.0 82.5 L147.3 89.7 L148.2 97.1 L148.8 104.5 L149.0 112.0"/><path class="a-gum" d="M57.0 112.0 L57.1 106.6 L57.4 101.3 L58.0 96.0 L58.7 90.8 L59.6 85.7 L60.8 80.9 L62.1 76.2 L63.6 71.8 L65.3 67.6 L67.1 63.7 L69.1 60.1 L71.3 56.9 L73.5 54.0 L75.9 51.5 L78.3 49.4 L80.8 47.6 L83.4 46.4 L86.0 45.5 L88.7 45.1 L91.3 45.1 L94.0 45.5 L96.6 46.4 L99.2 47.6 L101.7 49.4 L104.1 51.5 L106.5 54.0 L108.7 56.9 L110.9 60.1 L112.9 63.7 L114.7 67.6 L116.4 71.8 L117.9 76.2 L119.2 80.9 L120.4 85.7 L121.3 90.8 L122.0 96.0 L122.6 101.3 L122.9 106.6 L123.0 112.0"/><circle class="a-tooth" cx="44.3" cy="103.6" r="9.0"/><circle class="a-tooth" cx="47.1" cy="83.0" r="8.5"/><circle class="a-tooth" cx="53.0" cy="64.4" r="7.5"/><circle class="a-prep" cx="61.6" cy="49.1" r="4.0"/><circle class="a-margin" cx="61.6" cy="49.1" r="9.0"/><circle class="a-tooth" cx="72.1" cy="38.3" r="5.5"/><circle class="a-tooth" cx="83.9" cy="32.7" r="5.0"/><circle class="a-tooth" cx="96.1" cy="32.7" r="5.0"/><circle class="a-tooth" cx="107.9" cy="38.3" r="5.5"/><circle class="a-prep" cx="118.4" cy="49.1" r="4.0"/><circle class="a-margin" cx="118.4" cy="49.1" r="9.0"/><circle class="a-tooth" cx="127.0" cy="64.4" r="7.5"/><circle class="a-tooth" cx="132.9" cy="83.0" r="8.5"/><circle class="a-tooth" cx="135.7" cy="103.6" r="9.0"/><path class="a-debris a-gone" d="M22 76 C14 70 16 58 26 60 C32 54 40 62 34 70 C32 78 26 80 22 76 Z" transform="translate(-10 4)"/><path class="a-debris a-gone" d="M150 52 C146 44 156 38 162 44 C170 46 168 58 160 60 C154 62 150 58 150 52 Z" transform="translate(10 -4)"/><path class="a-debris a-gone" d="M152 96 C150 90 158 86 162 92 C166 98 160 104 156 102 Z" transform="translate(10 6)"/><path class="a-debris a-gone" d="M58 20 C56 14 64 10 68 14 C74 16 72 24 66 24 C62 26 58 24 58 20 Z" transform="translate(-4 -8)"/></svg></div>
+          <span class="wp" aria-hidden="true">2</span>
+          <h3 class="leg-title" data-i18n="hiw-s2-t">Clean</h3>
+          <p data-i18n="hiw-s2">Let It Flow cleans the case: excess cut away, gum cleared from every finish line.</p>
+        </li>
+        <li class="leg">
+          <div class="leg-art"><svg class="art" viewBox="0 0 180 124" aria-hidden="true" focusable="false"><path class="a-gum" d="M30 104 C60 96 120 96 150 104"/><path class="a-prep-side" d="M62 101 L68 74 C78 66 102 66 112 74 L118 101"/><path class="a-margin-line" d="M62 101 C78 106 102 106 118 101"/><path class="a-crown" d="M58 54 C56 34 62 22 71 25 C76 16 84 15 90 22 C96 15 104 16 109 25 C118 22 124 34 122 54 C122 60 116 62 108 62 L72 62 C64 62 58 60 58 54 Z"/><path class="a-fit" d="M66 64 L66 72 M114 64 L114 72"/></svg></div>
+          <span class="wp" aria-hidden="true">3</span>
+          <h3 class="leg-title" data-i18n="hiw-s3-t">Design</h3>
+          <p data-i18n="hiw-s3">The case arrives in your lab, ready for crown design.</p>
+        </li>
       </ol>
-      <p class="quip" data-i18n="hiw-quip">Clicks on your side: zero. We counted twice.</p>
     </div>
   </section>
 
@@ -275,7 +298,7 @@
         <li><a href="https://www.bpifrance.fr" target="_blank" rel="noopener" class="partner-chip"><img src="assets/bpifrance5870.jpg" alt="Bpifrance" class="partner-logo" loading="lazy"/></a></li>
         <li><a href="https://www.cnrs.fr/fr" target="_blank" rel="noopener" class="partner-chip"><img src="assets/LOGO_CNRS_BLANC.png" alt="CNRS — IDRIS Jean Zay" class="partner-logo" loading="lazy"/></a></li>
         <li><a href="https://lafrenchtech.gouv.fr/" target="_blank" rel="noopener" class="partner-chip"><img src="assets/idy0qUczeT_1776967014490.jpg" alt="La French Tech" class="partner-logo" loading="lazy"/></a></li>
-        <li><a href="https://crystaldentalclinic.ro/" target="_blank" rel="noopener" class="partner-chip"><img src="assets/crystaldentalclinic.jpg" alt="Crystal Dental Clinic" class="partner-logo" loading="lazy"/></a></li>
+        <li><a href="https://eurohpc-ju.europa.eu/" target="_blank" rel="noopener" class="partner-chip partner-word">EuroHPC</a></li>
       </ul>
     </div>
   </section>
@@ -404,7 +427,6 @@
       <h3 id="footer-col2-title" data-i18n="footer-col2-title">Contact</h3>
       <ul>
         <li><a href="https://www.linkedin.com/company/letitflow-dental-technologies/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="mailto:contact@letitflow.tech">contact@letitflow.tech</a></li>
         <li><a href="mailto:support@letitflow.tech">support@letitflow.tech</a></li>
       </ul>
     </div>
@@ -431,6 +453,30 @@
 </footer>
 
 <!-- Cookie consent: ContentSquare analytics load only after the visitor accepts (see js/main.js) -->
+<div class="dock" id="dock" hidden>
+  <div class="dock-panel" id="dock-collab" role="region" aria-labelledby="collab-title" hidden>
+    <div class="dock-panel-art"><svg class="art" viewBox="0 0 180 124" aria-hidden="true" focusable="false"><path class="a-gum" d="M31.0 112.0 L31.2 104.5 L31.8 97.1 L32.7 89.7 L34.0 82.5 L35.7 75.5 L37.8 68.8 L40.1 62.3 L42.8 56.1 L45.8 50.3 L49.1 44.9 L52.7 40.0 L56.5 35.5 L60.5 31.5 L64.7 28.0 L69.1 25.0 L73.6 22.7 L78.2 20.9 L82.9 19.7 L87.6 19.1 L92.4 19.1 L97.1 19.7 L101.8 20.9 L106.4 22.7 L110.9 25.0 L115.3 28.0 L119.5 31.5 L123.5 35.5 L127.3 40.0 L130.9 44.9 L134.2 50.3 L137.2 56.1 L139.9 62.3 L142.2 68.8 L144.3 75.5 L146.0 82.5 L147.3 89.7 L148.2 97.1 L148.8 104.5 L149.0 112.0"/><path class="a-gum" d="M57.0 112.0 L57.1 106.6 L57.4 101.3 L58.0 96.0 L58.7 90.8 L59.6 85.7 L60.8 80.9 L62.1 76.2 L63.6 71.8 L65.3 67.6 L67.1 63.7 L69.1 60.1 L71.3 56.9 L73.5 54.0 L75.9 51.5 L78.3 49.4 L80.8 47.6 L83.4 46.4 L86.0 45.5 L88.7 45.1 L91.3 45.1 L94.0 45.5 L96.6 46.4 L99.2 47.6 L101.7 49.4 L104.1 51.5 L106.5 54.0 L108.7 56.9 L110.9 60.1 L112.9 63.7 L114.7 67.6 L116.4 71.8 L117.9 76.2 L119.2 80.9 L120.4 85.7 L121.3 90.8 L122.0 96.0 L122.6 101.3 L122.9 106.6 L123.0 112.0"/><circle class="a-tooth" cx="44.3" cy="103.6" r="9.0"/><circle class="a-tooth" cx="47.1" cy="83.0" r="8.5"/><circle class="a-tooth" cx="53.0" cy="64.4" r="7.5"/><circle class="a-prep" cx="61.6" cy="49.1" r="4.0"/><circle class="a-margin" cx="61.6" cy="49.1" r="9.0"/><circle class="a-tooth" cx="72.1" cy="38.3" r="5.5"/><circle class="a-tooth" cx="83.9" cy="32.7" r="5.0"/><circle class="a-tooth" cx="96.1" cy="32.7" r="5.0"/><circle class="a-tooth" cx="107.9" cy="38.3" r="5.5"/><circle class="a-prep" cx="118.4" cy="49.1" r="4.0"/><circle class="a-margin" cx="118.4" cy="49.1" r="9.0"/><circle class="a-tooth" cx="127.0" cy="64.4" r="7.5"/><circle class="a-tooth" cx="132.9" cy="83.0" r="8.5"/><circle class="a-tooth" cx="135.7" cy="103.6" r="9.0"/><path class="a-debris a-gone" d="M22 76 C14 70 16 58 26 60 C32 54 40 62 34 70 C32 78 26 80 22 76 Z" transform="translate(-10 4)"/><path class="a-debris a-gone" d="M150 52 C146 44 156 38 162 44 C170 46 168 58 160 60 C154 62 150 58 150 52 Z" transform="translate(10 -4)"/><path class="a-debris a-gone" d="M152 96 C150 90 158 86 162 92 C166 98 160 104 156 102 Z" transform="translate(10 6)"/><path class="a-debris a-gone" d="M58 20 C56 14 64 10 68 14 C74 16 72 24 66 24 C62 26 58 24 58 20 Z" transform="translate(-4 -8)"/></svg></div>
+    <h2 class="dock-title" id="collab-title" data-i18n="collab-title">Become a development partner lab</h2>
+    <p data-i18n="collab-text">Try Let It Flow on your own cases before the launch and help us shape it. We are looking for a few labs that work with Medit or Alliedstar.</p>
+    <div class="dock-actions">
+      <a class="btn btn-primary" href="mailto:support@letitflow.tech?subject=Development%20partner%20lab" data-i18n="collab-cta">Contact us</a>
+    </div>
+  </div>
+  <div class="dock-panel" id="dock-login" role="region" aria-labelledby="login-title" hidden>
+    <h2 class="dock-title" id="login-title" data-i18n="login-title">Log in with your scanner account</h2>
+    <div class="dock-actions">
+      <a class="btn btn-primary" href="https://www.meditlink.com/" target="_blank" rel="noopener">Medit Link</a>
+      <a class="btn btn-ghost" href="mailto:support@letitflow.tech?subject=Alliedstar%20login">Alliedstar</a>
+    </div>
+    <p class="dock-note" data-i18n="login-note">Medit Link opens on Medit’s site. For Alliedstar, write to us.</p>
+  </div>
+  <div class="dock-bar">
+    <button type="button" class="dock-tab" aria-expanded="false" aria-controls="dock-collab"><svg class="dock-mark" width="26" height="20" viewBox="4 9 64 42" aria-hidden="true" focusable="false"><path fill="#5fc7fe" d="M5 18 C 16 10 25 10 34 16 C 44 23 55 24 67 15 L67 20 C 55 29 44 28 34 21 C 25 15 16 15 5 23 Z"/><path fill="#1f8ae6" d="M5 30 C 16 22 25 22 34 28 C 44 35 55 36 67 27 L67 32 C 55 41 44 40 34 33 C 25 27 16 27 5 35 Z"/><path fill="#0a327d" d="M5 42 C 16 34 25 34 34 40 C 44 47 55 48 67 39 L67 44 C 55 53 44 52 34 45 C 25 39 16 39 5 47 Z"/></svg><span data-i18n="dock-collab">Collaborate</span></button>
+    <button type="button" class="dock-tab" aria-expanded="false" aria-controls="dock-login"><span data-i18n="dock-login">Log in</span><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M1 6h13M9 1l5 5-5 5"/></svg></button>
+    <button type="button" class="dock-close" id="dock-close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M1 1l12 12M13 1L1 13"/></svg><span class="sr-only" data-i18n="dock-close">Close</span></button>
+  </div>
+</div>
+
 <div class="consent" id="consent" role="dialog" aria-labelledby="consent-title" hidden>
   <p class="consent-title" id="consent-title" data-i18n="consent-title">Analytics cookies</p>
   <p class="consent-text"><span data-i18n="consent-text">We would like to measure how visitors use this site with ContentSquare. Nothing is loaded unless you accept.</span> <a href="confidentialite.html" data-i18n="consent-more">Learn more</a></p>

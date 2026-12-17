@@ -24,9 +24,16 @@ const i18n = {
     "hero-beta": "Private beta opens on June 15, 2027.",
     "hero-chart-note": "Reading the small print? You’d spot a bad margin too.",
     "proof-title": "Every case, someone clears the margins by hand.",
-    "proof-text": "Left of the line, a raw intraoral scan as it arrives at the lab. Right of it, the same case processed: soft tissue cut away and the finish line of each preparation cleared.",
-    "badge-before": "Raw scan",
-    "badge-after": "Processed",
+    "proof-text": "Real lab cases. Left of the line, the raw intraoral scan; right of it, the model the lab cleaned from it, in exactly the same position. Red is what the technician cut away: the redder, the farther it lay from the final surface. The pale ring around each preparation is gum cleared off the finish line.",
+    "badge-before": "Raw, as scanned",
+    "badge-after": "Cleaned by the lab",
+    "cases-label": "Choose a case",
+    "case-1": "Upper, 14 to 24",
+    "case-2": "Upper, 13 to 23",
+    "case-3": "Lower, 34 to 46",
+    "compare-label": "Compare the raw scan with the model cleaned by the lab",
+    "legend-kept": "Kept",
+    "legend-cut": "Cut away, from 0.05 mm to 1 mm and more off the final surface",
     "proof-quip": "Drag the line. The scan doesn’t bite.",
     "gain1-title": "Soft tissue removed",
     "gain1-text": "Cheek, tongue and gingival excess captured around the arch is cut away.",
@@ -34,7 +41,7 @@ const i18n = {
     "gain2-text": "The finish line of each preparation stands out, ready to trace in your CAD.",
     "gain3-title": "Undercuts filled",
     "gain3-text": "Undercuts around each preparation are blocked out, so the model is ready for design.",
-    "proof-stat": "Let It Flow is built to do this before the case reaches you. On 30 real cases we measured, the lab cut away a median 36.5% of the raw scan surface.",
+    "proof-stat": "Let It Flow is built to do this before the case reaches you.",
     "study-title": "Crowns come back at the margin.",
     "study1-num": "29.5%",
     "study1-text": "of 2,612 remakes were sent back for margin fit, the most common reason, across seven labs and 40,344 restorations. For crowns alone: 37.5%.",
@@ -45,10 +52,13 @@ const i18n = {
     "study3-kind": "laboratory study",
     "study-note": "In a survey of 1,777 US dentists, marginal misfit and open margins had the best mean rank among reasons for crown remakes (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Zero clicks between the scan and the design.",
+    "hiw-zero": "clicks on your side. We counted twice.",
     "hiw-s1": "The dentist scans as usual, with Medit or Alliedstar.",
+    "hiw-s1-t": "Scan",
     "hiw-s2": "Let It Flow cleans the case: excess cut away, gum cleared from every finish line.",
+    "hiw-s2-t": "Clean",
     "hiw-s3": "The case arrives in your lab, ready for crown design.",
-    "hiw-quip": "Clicks on your side: zero. We counted twice.",
+    "hiw-s3-t": "Design",
     "team-title": "Built by a dentist and an AI engineer",
     "team-sub": "Clinical experience in dentistry guides what we automate; in-house research in 3D computer vision and geometric deep learning makes it work.",
     "team-radu": "Dentist since 1994 · President",
@@ -91,6 +101,14 @@ const i18n = {
     "footer-legal": "Legal Notice",
     "footer-cookies": "Cookie settings",
     "footer-quip": "No dies were harmed in the making of this page.",
+    "dock-collab": "Collaborate",
+    "dock-login": "Log in",
+    "dock-close": "Close",
+    "collab-title": "Become a development partner lab",
+    "collab-text": "Try Let It Flow on your own cases before the launch and help us shape it. We are looking for a few labs that work with Medit or Alliedstar.",
+    "collab-cta": "Contact us",
+    "login-title": "Log in with your scanner account",
+    "login-note": "Medit Link opens on Medit’s site. For Alliedstar, write to us.",
     "consent-title": "Analytics cookies",
     "consent-text": "We would like to measure how visitors use this site with ContentSquare. Nothing is loaded unless you accept.",
     "consent-more": "Learn more",
@@ -111,9 +129,16 @@ const i18n = {
     "hero-beta": "La bêta privée ouvre le 15 juin 2027.",
     "hero-chart-note": "Vous lisez les petits caractères ? Une mauvaise limite ne vous échapperait pas non plus.",
     "proof-title": "À chaque cas, quelqu’un dégage les limites à la main.",
-    "proof-text": "À gauche du trait, un scan intra-oral brut tel qu’il arrive au laboratoire. À droite, le même cas traité : tissus mous retirés et limite de chaque préparation dégagée.",
-    "badge-before": "Scan brut",
-    "badge-after": "Traité",
+    "proof-text": "De vrais cas de laboratoire. À gauche du trait, le scan intra-oral brut ; à droite, le modèle que le labo en a tiré en le nettoyant, exactement dans la même position. En rouge, ce que le prothésiste a retiré : plus c’est rouge, plus c’était loin de la surface finale. L’anneau clair autour de chaque préparation, c’est la gencive dégagée de la limite.",
+    "badge-before": "Brut, tel que scanné",
+    "badge-after": "Nettoyé par le labo",
+    "cases-label": "Choisir un cas",
+    "case-1": "Maxillaire, 14 à 24",
+    "case-2": "Maxillaire, 13 à 23",
+    "case-3": "Mandibule, 34 à 46",
+    "compare-label": "Comparer le scan brut et le modèle nettoyé par le labo",
+    "legend-kept": "Conservé",
+    "legend-cut": "Retiré, de 0,05 mm à plus de 1 mm de la surface finale",
     "proof-quip": "Faites glisser le trait. Le scan ne mord pas.",
     "gain1-title": "Tissus mous supprimés",
     "gain1-text": "Les excès de joue, de langue et de gencive capturés autour de l'arcade sont retirés.",
@@ -121,7 +146,7 @@ const i18n = {
     "gain2-text": "La limite de chaque préparation ressort, prête à être tracée dans votre CAO.",
     "gain3-title": "Contre-dépouilles comblées",
     "gain3-text": "Les contre-dépouilles autour de chaque préparation sont comblées : le modèle est prêt pour la conception.",
-    "proof-stat": "Let It Flow est conçu pour faire ce travail avant que le cas n’arrive chez vous. Sur 30 cas réels mesurés, le laboratoire a retiré en médiane 36,5 % de la surface du scan brut.",
+    "proof-stat": "Let It Flow est conçu pour faire ce travail avant que le cas n’arrive chez vous.",
     "study-title": "Les couronnes reviennent à cause de la limite.",
     "study1-num": "29,5 %",
     "study1-text": "des 2 612 refabrications ont été renvoyées pour un défaut d’adaptation marginale, le motif le plus fréquent, sur sept laboratoires et 40 344 restaurations. Pour les seules couronnes : 37,5 %.",
@@ -132,10 +157,13 @@ const i18n = {
     "study3-kind": "étude en laboratoire",
     "study-note": "Dans une enquête auprès de 1 777 dentistes américains, le défaut d’adaptation marginale et les limites ouvertes obtiennent le meilleur rang moyen parmi les motifs de refabrication des couronnes (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Zéro clic entre le scan et la conception.",
+    "hiw-zero": "clic de votre côté. On a compté deux fois.",
     "hiw-s1": "Le dentiste scanne comme d’habitude, avec Medit ou Alliedstar.",
+    "hiw-s1-t": "Scan",
     "hiw-s2": "Let It Flow nettoie le cas : excès retirés, gencive dégagée de chaque limite.",
+    "hiw-s2-t": "Nettoyage",
     "hiw-s3": "Le cas arrive dans votre laboratoire, prêt pour la conception de la couronne.",
-    "hiw-quip": "Clics de votre côté : zéro. On a compté deux fois.",
+    "hiw-s3-t": "Conception",
     "team-title": "Conçu par un chirurgien-dentiste et un ingénieur en IA",
     "team-sub": "L'expérience clinique en dentisterie guide ce que nous automatisons ; notre recherche en vision par ordinateur 3D et en apprentissage profond géométrique le rend possible.",
     "team-radu": "Chirurgien-dentiste depuis 1994 · Président",
@@ -178,6 +206,14 @@ const i18n = {
     "footer-legal": "Mentions légales",
     "footer-cookies": "Gérer les cookies",
     "footer-quip": "Aucun MPU n’a été maltraité pour réaliser cette page.",
+    "dock-collab": "Collaborer",
+    "dock-login": "Connexion",
+    "dock-close": "Fermer",
+    "collab-title": "Devenez laboratoire partenaire de développement",
+    "collab-text": "Testez Let It Flow sur vos propres cas avant le lancement et aidez-nous à le façonner. Nous cherchons quelques laboratoires qui travaillent avec Medit ou Alliedstar.",
+    "collab-cta": "Nous contacter",
+    "login-title": "Connectez-vous avec le compte de votre scanner",
+    "login-note": "Medit Link s’ouvre sur le site de Medit. Pour Alliedstar, écrivez-nous.",
     "consent-title": "Cookies de mesure d'audience",
     "consent-text": "Nous aimerions mesurer l'utilisation de ce site avec ContentSquare. Rien n'est chargé sans votre accord.",
     "consent-more": "En savoir plus",
@@ -198,9 +234,16 @@ const i18n = {
     "hero-beta": "Die private Beta startet am 15. Juni 2027.",
     "hero-chart-note": "Sie lesen das Kleingedruckte? Einen schlechten Rand sähen Sie auch.",
     "proof-title": "Bei jedem Fall legt jemand die Ränder von Hand frei.",
-    "proof-text": "Links der Linie ein roher Intraoralscan, wie er im Labor ankommt. Rechts derselbe Fall aufbereitet: Weichgewebe entfernt, die Präparationsgrenze jedes Stumpfes freigelegt.",
-    "badge-before": "Rohscan",
-    "badge-after": "Aufbereitet",
+    "proof-text": "Echte Laborfälle. Links vom Strich der rohe Intraoralscan, rechts davon das Modell, das das Labor daraus bereinigt hat, in genau derselben Lage. Rot ist, was der Techniker entfernt hat: Je röter, desto weiter lag es von der Endfläche entfernt. Der helle Ring um jede Präparation ist Zahnfleisch, das von der Präparationsgrenze entfernt wurde.",
+    "badge-before": "Roh, wie gescannt",
+    "badge-after": "Vom Labor bereinigt",
+    "cases-label": "Fall auswählen",
+    "case-1": "Oberkiefer, 14 bis 24",
+    "case-2": "Oberkiefer, 13 bis 23",
+    "case-3": "Unterkiefer, 34 bis 46",
+    "compare-label": "Rohscan und vom Labor bereinigtes Modell vergleichen",
+    "legend-kept": "Behalten",
+    "legend-cut": "Entfernt, mit 0,05 mm bis über 1 mm Abstand zur Endfläche",
     "proof-quip": "Ziehen Sie die Linie. Der Scan beißt nicht.",
     "gain1-title": "Weichgewebe entfernt",
     "gain1-text": "Wangen-, Zungen- und Gingivaüberschüsse rund um den Zahnbogen werden entfernt.",
@@ -208,7 +251,7 @@ const i18n = {
     "gain2-text": "Die Grenze jeder Präparation tritt hervor, bereit zum Nachzeichnen in Ihrer CAD-Software.",
     "gain3-title": "Unterschnitte ausgeblockt",
     "gain3-text": "Unterschnitte rund um jede Präparation werden ausgeblockt, das Modell ist konstruktionsbereit.",
-    "proof-stat": "Let It Flow soll diese Arbeit erledigen, bevor der Fall bei Ihnen ankommt. Bei 30 gemessenen realen Fällen entfernte das Labor im Median 36,5 % der Oberfläche des Rohscans.",
+    "proof-stat": "Let It Flow soll diese Arbeit erledigen, bevor der Fall bei Ihnen ankommt.",
     "study-title": "Kronen kommen wegen des Randes zurück.",
     "study1-num": "29,5 %",
     "study1-text": "von 2.612 Neuanfertigungen gingen wegen der Randpassung zurück, der häufigste Grund, in sieben Laboren und bei 40.344 Restaurationen. Nur bei Kronen: 37,5 %.",
@@ -219,10 +262,13 @@ const i18n = {
     "study3-kind": "Laborstudie",
     "study-note": "In einer Umfrage unter 1.777 US-Zahnärzten erreichten mangelhafte Randpassung und offene Ränder den besten mittleren Rang unter den Gründen für die Neuanfertigung von Kronen (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Null Klicks zwischen Scan und Konstruktion.",
+    "hiw-zero": "Klicks auf Ihrer Seite. Wir haben zweimal gezählt.",
     "hiw-s1": "Der Zahnarzt scannt wie gewohnt, mit Medit oder Alliedstar.",
+    "hiw-s1-t": "Scan",
     "hiw-s2": "Let It Flow bereitet den Fall auf: Überschuss entfernt, Zahnfleisch von jeder Präparationsgrenze freigelegt.",
+    "hiw-s2-t": "Bereinigung",
     "hiw-s3": "Der Fall kommt in Ihrem Labor an, bereit für die Kronenkonstruktion.",
-    "hiw-quip": "Klicks auf Ihrer Seite: null. Wir haben zweimal gezählt.",
+    "hiw-s3-t": "Konstruktion",
     "team-title": "Entwickelt von einem Zahnarzt und einem KI-Ingenieur",
     "team-sub": "Klinische Erfahrung bestimmt, was wir automatisieren; eigene Forschung in 3D-Computer-Vision und geometrischem Deep Learning setzt es um.",
     "team-radu": "Zahnarzt seit 1994 · Präsident",
@@ -265,6 +311,14 @@ const i18n = {
     "footer-legal": "Impressum",
     "footer-cookies": "Cookie-Einstellungen",
     "footer-quip": "Bei der Erstellung dieser Seite kam kein Stumpf zu Schaden.",
+    "dock-collab": "Zusammenarbeiten",
+    "dock-login": "Anmelden",
+    "dock-close": "Schließen",
+    "collab-title": "Werden Sie Entwicklungspartner-Labor",
+    "collab-text": "Testen Sie Let It Flow vor dem Start an Ihren eigenen Fällen und gestalten Sie es mit. Wir suchen einige Labore, die mit Medit oder Alliedstar arbeiten.",
+    "collab-cta": "Kontakt aufnehmen",
+    "login-title": "Mit Ihrem Scanner-Konto anmelden",
+    "login-note": "Medit Link öffnet sich auf der Website von Medit. Für Alliedstar schreiben Sie uns.",
     "consent-title": "Analyse-Cookies",
     "consent-text": "Wir möchten mit ContentSquare messen, wie Besucher diese Website nutzen. Ohne Ihre Zustimmung wird nichts geladen.",
     "consent-more": "Mehr erfahren",
@@ -285,9 +339,16 @@ const i18n = {
     "hero-beta": "La beta privada abre el 15 de junio de 2027.",
     "hero-chart-note": "¿Lee la letra pequeña? Tampoco se le escaparía un mal margen.",
     "proof-title": "En cada caso, alguien despeja los márgenes a mano.",
-    "proof-text": "A la izquierda de la línea, un escaneo intraoral en bruto tal como llega al laboratorio. A la derecha, el mismo caso procesado: tejido blando recortado y la línea de terminación de cada preparación despejada.",
+    "proof-text": "Casos reales de laboratorio. A la izquierda de la línea, el escaneo intraoral en bruto; a la derecha, el modelo que el laboratorio limpió a partir de él, exactamente en la misma posición. El rojo es lo que el técnico recortó: cuanto más rojo, más lejos estaba de la superficie final. El anillo claro alrededor de cada preparación es encía retirada de la línea de terminación.",
     "badge-before": "Escaneo en bruto",
-    "badge-after": "Procesado",
+    "badge-after": "Limpiado por el laboratorio",
+    "cases-label": "Elegir un caso",
+    "case-1": "Maxilar, 14 a 24",
+    "case-2": "Maxilar, 13 a 23",
+    "case-3": "Mandíbula, 34 a 46",
+    "compare-label": "Comparar el escaneo en bruto con el modelo limpiado por el laboratorio",
+    "legend-kept": "Conservado",
+    "legend-cut": "Recortado, de 0,05 mm a más de 1 mm de la superficie final",
     "proof-quip": "Arrastre la línea. El escaneo no muerde.",
     "gain1-title": "Tejido blando eliminado",
     "gain1-text": "Se recortan los excesos de mejilla, lengua y encía capturados alrededor de la arcada.",
@@ -295,7 +356,7 @@ const i18n = {
     "gain2-text": "La línea de terminación de cada preparación destaca, lista para trazar en su CAD.",
     "gain3-title": "Retenciones bloqueadas",
     "gain3-text": "Las retenciones alrededor de cada preparación se bloquean y el modelo queda listo para diseñar.",
-    "proof-stat": "Let It Flow está pensado para hacer este trabajo antes de que el caso llegue a usted. En 30 casos reales que medimos, el laboratorio recortó una mediana del 36,5 % de la superficie del escaneo en bruto.",
+    "proof-stat": "Let It Flow está pensado para hacer este trabajo antes de que el caso llegue a usted.",
     "study-title": "Las coronas vuelven por el margen.",
     "study1-num": "29,5 %",
     "study1-text": "de 2.612 repeticiones se devolvieron por el ajuste marginal, el motivo más frecuente, en siete laboratorios y 40.344 restauraciones. Solo en coronas: 37,5 %.",
@@ -306,10 +367,13 @@ const i18n = {
     "study3-kind": "estudio de laboratorio",
     "study-note": "En una encuesta a 1.777 dentistas de EE. UU., el desajuste marginal y los márgenes abiertos obtuvieron el mejor rango medio entre los motivos para repetir coronas (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Cero clics entre el escaneo y el diseño.",
+    "hiw-zero": "clics por su parte. Los contamos dos veces.",
     "hiw-s1": "El dentista escanea como siempre, con Medit o Alliedstar.",
+    "hiw-s1-t": "Escaneo",
     "hiw-s2": "Let It Flow limpia el caso: exceso recortado, encía despejada de cada línea de terminación.",
+    "hiw-s2-t": "Limpieza",
     "hiw-s3": "El caso llega a su laboratorio, listo para diseñar la corona.",
-    "hiw-quip": "Clics por su parte: cero. Los contamos dos veces.",
+    "hiw-s3-t": "Diseño",
     "team-title": "Creado por un dentista y un ingeniero de IA",
     "team-sub": "La experiencia clínica guía lo que automatizamos; nuestra investigación en visión artificial 3D y aprendizaje profundo geométrico lo hace posible.",
     "team-radu": "Dentista desde 1994 · Presidente",
@@ -352,6 +416,14 @@ const i18n = {
     "footer-legal": "Aviso legal",
     "footer-cookies": "Configurar cookies",
     "footer-quip": "Ningún muñón resultó herido durante la creación de esta página.",
+    "dock-collab": "Colaborar",
+    "dock-login": "Iniciar sesión",
+    "dock-close": "Cerrar",
+    "collab-title": "Hágase laboratorio socio de desarrollo",
+    "collab-text": "Pruebe Let It Flow con sus propios casos antes del lanzamiento y ayúdenos a darle forma. Buscamos algunos laboratorios que trabajen con Medit o Alliedstar.",
+    "collab-cta": "Contáctenos",
+    "login-title": "Inicie sesión con la cuenta de su escáner",
+    "login-note": "Medit Link se abre en el sitio de Medit. Para Alliedstar, escríbanos.",
     "consent-title": "Cookies de analítica",
     "consent-text": "Nos gustaría medir cómo se usa este sitio con ContentSquare. No se carga nada sin su consentimiento.",
     "consent-more": "Más información",
@@ -372,9 +444,16 @@ const i18n = {
     "hero-beta": "La beta privata apre il 15 giugno 2027.",
     "hero-chart-note": "Leggete le clausole in piccolo? Un margine sbagliato non vi sfuggirebbe.",
     "proof-title": "In ogni caso, qualcuno libera i margini a mano.",
-    "proof-text": "A sinistra della linea, una scansione intraorale grezza come arriva in laboratorio. A destra, lo stesso caso elaborato: tessuti molli rimossi e la linea di finitura di ogni preparazione liberata.",
-    "badge-before": "Scansione grezza",
-    "badge-after": "Elaborata",
+    "proof-text": "Casi reali di laboratorio. A sinistra della linea, la scansione intraorale grezza; a destra, il modello che il laboratorio ne ha ricavato pulendola, esattamente nella stessa posizione. Il rosso è ciò che l’odontotecnico ha rimosso: più è rosso, più era lontano dalla superficie finale. L’anello chiaro attorno a ogni preparazione è gengiva liberata dalla linea di finitura.",
+    "badge-before": "Grezzo, come scansionato",
+    "badge-after": "Pulito dal laboratorio",
+    "cases-label": "Scegli un caso",
+    "case-1": "Mascellare, da 14 a 24",
+    "case-2": "Mascellare, da 13 a 23",
+    "case-3": "Mandibola, da 34 a 46",
+    "compare-label": "Confrontare la scansione grezza con il modello pulito dal laboratorio",
+    "legend-kept": "Conservato",
+    "legend-cut": "Rimosso, da 0,05 mm a oltre 1 mm dalla superficie finale",
     "proof-quip": "Trascinate la linea. La scansione non morde.",
     "gain1-title": "Tessuti molli rimossi",
     "gain1-text": "Gli eccessi di guancia, lingua e gengiva acquisiti attorno all'arcata vengono eliminati.",
@@ -382,7 +461,7 @@ const i18n = {
     "gain2-text": "La linea di finitura di ogni preparazione risalta, pronta da tracciare nel vostro CAD.",
     "gain3-title": "Sottosquadri colmati",
     "gain3-text": "I sottosquadri attorno a ogni preparazione vengono colmati e il modello è pronto per la progettazione.",
-    "proof-stat": "Let It Flow è pensato per fare questo lavoro prima che il caso arrivi da voi. Su 30 casi reali misurati, il laboratorio ha rimosso una mediana del 36,5% della superficie della scansione grezza.",
+    "proof-stat": "Let It Flow è pensato per fare questo lavoro prima che il caso arrivi da voi.",
     "study-title": "Le corone tornano indietro per il margine.",
     "study1-num": "29,5%",
     "study1-text": "dei 2.612 rifacimenti è stato rimandato per l’adattamento marginale, il motivo più frequente, in sette laboratori e su 40.344 restauri. Per le sole corone: 37,5%.",
@@ -393,10 +472,13 @@ const i18n = {
     "study3-kind": "studio di laboratorio",
     "study-note": "In un sondaggio su 1.777 dentisti statunitensi, il disadattamento marginale e i margini aperti hanno ottenuto il miglior rango medio tra i motivi di rifacimento delle corone (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Zero clic tra la scansione e il disegno.",
+    "hiw-zero": "clic da parte vostra. Li abbiamo contati due volte.",
     "hiw-s1": "Il dentista scansiona come sempre, con Medit o Alliedstar.",
+    "hiw-s1-t": "Scansione",
     "hiw-s2": "Let It Flow pulisce il caso: eccessi rimossi, gengiva liberata da ogni linea di finitura.",
+    "hiw-s2-t": "Pulizia",
     "hiw-s3": "Il caso arriva nel vostro laboratorio, pronto per il disegno della corona.",
-    "hiw-quip": "Clic da parte vostra: zero. Li abbiamo contati due volte.",
+    "hiw-s3-t": "Disegno",
     "team-title": "Creato da un dentista e da un ingegnere IA",
     "team-sub": "L'esperienza clinica guida ciò che automatizziamo; la nostra ricerca in visione artificiale 3D e deep learning geometrico lo rende possibile.",
     "team-radu": "Dentista dal 1994 · Presidente",
@@ -439,6 +521,14 @@ const i18n = {
     "footer-legal": "Note legali",
     "footer-cookies": "Impostazioni cookie",
     "footer-quip": "Nessun moncone è stato maltrattato durante la realizzazione di questa pagina.",
+    "dock-collab": "Collaborare",
+    "dock-login": "Accedi",
+    "dock-close": "Chiudi",
+    "collab-title": "Diventate laboratorio partner di sviluppo",
+    "collab-text": "Provate Let It Flow sui vostri casi prima del lancio e aiutateci a dargli forma. Cerchiamo alcuni laboratori che lavorano con Medit o Alliedstar.",
+    "collab-cta": "Contattateci",
+    "login-title": "Accedete con l’account del vostro scanner",
+    "login-note": "Medit Link si apre sul sito di Medit. Per Alliedstar, scriveteci.",
     "consent-title": "Cookie di analisi",
     "consent-text": "Vorremmo misurare l'uso di questo sito con ContentSquare. Nulla viene caricato senza il vostro consenso.",
     "consent-more": "Scopri di più",
@@ -550,6 +640,30 @@ function setLang(lang) {
   const apply = () => box.style.setProperty('--cut', range.value);
   range.addEventListener('input', apply);
   apply();
+  // three cases: swap both renders, keep the line where it is
+  const before = box.querySelector('.cmp-before');
+  const after = box.querySelector('.cmp-after');
+  const btns = document.querySelectorAll('.case-btn');
+  const url = (img, n, kind) => img.src.replace(/case-\d-(raw|clean)\.webp$/, `case-${n}-${kind}.webp`);
+  btns.forEach(b => b.addEventListener('click', () => {
+    const n = b.dataset.case;
+    before.src = url(before, n, 'raw');
+    after.src = url(after, n, 'clean');
+    btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  }));
+  window.addEventListener('load', () => btns.forEach(b => {
+    ['raw', 'clean'].forEach(k => { const i = new Image(); i.src = url(before, b.dataset.case, k); });
+  }));
+})();
+
+(function initRoute() {
+  const route = document.querySelector('.route');
+  if (!route || REDUCED_MOTION || !('IntersectionObserver' in window)) return;
+  route.classList.add('armed');
+  const io = new IntersectionObserver(entries => {
+    if (entries.some(e => e.isIntersecting)) { route.classList.add('go'); io.disconnect(); }
+  }, { threshold: 0.4 });
+  io.observe(route);
 })();
 
 /* ── COUNTDOWN ─────────────────────────────────────── */
@@ -771,4 +885,35 @@ function setLang(lang) {
   const choice = read();
   if (choice === true) loadAnalytics();
   else if (choice === null) box.hidden = false;
+})();
+
+(function initDock() {
+  const dock = document.getElementById('dock');
+  if (!dock) return;
+  const KEY = 'lif-dock-closed';
+  const consent = document.getElementById('consent');
+  let closed = false;
+  try { closed = sessionStorage.getItem(KEY) === '1'; } catch (e) { /* storage blocked */ }
+  const sync = () => {
+    dock.hidden = closed || (consent && !consent.hidden);
+    document.body.classList.toggle('has-dock', !dock.hidden);
+  };
+  sync();
+  if (consent) new MutationObserver(sync).observe(consent, { attributes: true, attributeFilter: ['hidden'] });
+
+  const tabs = [...dock.querySelectorAll('.dock-tab')];
+  const open = tab => tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute('aria-expanded', String(on));
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach(t => t.addEventListener('click', () => open(t.getAttribute('aria-expanded') === 'true' ? null : t)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') open(null); });
+  document.addEventListener('click', e => { if (!dock.contains(e.target)) open(null); });
+  document.getElementById('dock-close').addEventListener('click', () => {
+    closed = true;
+    try { sessionStorage.setItem(KEY, '1'); } catch (e) { /* ignore */ }
+    open(null);
+    sync();
+  });
 })();
