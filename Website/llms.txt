@@ -12,6 +12,10 @@ Let It Flow will be at IDS 2027 in Cologne, from March 16 to 20, hall 2.2, stand
 
 The company was founded by Radu-Eremia Opran, a dentist since 1994 and President of the company, and Tudor Opran, a 3D computer vision engineer who leads research and development. Contact: support@letitflow.tech.
 
+## Terms
+
+In a dental laboratory, the line Let It Flow traces is called the preparation margin, the finish line or the margin line. In French it is the limite de préparation or limite cervicale, in German the Präparationsgrenze, in Spanish the margen de preparación or línea de terminación, in Italian the margine di preparazione or linea di finitura, and in Romanian the limita de preparație. Let It Flow detects this line automatically on the intraoral scan, also when it is subgingival, traces it with the insertion axis, cuts the removable die, blocks out the undercuts and adds the die spacer for the cement gap before the crown is designed in exocad DentalCAD.
+
 ## Why the margin
 
 Poor fit at the margin is the leading cause of crown remakes. Of 1,518 remade crowns, 37.5% were sent back for a poor fit at the margin (Alkadi et al., Saudi Dental Journal, 2026). Of the errors found on 1,157 impressions, 55% were critical errors at the finish line, and the most common was gingiva covering the line (Rau et al., JADA, 2017). Without a retraction cord, two intraoral scanners lost accuracy at the margin deeper than 0.5 mm below the gingiva (Son, Son and Lee, Scientific Reports, 2022, laboratory study). In a survey of 1,777 US dentists, poor fit at the margin came first, on average, among the reasons crowns are remade (McCracken et al., JADA, 2017).
@@ -32,6 +36,7 @@ Poor fit at the margin is the leading cause of crown remakes. Of 1,518 remade cr
 - [Which scanners and CAD software it works with](https://letitflow.tech/#faq-scanners): Medit and Alliedstar scans, cases open in exocad
 - [Why the margin is hard to read on an intraoral scan](https://letitflow.tech/#faq-margin)
 - [How Let It Flow prepares a scan for CAD](https://letitflow.tech/#faq-cad)
+- [Does Let It Flow detect the margin line automatically?](https://letitflow.tech/#faq-margin-line): finish line and subgingival margin, removable die, undercut blockout, die spacer, exocad DentalCAD
 - [When it is available and how it is sold](https://letitflow.tech/#faq-price)
 - [Where to meet Let It Flow at IDS 2027](https://letitflow.tech/#faq-ids): hall 2.2, stand C078, March 16 to 20, 2027
 - [The team](https://letitflow.tech/#team)

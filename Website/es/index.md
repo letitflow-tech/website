@@ -1,6 +1,6 @@
 ---
-title: "Limpieza con IA de escaneos intraorales | Let It Flow Dental Tech"
-description: "Software de IA para laboratorios y clínicas dentales: limpieza automática de escaneos intraorales, margen subgingival resaltado y trazado, modelos listos para CAD."
+title: "Margen de preparación trazado con IA, listo en exocad | Let It Flow"
+description: "Software de IA para laboratorios dentales. Limpia el escaneo intraoral, traza el margen subgingival, corta el troquel y abre el caso en exocad para diseñar la corona."
 url: https://letitflow.tech/es/
 language: es
 ---
@@ -124,6 +124,10 @@ La sangre, la saliva o la encía pueden cubrir la línea de terminación en el m
 ### ¿Cómo prepara Let It Flow un escaneo para el CAD?
 
 El software se configura una sola vez para cada laboratorio, leyendo los ajustes de sus proyectos exocad. En cada caso elimina los restos del troquel, aparta la encía, resalta el margen subgingival y lo traza según los ajustes del laboratorio. Después corta el troquel como lo hace el laboratorio, rellena las retenciones, añade el espacio de cemento y abre el caso en exocad para su revisión.
+
+### ¿Detecta Let It Flow la línea de margen de forma automática?
+
+Sí. En cada diente preparado del escaneo intraoral, Let It Flow localiza el margen de preparación, también llamado línea de terminación o línea de margen, incluso cuando queda bajo la encía. Traza la línea y el eje de inserción según los ajustes del laboratorio, corta el troquel removible, bloquea las retenciones y añade el espacio de cemento. Después el caso se abre en exocad DentalCAD para diseñar la corona, junto al escaneo original.
 
 ### ¿Dónde encontrar a Let It Flow en la IDS 2027?
 

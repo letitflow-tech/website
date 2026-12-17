@@ -1,6 +1,6 @@
 ---
-title: "Pulizia IA delle scansioni intraorali | Let It Flow Dental Tech"
-description: "Software IA per laboratori e studi dentistici: pulizia automatica delle scansioni intraorali, margine sottogengivale evidenziato e tracciato, modelli pronti per il CAD."
+title: "Margine di preparazione tracciato con IA, pronto in exocad | Let It Flow"
+description: "Software IA per laboratori odontotecnici. Pulisce la scansione intraorale, traccia il margine sottogengivale, taglia il moncone e apre il caso in exocad."
 url: https://letitflow.tech/it/
 language: it
 ---
@@ -124,6 +124,10 @@ Sangue, saliva o gengiva possono coprire il margine al momento della scansione. 
 ### Come prepara Let It Flow una scansione per il CAD?
 
 Il software viene configurato una sola volta per ogni laboratorio, leggendo le impostazioni dei suoi progetti exocad. Per ogni caso rimuove i residui sul moncone, scosta la gengiva, evidenzia il margine sottogengivale e lo traccia secondo le impostazioni del laboratorio. Poi taglia il moncone come lo fa il laboratorio, colma i sottosquadri, aggiunge lo spazio per il cemento e apre il caso in exocad per il controllo.
+
+### Let It Flow rileva automaticamente la linea di margine?
+
+Sì. Su ogni dente preparato della scansione intraorale, Let It Flow individua il margine di preparazione, detto anche linea di finitura o linea di margine, anche quando si trova sotto la gengiva. Traccia la linea e l’asse di inserzione secondo le impostazioni del laboratorio, taglia il moncone sfilabile, blocca i sottosquadri e aggiunge lo spazio per il cemento. Il caso si apre poi in exocad DentalCAD per la progettazione della corona, accanto alla scansione originale.
 
 ### Dove incontrare Let It Flow all’IDS 2027?
 

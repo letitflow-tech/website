@@ -1,6 +1,6 @@
 ---
-title: "KI-Bereinigung von Intraoralscans | Let It Flow Dental Tech"
-description: "KI-Software für Dentallabore und Praxen: automatische Bereinigung von Intraoralscans, subgingivale Präparationsgrenze hervorgehoben und eingezeichnet, CAD-fertige Modelle."
+title: "KI erkennt die Präparationsgrenze, fertig in exocad | Let It Flow"
+description: "KI-Software für Dentallabore. Sie bereinigt den Intraoralscan, zeichnet die subgingivale Präparationsgrenze ein, sägt den Stumpf und öffnet den Fall in exocad."
 url: https://letitflow.tech/de/
 language: de
 ---
@@ -124,6 +124,10 @@ Blut, Speichel oder Zahnfleisch können die Präparationsgrenze beim Scannen ver
 ### Wie bereitet Let It Flow einen Scan für die CAD-Konstruktion vor?
 
 Die Software wird einmal pro Labor eingerichtet und liest dazu die Einstellungen seiner exocad-Projekte. Bei jedem Fall entfernt sie Rückstände am Stumpf, schiebt das Zahnfleisch zur Seite, hebt die subgingivale Präparationsgrenze hervor und zeichnet sie nach den Einstellungen des Labors ein. Danach sägt sie den Stumpf so, wie das Labor es tut, füllt die Unterschnitte auf, legt den Zementspalt an und öffnet den Fall zur Prüfung in exocad.
+
+### Erkennt Let It Flow die Präparationsgrenze automatisch?
+
+Ja. An jedem präparierten Zahn des Intraoralscans findet Let It Flow die Präparationsgrenze, auch Präparationsrand genannt, selbst wenn sie unter dem Zahnfleisch liegt. Die Software zeichnet die Grenze und die Einschubrichtung nach den Einstellungen des Labors ein, sägt den herausnehmbaren Stumpf, blockt die Unterschnitte aus und legt den Zementspalt an. Danach öffnet sich der Fall in exocad DentalCAD für die Kronenkonstruktion, neben dem Originalscan.
 
 ### Wo treffe ich Let It Flow auf der IDS 2027?
 
