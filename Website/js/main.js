@@ -15,14 +15,13 @@ const i18n = {
     "nav-demo": "The proof",
     "nav-how": "How it works",
     "nav-faq": "FAQ",
-    "nav-cta-text": "Book a demo",
-    "nav-cta-short": "Demo",
+    "nav-cta-text": "Book a meeting at IDS",
+    "nav-cta-short": "IDS 2027",
     "hero-title": "Clean margins. Zero clicks.",
-    "hero-sub": "Your scans arrive ready for crown design: the excess cut away and the gum cleared from every finish line, automatically. Nothing to click, nothing to learn.",
-    "hero-cta": "Book a demo",
+    "hero-sub": "Let It Flow cleans your scans and traces the finish line before they reach the lab. You open them ready to use in exocad, next to the original scan.",
+    "hero-cta": "Book a meeting at IDS",
     "hero-cta2": "See the proof",
-    "hero-beta": "Private beta opens on June 15, 2027.",
-    "hero-chart-note": "Reading the small print? You’d spot a bad margin too.",
+    "hero-ids": "We will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078.",
     "proof-title": "Every case, someone clears the margins by hand.",
     "proof-text": "Real lab cases. Left of the line, the raw intraoral scan; right of it, the model the lab cleaned from it, in exactly the same position. Red is what the technician cut away: the redder, the farther it lay from the final surface. The pale ring around each preparation is gum cleared off the finish line.",
     "badge-before": "Raw, as scanned",
@@ -51,13 +50,14 @@ const i18n = {
     "study3-kind": "laboratory study",
     "study-note": "In a survey of 1,777 US dentists, marginal misfit and open margins had the best mean rank among reasons for crown remakes (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Zero clicks between the scan and the design.",
-    "hiw-zero": "clicks on your side. We counted twice.",
     "hiw-s1": "The dentist scans as usual, with Medit or Alliedstar.",
     "hiw-s1-t": "Scan",
-    "hiw-s2": "Let It Flow cleans the case: excess cut away, gum cleared from every finish line.",
-    "hiw-s2-t": "Clean",
-    "hiw-s3": "The case arrives in your lab, ready for crown design.",
-    "hiw-s3-t": "Design",
+    "hiw-s2": "Let It Flow cuts away the excess, clears the gum and traces the finish line on every preparation.",
+    "hiw-s2-t": "Clean and trace",
+    "hiw-s3": "The case arrives ready to use in exocad, next to the original scan for comparison.",
+    "hiw-s3-t": "In exocad",
+    "hiw-orig": "Original scan",
+    "hiw-cleaned": "Cleaned case",
     "team-title": "Built by a dentist and an AI engineer",
     "team-sub": "Clinical experience in dentistry guides what we automate; in-house research in 3D computer vision and geometric deep learning makes it work.",
     "team-radu": "Dentist since 1994 · President",
@@ -119,14 +119,13 @@ const i18n = {
     "nav-demo": "La preuve",
     "nav-how": "Comment ça marche",
     "nav-faq": "FAQ",
-    "nav-cta-text": "Réserver une démo",
-    "nav-cta-short": "Démo",
+    "nav-cta-text": "Prendre rendez-vous à l’IDS",
+    "nav-cta-short": "IDS 2027",
     "hero-title": "Des limites nettes. Zéro clic.",
-    "hero-sub": "Vos scans arrivent prêts pour la conception de la couronne : les excès retirés et la gencive dégagée de chaque limite, automatiquement. Rien à cliquer, rien à apprendre.",
-    "hero-cta": "Réserver une démo",
+    "hero-sub": "Let It Flow nettoie vos scans et trace la limite cervicale avant qu’ils n’arrivent au laboratoire. Vous les ouvrez prêts à l’emploi dans exocad, à côté du scan d’origine.",
+    "hero-cta": "Prendre rendez-vous à l’IDS",
     "hero-cta2": "Voir la preuve",
-    "hero-beta": "La bêta privée ouvre le 15 juin 2027.",
-    "hero-chart-note": "Vous lisez les petits caractères ? Une mauvaise limite ne vous échapperait pas non plus.",
+    "hero-ids": "Nous serons à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C078.",
     "proof-title": "À chaque cas, quelqu’un dégage les limites à la main.",
     "proof-text": "De vrais cas de laboratoire. À gauche du trait, le scan intra-oral brut ; à droite, le modèle que le labo en a tiré en le nettoyant, exactement dans la même position. En rouge, ce que le prothésiste a retiré : plus c’est rouge, plus c’était loin de la surface finale. L’anneau clair autour de chaque préparation, c’est la gencive dégagée de la limite.",
     "badge-before": "Brut, tel que scanné",
@@ -155,13 +154,14 @@ const i18n = {
     "study3-kind": "étude en laboratoire",
     "study-note": "Dans une enquête auprès de 1 777 dentistes américains, le défaut d’adaptation marginale et les limites ouvertes obtiennent le meilleur rang moyen parmi les motifs de refabrication des couronnes (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Zéro clic entre le scan et la conception.",
-    "hiw-zero": "clic de votre côté. On a compté deux fois.",
     "hiw-s1": "Le dentiste scanne comme d’habitude, avec Medit ou Alliedstar.",
     "hiw-s1-t": "Scan",
-    "hiw-s2": "Let It Flow nettoie le cas : excès retirés, gencive dégagée de chaque limite.",
-    "hiw-s2-t": "Nettoyage",
-    "hiw-s3": "Le cas arrive dans votre laboratoire, prêt pour la conception de la couronne.",
-    "hiw-s3-t": "Conception",
+    "hiw-s2": "Let It Flow retire les excès, dégage la gencive et trace la limite cervicale de chaque préparation.",
+    "hiw-s2-t": "Nettoyage et tracé",
+    "hiw-s3": "Le cas arrive prêt à l’emploi dans exocad, à côté du scan d’origine pour comparer.",
+    "hiw-s3-t": "Dans exocad",
+    "hiw-orig": "Scan d’origine",
+    "hiw-cleaned": "Cas nettoyé",
     "team-title": "Conçu par un chirurgien-dentiste et un ingénieur en IA",
     "team-sub": "L'expérience clinique en dentisterie guide ce que nous automatisons ; notre recherche en vision par ordinateur 3D et en apprentissage profond géométrique le rend possible.",
     "team-radu": "Chirurgien-dentiste depuis 1994 · Président",
@@ -223,14 +223,13 @@ const i18n = {
     "nav-demo": "Der Beweis",
     "nav-how": "So funktioniert's",
     "nav-faq": "FAQ",
-    "nav-cta-text": "Demo buchen",
-    "nav-cta-short": "Demo",
+    "nav-cta-text": "Termin auf der IDS vereinbaren",
+    "nav-cta-short": "IDS 2027",
     "hero-title": "Saubere Ränder. Null Klicks.",
-    "hero-sub": "Ihre Scans kommen bereit für die Kronenkonstruktion an: Überschuss entfernt, Zahnfleisch von jeder Präparationsgrenze freigelegt, automatisch. Nichts zu klicken, nichts zu lernen.",
-    "hero-cta": "Demo buchen",
+    "hero-sub": "Let It Flow bereinigt Ihre Scans und zieht die Präparationsgrenze, bevor sie das Labor erreichen. Sie öffnen sie einsatzbereit in exocad, neben dem Originalscan.",
+    "hero-cta": "Termin auf der IDS vereinbaren",
     "hero-cta2": "Den Beweis ansehen",
-    "hero-beta": "Die private Beta startet am 15. Juni 2027.",
-    "hero-chart-note": "Sie lesen das Kleingedruckte? Einen schlechten Rand sähen Sie auch.",
+    "hero-ids": "Wir sind auf der IDS 2027 in Köln, vom 16. bis 20. März, Halle 2.2, Stand C078.",
     "proof-title": "Bei jedem Fall legt jemand die Ränder von Hand frei.",
     "proof-text": "Echte Laborfälle. Links vom Strich der rohe Intraoralscan, rechts davon das Modell, das das Labor daraus bereinigt hat, in genau derselben Lage. Rot ist, was der Techniker entfernt hat: Je röter, desto weiter lag es von der Endfläche entfernt. Der helle Ring um jede Präparation ist Zahnfleisch, das von der Präparationsgrenze entfernt wurde.",
     "badge-before": "Roh, wie gescannt",
@@ -259,13 +258,14 @@ const i18n = {
     "study3-kind": "Laborstudie",
     "study-note": "In einer Umfrage unter 1.777 US-Zahnärzten erreichten mangelhafte Randpassung und offene Ränder den besten mittleren Rang unter den Gründen für die Neuanfertigung von Kronen (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Null Klicks zwischen Scan und Konstruktion.",
-    "hiw-zero": "Klicks auf Ihrer Seite. Wir haben zweimal gezählt.",
     "hiw-s1": "Der Zahnarzt scannt wie gewohnt, mit Medit oder Alliedstar.",
     "hiw-s1-t": "Scan",
-    "hiw-s2": "Let It Flow bereitet den Fall auf: Überschuss entfernt, Zahnfleisch von jeder Präparationsgrenze freigelegt.",
-    "hiw-s2-t": "Bereinigung",
-    "hiw-s3": "Der Fall kommt in Ihrem Labor an, bereit für die Kronenkonstruktion.",
-    "hiw-s3-t": "Konstruktion",
+    "hiw-s2": "Let It Flow entfernt den Überschuss, legt das Zahnfleisch frei und zieht an jeder Präparation die Präparationsgrenze.",
+    "hiw-s2-t": "Bereinigung und Grenze",
+    "hiw-s3": "Der Fall kommt einsatzbereit in exocad an, neben dem Originalscan zum Vergleich.",
+    "hiw-s3-t": "In exocad",
+    "hiw-orig": "Originalscan",
+    "hiw-cleaned": "Bereinigter Fall",
     "team-title": "Entwickelt von einem Zahnarzt und einem KI-Ingenieur",
     "team-sub": "Klinische Erfahrung bestimmt, was wir automatisieren; eigene Forschung in 3D-Computer-Vision und geometrischem Deep Learning setzt es um.",
     "team-radu": "Zahnarzt seit 1994 · Präsident",
@@ -327,14 +327,13 @@ const i18n = {
     "nav-demo": "La prueba",
     "nav-how": "Cómo funciona",
     "nav-faq": "Preguntas",
-    "nav-cta-text": "Reservar una demo",
-    "nav-cta-short": "Demo",
+    "nav-cta-text": "Pedir cita en la IDS",
+    "nav-cta-short": "IDS 2027",
     "hero-title": "Márgenes limpios. Cero clics.",
-    "hero-sub": "Sus escaneos llegan listos para diseñar la corona: el exceso recortado y la encía despejada de cada línea de terminación, automáticamente. Nada que pulsar, nada que aprender.",
-    "hero-cta": "Reservar una demo",
+    "hero-sub": "Let It Flow limpia sus escaneos y traza la línea de terminación antes de que lleguen al laboratorio. Los abre listos para usar en exocad, junto al escaneo original.",
+    "hero-cta": "Pedir cita en la IDS",
     "hero-cta2": "Ver la prueba",
-    "hero-beta": "La beta privada abre el 15 de junio de 2027.",
-    "hero-chart-note": "¿Lee la letra pequeña? Tampoco se le escaparía un mal margen.",
+    "hero-ids": "Estaremos en la IDS 2027 en Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078.",
     "proof-title": "En cada caso, alguien despeja los márgenes a mano.",
     "proof-text": "Casos reales de laboratorio. A la izquierda de la línea, el escaneo intraoral en bruto; a la derecha, el modelo que el laboratorio limpió a partir de él, exactamente en la misma posición. El rojo es lo que el técnico recortó: cuanto más rojo, más lejos estaba de la superficie final. El anillo claro alrededor de cada preparación es encía retirada de la línea de terminación.",
     "badge-before": "Escaneo en bruto",
@@ -363,13 +362,14 @@ const i18n = {
     "study3-kind": "estudio de laboratorio",
     "study-note": "En una encuesta a 1.777 dentistas de EE. UU., el desajuste marginal y los márgenes abiertos obtuvieron el mejor rango medio entre los motivos para repetir coronas (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Cero clics entre el escaneo y el diseño.",
-    "hiw-zero": "clics por su parte. Los contamos dos veces.",
     "hiw-s1": "El dentista escanea como siempre, con Medit o Alliedstar.",
     "hiw-s1-t": "Escaneo",
-    "hiw-s2": "Let It Flow limpia el caso: exceso recortado, encía despejada de cada línea de terminación.",
-    "hiw-s2-t": "Limpieza",
-    "hiw-s3": "El caso llega a su laboratorio, listo para diseñar la corona.",
-    "hiw-s3-t": "Diseño",
+    "hiw-s2": "Let It Flow recorta el exceso, despeja la encía y traza la línea de terminación de cada preparación.",
+    "hiw-s2-t": "Limpieza y trazado",
+    "hiw-s3": "El caso llega listo para usar en exocad, junto al escaneo original para comparar.",
+    "hiw-s3-t": "En exocad",
+    "hiw-orig": "Escaneo original",
+    "hiw-cleaned": "Caso limpio",
     "team-title": "Creado por un dentista y un ingeniero de IA",
     "team-sub": "La experiencia clínica guía lo que automatizamos; nuestra investigación en visión artificial 3D y aprendizaje profundo geométrico lo hace posible.",
     "team-radu": "Dentista desde 1994 · Presidente",
@@ -431,14 +431,13 @@ const i18n = {
     "nav-demo": "La prova",
     "nav-how": "Come funziona",
     "nav-faq": "FAQ",
-    "nav-cta-text": "Prenota una demo",
-    "nav-cta-short": "Demo",
+    "nav-cta-text": "Fissare un incontro all’IDS",
+    "nav-cta-short": "IDS 2027",
     "hero-title": "Margini puliti. Zero clic.",
-    "hero-sub": "Le vostre scansioni arrivano pronte per il disegno della corona: eccessi rimossi e gengiva liberata da ogni linea di finitura, automaticamente. Niente da cliccare, niente da imparare.",
-    "hero-cta": "Prenota una demo",
+    "hero-sub": "Let It Flow pulisce le vostre scansioni e traccia la linea di finitura prima che arrivino al laboratorio. Le aprite pronte all’uso in exocad, accanto alla scansione originale.",
+    "hero-cta": "Fissare un incontro all’IDS",
     "hero-cta2": "Vedi la prova",
-    "hero-beta": "La beta privata apre il 15 giugno 2027.",
-    "hero-chart-note": "Leggete le clausole in piccolo? Un margine sbagliato non vi sfuggirebbe.",
+    "hero-ids": "Saremo all’IDS 2027 a Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078.",
     "proof-title": "In ogni caso, qualcuno libera i margini a mano.",
     "proof-text": "Casi reali di laboratorio. A sinistra della linea, la scansione intraorale grezza; a destra, il modello che il laboratorio ne ha ricavato pulendola, esattamente nella stessa posizione. Il rosso è ciò che l’odontotecnico ha rimosso: più è rosso, più era lontano dalla superficie finale. L’anello chiaro attorno a ogni preparazione è gengiva liberata dalla linea di finitura.",
     "badge-before": "Grezzo, come scansionato",
@@ -467,13 +466,14 @@ const i18n = {
     "study3-kind": "studio di laboratorio",
     "study-note": "In un sondaggio su 1.777 dentisti statunitensi, il disadattamento marginale e i margini aperti hanno ottenuto il miglior rango medio tra i motivi di rifacimento delle corone (McCracken et al., <a href=\"https://doi.org/10.1016/j.adaj.2017.06.015\" target=\"_blank\" rel=\"noopener\">JADA, 2017</a>).",
     "hiw-title": "Zero clic tra la scansione e il disegno.",
-    "hiw-zero": "clic da parte vostra. Li abbiamo contati due volte.",
     "hiw-s1": "Il dentista scansiona come sempre, con Medit o Alliedstar.",
     "hiw-s1-t": "Scansione",
-    "hiw-s2": "Let It Flow pulisce il caso: eccessi rimossi, gengiva liberata da ogni linea di finitura.",
-    "hiw-s2-t": "Pulizia",
-    "hiw-s3": "Il caso arriva nel vostro laboratorio, pronto per il disegno della corona.",
-    "hiw-s3-t": "Disegno",
+    "hiw-s2": "Let It Flow rimuove gli eccessi, libera la gengiva e traccia la linea di finitura di ogni preparazione.",
+    "hiw-s2-t": "Pulizia e tracciato",
+    "hiw-s3": "Il caso arriva pronto all’uso in exocad, accanto alla scansione originale per il confronto.",
+    "hiw-s3-t": "In exocad",
+    "hiw-orig": "Scansione originale",
+    "hiw-cleaned": "Caso pulito",
     "team-title": "Creato da un dentista e da un ingegnere IA",
     "team-sub": "L'esperienza clinica guida ciò che automatizziamo; la nostra ricerca in visione artificiale 3D e deep learning geometrico lo rende possibile.",
     "team-radu": "Dentista dal 1994 · Presidente",
@@ -589,40 +589,6 @@ function setLang(lang) {
   const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 24);
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
-})();
-
-/* ── HERO CHART ────────────────────────────────────────
-   CSS wipes the raw drawing away once (styles.css, @keyframes tide).
-   Here: the water ripples while it settles, then the chart drifts slower than the page.
-   Nothing moves with prefers-reduced-motion. */
-(function initHero() {
-  const chart = document.getElementById('hero-chart');
-  if (!chart || REDUCED_MOTION) return;
-
-  // Ripple: an SVG displacement that fades out over 3.4 s (wide screens only)
-  const disp = document.querySelector('#lif-rip feDisplacementMap');
-  const shift = document.querySelector('#lif-rip feOffset');
-  if (disp && shift && window.matchMedia('(min-width: 768px)').matches) {
-    const T = 3400, t0 = performance.now();
-    chart.classList.add('rip');
-    const step = now => {
-      const u = Math.min(1, (now - t0) / T), a = (1 - u) * (1 - u);
-      disp.setAttribute('scale', (26 * a).toFixed(1));
-      shift.setAttribute('dx', (220 * u).toFixed(1));
-      if (u < 1) requestAnimationFrame(step); else chart.classList.remove('rip');
-    };
-    requestAnimationFrame(step);
-  }
-
-  // Parallax: the chart moves at 30% of the scroll speed while the hero is on screen
-  const hero = chart.closest('.hero');
-  let ticking = false;
-  const update = () => {
-    ticking = false;
-    const y = window.scrollY;
-    if (y <= hero.offsetHeight) chart.style.transform = `translate3d(0, ${(y * 0.3).toFixed(1)}px, 0)`;
-  };
-  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
 })();
 
 /* ── COMPARE SLIDER ──────────────────────────────────
