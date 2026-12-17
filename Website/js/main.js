@@ -1310,10 +1310,12 @@ function setLang(lang) {
   const run = document.createElement('div');
   run.setAttribute('aria-hidden', 'true');
   wrap.after(run);
-  let dist = 0, start = 0, ticking = false, lastW = 0, stops = [0];
+  let dist = 0, start = 0, ticking = false, lastW = 0, stops = [0], pinTop = 0, padTop = 0;
   function update() {
     ticking = false;
     if (!dist) return;
+    // sections above are laid out late (content-visibility), so their final height is known only on the way down
+    start = sec.getBoundingClientRect().top + window.scrollY + padTop - pinTop;
     const p = Math.min(1, Math.max(0, (window.scrollY - start) / dist));
     row.style.transform = 'translate3d(' + (-p * dist).toFixed(1) + 'px,0,0)';
   }
@@ -1339,8 +1341,9 @@ function setLang(lang) {
     const top = navH + Math.max(0, (vh - navH - wh) / 2);
     sec.style.setProperty('--hs-top', top.toFixed(0) + 'px');
     run.style.height = dist.toFixed(0) + 'px';
-    const padT = parseFloat(getComputedStyle(sec).paddingTop) || 0;
-    start = sec.getBoundingClientRect().top + window.scrollY + padT - top;
+    padTop = parseFloat(getComputedStyle(sec).paddingTop) || 0;
+    pinTop = top;
+    start = sec.getBoundingClientRect().top + window.scrollY + padTop - top;
     update();
   }
   // Left-right gestures move through the cards as well: the page position drives the cards, so a sideways

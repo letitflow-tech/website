@@ -13,6 +13,15 @@
   src: url('../assets/fonts/archivo-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+/* Until Archivo arrives, Arial scaled to Archivo's widths (per weight and width, measured on a long mixed sample),
+   so the lines break at the same words and nothing moves when the web font swaps in */
+@font-face { font-family: 'Archivo Fallback'; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'); font-weight: 100 549; font-stretch: 95% 125%; size-adjust: 98%; }
+@font-face { font-family: 'Archivo Fallback'; src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('LiberationSans'), local('Arimo'); font-weight: 100 549; font-stretch: 62% 94.9%; size-adjust: 87.3%; }
+@font-face { font-family: 'Archivo Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'); font-weight: 550 749; font-stretch: 95% 125%; size-adjust: 98.5%; }
+@font-face { font-family: 'Archivo Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'); font-weight: 550 749; font-stretch: 62% 94.9%; size-adjust: 87.8%; }
+@font-face { font-family: 'Archivo Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'); font-weight: 750 900; font-stretch: 95% 125%; size-adjust: 103.5%; }
+@font-face { font-family: 'Archivo Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'); font-weight: 750 900; font-stretch: 78% 94.9%; size-adjust: 89.1%; }
+@font-face { font-family: 'Archivo Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('LiberationSans-Bold'), local('Arimo Bold'), local('Arimo-Bold'); font-weight: 750 900; font-stretch: 62% 77.9%; size-adjust: 74.8%; }
 
 :root {
   --navy:   #00195b;
@@ -27,7 +36,7 @@
   --on-navy-2: #c9d6ee;
   --line:   rgba(0, 25, 91, 0.16);
   --pad-x:  clamp(20px, 5.5vw, 80px);
-  --font:   Archivo, 'Arial Narrow', Arial, sans-serif;
+  --font:   Archivo, 'Archivo Fallback', 'Arial Narrow', Arial, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -240,6 +249,7 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   margin-top: 24px;
   overflow: hidden; /* the range thumb is 600px tall: never let it cover the case buttons */
   user-select: none;
+  container-type: inline-size;
 }
 .cmp img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; pointer-events: none; }
 .cmp-before { clip-path: inset(0 calc(100% - var(--cut) * 1%) 0 0); }
@@ -256,7 +266,7 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 }
 .cmp-tag {
   position: absolute; top: 0; margin: 0;
-  font-size: 15px; font-weight: 700; font-stretch: 87%; color: var(--navy); pointer-events: none;
+  font-size: clamp(13px, 2.4cqi, 24px); line-height: 1.15; font-weight: 700; font-stretch: 87%; color: var(--navy); pointer-events: none;
 }
 .cmp-tag-before { left: 0; }
 .cmp-tag-after { right: 0; }
@@ -389,8 +399,7 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .team-linkedin { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 15px; font-weight: 600; }
 
 /* ── PARTNERS ────────────────────────────────────── */
-.partners { background: var(--white); padding-top: 0; }
-.partners .wrap { border-top: 1px solid var(--line); padding-top: 40px; }
+.team-side { margin-top: clamp(56px, 8vw, 96px); padding-top: 40px; border-top: 1px solid var(--line); }
 .partners-label { font-size: 17px; font-weight: 700; font-stretch: 87%; color: var(--ink-2); }
 .partners-grid { list-style: none; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .partner-chip {
@@ -574,7 +583,6 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   .cta-short { display: inline; }
   .btn-nav { padding: 0 14px; }
   .fact-num { flex-basis: 100%; font-size: 56px; }
-  .cmp-tag { font-size: 13px; }
   .dock-tab { padding: 0 14px; font-size: 16px; }
   .dock-panel { padding: 22px 20px 20px; }
   .dock-panel-art { display: none; }
@@ -741,3 +749,17 @@ label.slot-btn { display: block; text-align: center; }
 
 /* Panels and messages that receive focus by script are not controls: no focus ring around them */
 .dock-panel:focus, .booking-done:focus { outline: none; }
+
+/* Wide screens: the gains stand in a column beside a smaller slider, the supporters beside the team */
+@media (min-width: 1100px) {
+  .proof .wrap { display: grid; grid-template-columns: minmax(0, 1fr) clamp(260px, 24vw, 320px); column-gap: clamp(40px, 4.5vw, 72px); }
+  .proof .wrap > * { grid-column: 1; }
+  .proof .section-title { grid-column: 1 / -1; }
+  .proof .gains { grid-column: 2; grid-row: 3; align-self: center; grid-template-columns: 1fr; gap: 32px; margin-top: 24px; }
+  .team .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); column-gap: clamp(48px, 6vw, 96px); align-items: start; }
+  .team .wrap > * { grid-column: 1; }
+  .team .wrap > .team-side { grid-column: 2; grid-row: 1 / span 3; align-self: center; margin-top: 0; padding: 0 0 0 clamp(32px, 4vw, 56px); border-top: 0; border-left: 1px solid var(--line); }
+}
+
+/* Sections well below the first screen are laid out when the visitor comes near them, not at page load */
+.proof, .studies, .team, .faq, .beta, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
