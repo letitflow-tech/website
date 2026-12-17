@@ -28,7 +28,7 @@ Contact on the site: support@letitflow.tech only (never a personal phone number)
 
 ## Contact form
 
-The form posts to `/api/contact` ([netlify/functions/contact.mjs](netlify/functions/contact.mjs), logic in [netlify/lib/contact-core.mjs](netlify/lib/contact-core.mjs)). The address is checked (format, then the domain's mail servers), a summary is mailed to the visitor from support@letitflow.tech through Microsoft Graph, and the message waits in Netlify Blobs. Every 5 minutes on the live site, [contact-check.mjs](netlify/functions/contact-check.mjs) looks for a non-delivery report in the support@ inbox: none after 10 minutes and the message goes to Telegram, a bounce drops it. If the inbox cannot be read for 30 minutes, the message goes to Telegram marked as not checked. On a deploy preview, where scheduled functions do not run, `POST /api/contact-check` runs the same check by hand. Tests: `npm test`.
+The form posts to `/api/contact` ([netlify/functions/contact.mjs](netlify/functions/contact.mjs), logic in [netlify/lib/contact-core.mjs](netlify/lib/contact-core.mjs)). The address is checked (format, then the domain's mail servers), a summary is mailed to the visitor from noreply@letitflow.tech through Microsoft Graph (replies go to support@), and the message waits in Netlify Blobs. Every 5 minutes on the live site, [contact-check.mjs](netlify/functions/contact-check.mjs) looks for a non-delivery report in the noreply@ inbox: none after 10 minutes and the message goes to Telegram, a bounce drops it. If the inbox cannot be read for 30 minutes, the message goes to Telegram marked as not checked. On a deploy preview, where scheduled functions do not run, `POST /api/contact-check` runs the same check by hand. Tests: `npm test`.
 
 Environment variables (Netlify → Site configuration → Environment variables, scope Functions), never in this repository:
 
@@ -37,21 +37,22 @@ Environment variables (Netlify → Site configuration → Environment variables,
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | the bot and the chat that receive the messages |
 | `MS_TENANT_ID`, `MS_CLIENT_ID` | the Directory (tenant) ID and the Application (client) ID of the app registration below |
 | `MS_CLIENT_SECRET` | its client secret (it expires: note the date) |
-| `MAIL_FROM` | `support@letitflow.tech` |
+| `MAIL_FROM` | `noreply@letitflow.tech`, a shared mailbox (no licence, no sign-in) that sends the summaries and receives their bounces |
+| `REPLY_TO` | `support@letitflow.tech`, where the visitor's reply to the summary goes |
 
 Without the four `MS_*`/`MAIL_FROM` values the address is still checked (format, then the domain's mail servers), then the message goes straight to Telegram. Only the summary e-mail can show that the mailbox itself exists.
 
 Microsoft setup, by the tenant admin:
 
 1. Microsoft Entra admin center → App registrations → New registration, single tenant, no redirect URI. Certificates & secrets → New client secret. Do **not** add Mail.Send or Mail.Read under API permissions: granted there they cover every mailbox of the tenant.
-2. Give the app the two mailbox rights for support@ only, with RBAC for Applications in Exchange Online ([Microsoft Learn](https://learn.microsoft.com/en-us/exchange/permissions-exo/application-rbac)). In PowerShell, `Connect-ExchangeOnline`, then, with the Application ID and the Object ID shown under Enterprise applications:
+2. Create the shared mailbox noreply@letitflow.tech (`New-Mailbox -Shared -Name "Let It Flow noreply" -DisplayName "Let It Flow" -Alias noreply -PrimarySmtpAddress noreply@letitflow.tech`), then give the app the two mailbox rights for noreply@ only, with RBAC for Applications in Exchange Online ([Microsoft Learn](https://learn.microsoft.com/en-us/exchange/permissions-exo/application-rbac)). In PowerShell, `Connect-ExchangeOnline`, then, with the Application ID and the Object ID shown under Enterprise applications:
 
 ```
 New-ServicePrincipal -AppId <application id> -ObjectId <enterprise app object id> -DisplayName "letitflow.tech contact form"
-New-ManagementScope -Name "Contact form mailbox" -RecipientRestrictionFilter "PrimarySmtpAddress -eq 'support@letitflow.tech'"
+New-ManagementScope -Name "Contact form mailbox" -RecipientRestrictionFilter "PrimarySmtpAddress -eq 'noreply@letitflow.tech'"
 New-ManagementRoleAssignment -App <enterprise app object id> -Role "Application Mail.Send" -CustomResourceScope "Contact form mailbox"
 New-ManagementRoleAssignment -App <enterprise app object id> -Role "Application Mail.Read" -CustomResourceScope "Contact form mailbox"
-Test-ServicePrincipalAuthorization -Identity <enterprise app object id> -Resource support@letitflow.tech
+Test-ServicePrincipalAuthorization -Identity <enterprise app object id> -Resource noreply@letitflow.tech
 ```
 
-The rights take 30 minutes to 2 hours to apply. support@ must be a mailbox of its own (a shared mailbox is enough), not only an alias of another mailbox, or the scope will not match it.
+The rights take 30 minutes to 2 hours to apply. The app can then send and read in noreply@ only: support@ and every other mailbox stay out of its reach.

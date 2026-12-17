@@ -72,7 +72,7 @@ const tokenCall = calls.find(c => c.url.startsWith('https://login.microsoftonlin
 ok(tokenCall.url === 'https://login.microsoftonline.com/tid/oauth2/v2.0/token'); ok(tokenCall.opt.body.includes('client_secret=sec&'), 'secret trimmed');
 ok(tokenCall.opt.body.includes('grant_type=client_credentials') && tokenCall.opt.body.includes('scope=https%3A%2F%2Fgraph.microsoft.com%2F.default'));
 const sent = JSON.parse(mails()[0].opt.body); eq(sent.message.toRecipients, [{ emailAddress: { address: 'Anne@Lab.fr' } }]);
-eq(sent.message.body.contentType, 'Text'); ok(sent.message.body.content.includes('> Bonjour, un essai.'));
+eq(sent.message.replyTo, undefined, 'no reply-to without REPLY_TO'); eq(sent.message.body.contentType, 'Text'); ok(sent.message.body.content.includes('> Bonjour, un essai.'));
 eq(mails()[0].opt.headers.authorization, 'Bearer AT');
 const pend = [...s.m.keys()].filter(k => k.startsWith('pending/')); eq(pend.length, 1); eq(tg().length, 0);
 const ref = JSON.parse(s.m.get(pend[0])).ref; ok(/^[A-HJ-NP-Z2-9]{6}$/.test(ref), ref); ok(sent.message.subject.endsWith(`(réf. ${ref})`));
@@ -137,4 +137,10 @@ eq(await j(await call('{bad')), [400, { ok: false, error: 'body' }]); eq(await j
 eq(await j(await call({ email: 'a@lab.fr', message: 'spam', website: 'x' })), [200, { ok: true }]);
 const fnNow = (await import(base + '/netlify/functions/contact-check-now.mjs')).default;
 eq((await fnNow(new Request('https://letitflow.tech/api/contact-check', { method: 'POST' }), { deploy: { context: 'production' } })).status, 404, 'hand check absent on the live site');
+// REPLY_TO: the summary comes from a no-reply mailbox, the visitor's reply goes to support@
+{ const c2 = []; const f2 = async (url, opt) => { c2.push({ url, opt }); return new Response(null, { status: 202 }); };
+  const env2 = { ...MS, MAIL_FROM: 'noreply@letitflow.tech', REPLY_TO: ' support@letitflow.tech ' };
+  eq(await core.sendRecap(env2, f2, 'AT', 'anne@lab.fr', { subject: 's', body: 'b' }), { ok: true });
+  ok(c2[0].url === 'https://graph.microsoft.com/v1.0/users/noreply%40letitflow.tech/sendMail', c2[0].url);
+  eq(JSON.parse(c2[0].opt.body).message.replyTo, [{ emailAddress: { address: 'support@letitflow.tech' } }]); }
 console.info(`contact form: ${n} checks ok`);

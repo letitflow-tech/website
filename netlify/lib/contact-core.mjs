@@ -3,6 +3,7 @@
 // 2. The message waits in Netlify Blobs. Ten minutes later a scheduled check looks for a non-delivery report in the support@
 //    inbox: none means the address receives mail, so the message goes to our Telegram chat. A bounce drops it.
 // Until the Microsoft app is set up (MS_TENANT_ID, MS_CLIENT_ID, MS_CLIENT_SECRET, MAIL_FROM), messages go straight to Telegram.
+// REPLY_TO (optional): where the visitor's reply to the summary goes, when MAIL_FROM is a no-reply mailbox.
 import { createHash, randomInt } from 'node:crypto';
 
 export const WAIT_MS = 10 * 60 * 1000;          // a mailbox that does not exist bounces within minutes
@@ -96,7 +97,9 @@ export async function sendRecap(env, fetch, token, to, mail) {
   const r = await fetch(graph(env, '/sendMail'), {
     method: 'POST', headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
     body: JSON.stringify({ message: { subject: mail.subject, body: { contentType: 'Text', content: mail.body },
-      toRecipients: [{ emailAddress: { address: to } }] }, saveToSentItems: true }),
+      toRecipients: [{ emailAddress: { address: to } }],
+      // replies go to REPLY_TO (support@) when MAIL_FROM is a mailbox nobody reads
+      ...(trim(env.REPLY_TO) ? { replyTo: [{ emailAddress: { address: trim(env.REPLY_TO) } }] } : {}) }, saveToSentItems: true }),
   });
   if (r.status === 202 || r.ok) return { ok: true };
   const j = await r.json().catch(() => ({})); const code = (j.error && j.error.code) || '';
@@ -104,7 +107,7 @@ export async function sendRecap(env, fetch, token, to, mail) {
   return { ok: false, error: /InvalidRecipient/i.test(code) ? 'email' : 'send' };
 }
 
-// Non-delivery reports in the support@ inbox since a given time: message class REPORT.IPM.Note.NDR
+// Non-delivery reports in the MAIL_FROM inbox since a given time: message class REPORT.IPM.Note.NDR
 export async function bounces(env, fetch, token, since) {
   const q = new URLSearchParams({ $filter: `receivedDateTime ge ${new Date(since).toISOString()}`, $top: '50',
     $select: 'subject,bodyPreview,receivedDateTime', $expand: "singleValueExtendedProperties($filter=id eq 'String 0x001A')" });
