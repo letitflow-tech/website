@@ -1,0 +1,39 @@
+# Let It Flow Dental Tech
+
+> Let It Flow is AI software that prepares intraoral scans for dental laboratories. Every intraoral scan arrives cleaned, with the margin already traced, and opens in exocad for checking. The company is Let It Flow Dental Tech SAS, based in Pamiers, France.
+
+Let It Flow is designed first for dental laboratories, and also for dentists who design restorations in their practice. The dentist takes the scan as usual, with Medit or Alliedstar. Let It Flow removes the residue left on the die (blood, saliva or a fragment of gingiva), moves aside the gingiva that covers the finish line and traces the margin to the settings of the lab. The die is then cut the way the lab cuts its own, ready to print. Undercuts are blocked out first, then the cement gap is added. Every case comes with the untouched original scan, so that the technician can see what the scanner really recorded.
+
+The software is set up once for each lab. It reads the settings of the lab's exocad projects, practice by practice, and learns how the lab prepares its dies.
+
+The product is in development. The beta opens on June 15, 2027. Each product will be sold as a monthly or yearly subscription, with a 14-day free trial on the lab's own scans. Labs can become development partners and test Let It Flow on their own scans before the launch.
+
+Let It Flow will be at IDS 2027 in Cologne, from March 16 to 20, hall 2.2, stand C078. Meetings of half an hour at the stand can be booked on the website.
+
+The company was founded by Radu-Eremia Opran, a dentist since 1994 and President of the company, and Tudor Opran, a 3D computer vision engineer who leads research and development. Contact: support@letitflow.tech.
+
+## Why the margin
+
+Poor fit at the margin is the leading cause of crown remakes. Of 1,518 remade crowns, 37.5% were sent back for a poor fit at the margin (Alkadi et al., Saudi Dental Journal, 2026). Of the errors found on 1,157 impressions, 55% were critical errors at the finish line, and the most common was gingiva covering the line (Rau et al., JADA, 2017). From 0.5 mm below the gingiva, the scan starts to lose accuracy at the margin (Son, Son and Lee, Scientific Reports, 2022). In a survey of 1,777 US dentists, poor fit at the margin came first among the reasons crowns are remade (McCracken et al., JADA, 2017).
+
+## Pages
+
+- [Let It Flow, English](https://letitflow.tech/): the product, the evidence, how it works, questions and answers, meetings at IDS 2027
+- [Let It Flow, français](https://letitflow.tech/fr/)
+- [Let It Flow, Deutsch](https://letitflow.tech/de/)
+- [Let It Flow, español](https://letitflow.tech/es/)
+- [Let It Flow, italiano](https://letitflow.tech/it/)
+- [Let It Flow, română](https://letitflow.tech/ro/)
+
+## Sources
+
+- [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
+- [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
+- [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x)
+- [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015)
+
+## Optional
+
+- [Privacy policy](https://letitflow.tech/confidentialite.html)
+- [Legal notice](https://letitflow.tech/mentions-legales.html)
+- [LinkedIn](https://www.linkedin.com/company/letitflow-dental-technologies/)

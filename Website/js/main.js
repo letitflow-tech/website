@@ -913,15 +913,25 @@ function setLang(lang) {
   const before = box.querySelector('.cmp-before');
   const after = box.querySelector('.cmp-after');
   const btns = document.querySelectorAll('.case-btn');
-  const url = (img, n, kind) => img.src.replace(/case-\d-(raw|clean)\.webp$/, `case-${n}-${kind}.webp`);
+  const FULL_W = { 1: 1125, 2: 1061 };   // width of the full-size render of each case
+  const swap = (img, n, kind) => {
+    const base = img.getAttribute('srcset').match(/^(.*?)case-/)[1];
+    img.srcset = `${base}case-${n}-${kind}-720.webp 720w, ${base}case-${n}-${kind}.webp ${FULL_W[n]}w`;
+    img.src = `${base}case-${n}-${kind}.webp`;
+  };
   btns.forEach(b => b.addEventListener('click', () => {
     const n = b.dataset.case;
-    before.src = url(before, n, 'raw');
-    after.src = url(after, n, 'clean');
+    swap(before, n, 'raw');
+    swap(after, n, 'clean');
     btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   }));
+  // warm the cache with the size this screen actually uses
   window.addEventListener('load', () => btns.forEach(b => {
-    ['raw', 'clean'].forEach(k => { const i = new Image(); i.src = url(before, b.dataset.case, k); });
+    const small = /-720\.webp/.test(before.currentSrc);
+    ['raw', 'clean'].forEach(k => {
+      const i = new Image();
+      i.src = before.src.replace(/case-\d-(raw|clean)\.webp$/, `case-${b.dataset.case}-${k}${small ? '-720' : ''}.webp`);
+    });
   }));
 })();
 

@@ -119,6 +119,7 @@ def localize_paths(h, lang):
     for a in ('href="css/', 'src="js/', 'href="assets/', 'src="assets/', 'srcset="assets/',
               'href="favicon.ico"', 'href="confidentialite.html"', 'href="mentions-legales.html"'):
         h = h.replace(a, a.replace('"', '"../', 1))
+    h = h.replace(', assets/', ', ../assets/')   # second and later srcset candidates
     h = h.replace('aria-label="Let It Flow Dental Tech — homepage"', f'aria-label="Let It Flow Dental Tech — {m["home"]}"')
     h = h.replace(' on LinkedIn"', m["on-linkedin"])
     return h

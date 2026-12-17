@@ -474,10 +474,10 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   border: 1.5px solid transparent; border-radius: 3px;
   font-size: 15px; color: var(--ink-2); cursor: pointer;
 }
-.cal-day--available { color: var(--ink); font-weight: 700; }
+.cal-day--available { color: var(--ink); font-weight: 700; background: #eaf3fe; }
 .cal-day--available:hover { border-color: var(--navy); }
 .cal-day--selected { background: var(--navy) !important; color: var(--on-navy) !important; border-color: var(--navy) !important; }
-.cal-day--disabled { color: rgba(0, 25, 91, 0.25); cursor: not-allowed; }
+.cal-day--disabled { color: #646d89; cursor: not-allowed; }
 .cal-day--empty { cursor: default; }
 .booking-slots { display: flex; flex-direction: column; gap: 14px; padding: 24px; }
 .slots-title { font-size: 15px; font-weight: 600; color: var(--ink-2); }
