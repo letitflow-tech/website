@@ -15,7 +15,8 @@ export default async (req) => {
   const message = String(data.message || '').trim();
   if (email.length > 254 || !EMAIL.test(email)) return reply({ ok: false, error: 'email' }, 400);
   if (message.length < 2 || message.length > 3500) return reply({ ok: false, error: 'message' }, 400);
-  const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
+  // trimmed: a space or line break pasted with a value makes Telegram refuse the request
+  const token = (process.env.TELEGRAM_BOT_TOKEN || '').trim(), chat = (process.env.TELEGRAM_CHAT_ID || '').trim();
   if (!token || !chat) return reply({ ok: false, error: 'setup' }, 503);
   const lang = String(data.lang || '').slice(0, 5), page = String(data.page || '').slice(0, 80);
   const text = `Message from letitflow.tech (${lang || '?'}, ${page || '/'})\nReply to: ${email}\n\n${message}`;
@@ -24,7 +25,12 @@ export default async (req) => {
     headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }),
   });
-  if (!r.ok) return reply({ ok: false, error: 'send' }, 502);
+  if (!r.ok) {
+    // Telegram says why it refused (wrong token, unknown chat, bot blocked): written to the function log, never the token
+    const why = await r.json().catch(() => ({}));
+    console.error('telegram refused', r.status, why.description || '');
+    return reply({ ok: false, error: 'send' }, 502);
+  }
   return reply({ ok: true });
 };
 
