@@ -16,4 +16,3 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://letitflow.tech/sitemap.xml
-Agentmap: https://letitflow.tech/.well-known/ai-catalog.json
