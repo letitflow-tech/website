@@ -17,13 +17,11 @@ const i18n = {
     "nav-faq": "FAQ",
     "nav-cta-text": "Book a meeting at IDS",
     "nav-cta-short": "IDS 2027",
-    "hero-title": "Your scans arrive clean, the margin already traced.",
-    "hero-sub": "Let It Flow cleans every intraoral scan before it reaches you and traces the finish line. You open the case in exocad next to the original scan and go straight to the crown.",
+    "hero-title": "Every intraoral scan reaches your lab clean, the margin already traced.",
     "hero-cta": "Book a meeting at IDS",
     "hero-cta2": "See the proof",
     "hero-ids": "We will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078.",
-    "proof-title": "Every case, someone clears the margins by hand.",
-    "proof-text": "Real lab cases. Left of the line, the raw scan as it came off the scanner. On the right, the same case cleaned by a technician, in the same position. Red shows what was cut away, and the redder it is, the farther it lay from the final surface. That is the work Let It Flow does instead.",
+    "proof-title": "No more marking the margin by hand. Let It Flow does it for you.",
     "badge-before": "Raw, as scanned",
     "badge-after": "Cleaned",
     "cases-label": "Choose a case",
@@ -53,13 +51,13 @@ const i18n = {
     "study3-kind": "laboratory study",
     "study4-num": "1,777",
     "study4-text": "US dentists surveyed put poor fit at the margin at the top of the reasons crowns are remade.",
-    "study4-lif": "Let It Flow starts every case there. The margin is already cleared and traced when your technician opens the file.",
+    "study4-lif": "Let It Flow starts every case there. The margin is already brought out and traced when your technician opens the file.",
     "study4-kind": "survey",
     "hiw-title": "Set up once, to fit your lab. Then every case arrives ready, your way.",
     "hiw-once": "Once",
     "hiw-each": "For every case",
     "hiw-setup-t": "Your lab profile",
-    "hiw-setup": "In one click, the software reads the settings of your exocad projects, practice by practice, and learns how you make your dies. Never the scans.",
+    "hiw-setup": "In one click, the software reads the settings of your exocad projects, practice by practice, and learns how you make your dies.",
     "hiw-s1-t": "The scan comes in",
     "hiw-s1": "The dentist scans as usual, with Medit or Alliedstar. Blood, saliva or a scrap of gum can stick to the die.",
     "hiw-s2-t": "Cleaned and traced",
@@ -105,6 +103,7 @@ const i18n = {
     "bform-lbl-email": "Email",
     "bform-submit": "Confirm the meeting",
     "rdv-before": "Want to talk before the fair? <a href=\"mailto:support@letitflow.tech\">Write to us</a>.",
+    "rdv-done": "Your meeting: {date} at {time}, Cologne time. IDS 2027, hall 2.2, stand C078. Finish booking in the Calendly tab that just opened, the confirmation comes by email.",
     "slots-pick": "Select a date first",
     "footer-tagline": "AI preprocessing of intraoral scans for dental labs and clinics.",
     "footer-col1-title": "Product",
@@ -124,6 +123,9 @@ const i18n = {
     "dock-collab": "Collaborate",
     "dock-login": "Log in",
     "dock-close": "Close",
+    "dock-open": "Collaborate or log in",
+    "dock-contact": "Contact us",
+    "dock-mail": "Write to us",
     "collab-title": "Become a development partner lab",
     "collab-text": "Try Let It Flow on your own scans before the launch and help us shape it. Built with you, it will fit the way your lab works, and you will get preferential terms when it comes out.",
     "collab-cta": "Contact us",
@@ -142,13 +144,11 @@ const i18n = {
     "nav-faq": "FAQ",
     "nav-cta-text": "Prendre rendez-vous à l’IDS",
     "nav-cta-short": "IDS 2027",
-    "hero-title": "Vos scans arrivent propres, la limite déjà tracée.",
-    "hero-sub": "Let It Flow nettoie chaque scan intra-oral avant qu’il n’arrive chez vous et trace la limite cervicale. Vous ouvrez le cas dans exocad, à côté du scan d’origine, et vous passez directement à la couronne.",
+    "hero-title": "Chaque scan intra-oral arrive au labo propre, la limite déjà tracée.",
     "hero-cta": "Prendre rendez-vous à l’IDS",
     "hero-cta2": "Voir la preuve",
     "hero-ids": "Nous serons à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C078.",
-    "proof-title": "À chaque cas, quelqu’un dégage les limites à la main.",
-    "proof-text": "De vrais cas de laboratoire. À gauche du trait, le scan brut tel qu’il sort du scanner. À droite, le même cas nettoyé par un prothésiste, dans la même position. Le rouge montre ce qu’il a enlevé, et plus c’est rouge, plus c’était loin de la surface finale. C’est ce travail que Let It Flow fait à sa place.",
+    "proof-title": "Plus besoin de mettre la limite en évidence à la main. Let It Flow le fait pour vous.",
     "badge-before": "Brut, tel que scanné",
     "badge-after": "Nettoyé",
     "cases-label": "Choisir un cas",
@@ -178,13 +178,13 @@ const i18n = {
     "study3-kind": "étude en laboratoire",
     "study4-num": "1 777",
     "study4-text": "dentistes américains interrogés placent le défaut d’adaptation à la limite en tête des causes de refabrication des couronnes.",
-    "study4-lif": "Let It Flow commence chaque cas par là. La limite est déjà dégagée et tracée quand le prothésiste ouvre le dossier.",
+    "study4-lif": "Let It Flow commence chaque cas par là. La limite est déjà mise en évidence et tracée quand le prothésiste ouvre le dossier.",
     "study4-kind": "enquête",
     "hiw-title": "Réglé une fois, sur mesure pour votre labo. Ensuite, chaque cas arrive prêt, à votre façon.",
     "hiw-once": "Une fois",
     "hiw-each": "Pour chaque cas",
     "hiw-setup-t": "Votre profil labo",
-    "hiw-setup": "En un clic, le logiciel lit les réglages de vos projets exocad, cabinet par cabinet, et apprend comment vous faites vos moignons. Jamais les scans.",
+    "hiw-setup": "En un clic, le logiciel lit les réglages de vos projets exocad, cabinet par cabinet, et apprend comment vous faites vos moignons.",
     "hiw-s1-t": "Le scan arrive",
     "hiw-s1": "Le dentiste scanne comme d’habitude, avec Medit ou Alliedstar. Du sang, de la salive ou un bout de gencive peuvent rester collés au moignon.",
     "hiw-s2-t": "Nettoyé et tracé",
@@ -230,6 +230,7 @@ const i18n = {
     "bform-lbl-email": "E-mail",
     "bform-submit": "Confirmer le rendez-vous",
     "rdv-before": "Envie d’en parler avant le salon ? <a href=\"mailto:support@letitflow.tech\">Écrivez-nous</a>.",
+    "rdv-done": "Votre rendez-vous : {date} à {time}, heure de Cologne. IDS 2027, hall 2.2, stand C078. Terminez la réservation dans l’onglet Calendly qui vient de s’ouvrir, la confirmation arrive par e-mail.",
     "slots-pick": "Sélectionnez une date",
     "footer-tagline": "Prétraitement par IA des empreintes intra-orales pour laboratoires et cabinets dentaires.",
     "footer-col1-title": "Produit",
@@ -249,6 +250,9 @@ const i18n = {
     "dock-collab": "Collaborer",
     "dock-login": "Connexion",
     "dock-close": "Fermer",
+    "dock-open": "Collaborer ou se connecter",
+    "dock-contact": "Nous contacter",
+    "dock-mail": "Nous écrire",
     "collab-title": "Devenez laboratoire partenaire de développement",
     "collab-text": "Testez Let It Flow sur vos propres scans avant le lancement et aidez-nous à le façonner. Construit avec vous, il collera à la façon dont votre labo travaille, et vous profiterez de conditions préférentielles à sa sortie.",
     "collab-cta": "Nous contacter",
@@ -267,13 +271,11 @@ const i18n = {
     "nav-faq": "FAQ",
     "nav-cta-text": "Termin auf der IDS vereinbaren",
     "nav-cta-short": "IDS 2027",
-    "hero-title": "Ihre Scans kommen sauber an, die Präparationsgrenze schon gezogen.",
-    "hero-sub": "Let It Flow bereinigt jeden Intraoralscan, bevor er bei Ihnen ankommt, und zieht die Präparationsgrenze. Sie öffnen den Fall in exocad neben dem Originalscan und machen direkt mit der Krone weiter.",
+    "hero-title": "Jeder Intraoralscan kommt sauber im Labor an, die Präparationsgrenze schon gezogen.",
     "hero-cta": "Termin auf der IDS vereinbaren",
     "hero-cta2": "Den Beweis ansehen",
     "hero-ids": "Wir sind auf der IDS 2027 in Köln, vom 16. bis 20. März, Halle 2.2, Stand C078.",
-    "proof-title": "Bei jedem Fall legt jemand die Ränder von Hand frei.",
-    "proof-text": "Echte Laborfälle. Links vom Strich der Rohscan, so wie er aus dem Scanner kam. Rechts derselbe Fall, von einem Zahntechniker bereinigt, in derselben Lage. Rot zeigt, was entfernt wurde, und je röter, desto weiter lag es von der Endfläche entfernt. Genau diese Arbeit übernimmt Let It Flow.",
+    "proof-title": "Nie mehr die Präparationsgrenze von Hand markieren. Let It Flow macht das für Sie.",
     "badge-before": "Roh, wie gescannt",
     "badge-after": "Bereinigt",
     "cases-label": "Fall auswählen",
@@ -303,13 +305,13 @@ const i18n = {
     "study3-kind": "Laborstudie",
     "study4-num": "1.777",
     "study4-text": "befragte US-Zahnärzte setzen die mangelhafte Passung am Rand an die Spitze der Gründe, warum Kronen neu angefertigt werden.",
-    "study4-lif": "Let It Flow beginnt jeden Fall genau dort. Die Grenze ist schon freigelegt und gezogen, wenn der Techniker den Fall öffnet.",
+    "study4-lif": "Let It Flow beginnt jeden Fall genau dort. Die Grenze ist schon hervorgehoben und gezogen, wenn der Techniker den Fall öffnet.",
     "study4-kind": "Umfrage",
     "hiw-title": "Einmal auf Ihr Labor abgestimmt. Danach kommt jeder Fall fertig an, so wie Sie arbeiten.",
     "hiw-once": "Einmal",
     "hiw-each": "Für jeden Fall",
     "hiw-setup-t": "Ihr Laborprofil",
-    "hiw-setup": "Mit einem Klick liest die Software die Einstellungen Ihrer exocad-Projekte, Praxis für Praxis, und lernt, wie Sie Ihre Stümpfe anlegen. Nie die Scans.",
+    "hiw-setup": "Mit einem Klick liest die Software die Einstellungen Ihrer exocad-Projekte, Praxis für Praxis, und lernt, wie Sie Ihre Stümpfe anlegen.",
     "hiw-s1-t": "Der Scan kommt an",
     "hiw-s1": "Die Praxis scannt wie gewohnt, mit Medit oder Alliedstar. Blut, Speichel oder ein Stück Zahnfleisch können am Stumpf haften.",
     "hiw-s2-t": "Bereinigt und gezogen",
@@ -355,6 +357,7 @@ const i18n = {
     "bform-lbl-email": "E-Mail",
     "bform-submit": "Termin bestätigen",
     "rdv-before": "Lieber schon vor der Messe sprechen? <a href=\"mailto:support@letitflow.tech\">Schreiben Sie uns</a>.",
+    "rdv-done": "Ihr Termin: {date} um {time} Uhr Kölner Zeit. IDS 2027, Halle 2.2, Stand C078. Schließen Sie die Buchung im gerade geöffneten Calendly-Tab ab, die Bestätigung kommt per E-Mail.",
     "slots-pick": "Bitte zuerst ein Datum wählen",
     "footer-tagline": "KI-Aufbereitung von Intraoralscans für Dentallabore und Praxen.",
     "footer-col1-title": "Produkt",
@@ -374,6 +377,9 @@ const i18n = {
     "dock-collab": "Zusammenarbeiten",
     "dock-login": "Anmelden",
     "dock-close": "Schließen",
+    "dock-open": "Zusammenarbeiten oder anmelden",
+    "dock-contact": "Kontakt",
+    "dock-mail": "Schreiben Sie uns",
     "collab-title": "Werden Sie Entwicklungspartner-Labor",
     "collab-text": "Testen Sie Let It Flow vor dem Start mit Ihren eigenen Scans und gestalten Sie es mit. Mit Ihnen entwickelt, passt es zur Arbeitsweise Ihres Labors, und Sie erhalten zum Marktstart Vorzugskonditionen.",
     "collab-cta": "Kontakt aufnehmen",
@@ -392,13 +398,11 @@ const i18n = {
     "nav-faq": "Preguntas",
     "nav-cta-text": "Pedir cita en la IDS",
     "nav-cta-short": "IDS 2027",
-    "hero-title": "Sus escaneos llegan limpios, con la línea de terminación ya trazada.",
-    "hero-sub": "Let It Flow limpia cada escaneo intraoral antes de que llegue a su laboratorio y traza la línea de terminación. Abre el caso en exocad junto al escaneo original y pasa directamente a la corona.",
+    "hero-title": "Cada escaneo intraoral llega al laboratorio limpio, con el margen ya trazado.",
     "hero-cta": "Pedir cita en la IDS",
     "hero-cta2": "Ver la prueba",
     "hero-ids": "Estaremos en la IDS 2027 en Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078.",
-    "proof-title": "En cada caso, alguien despeja los márgenes a mano.",
-    "proof-text": "Casos reales de laboratorio. A la izquierda de la línea, el escaneo en bruto tal como salió del escáner. A la derecha, el mismo caso limpiado por un técnico, en la misma posición. El rojo muestra lo que se recortó, y cuanto más rojo, más lejos estaba de la superficie final. Ese es el trabajo que Let It Flow hace por él.",
+    "proof-title": "Se acabó marcar el margen a mano. Let It Flow lo hace por usted.",
     "badge-before": "Escaneo en bruto",
     "badge-after": "Limpio",
     "cases-label": "Elegir un caso",
@@ -428,13 +432,13 @@ const i18n = {
     "study3-kind": "estudio de laboratorio",
     "study4-num": "1.777",
     "study4-text": "dentistas de EE. UU. encuestados sitúan el mal ajuste en el margen en el primer puesto de los motivos para rehacer coronas.",
-    "study4-lif": "Let It Flow empieza cada caso por ahí. El margen ya está despejado y trazado cuando el técnico abre el caso.",
+    "study4-lif": "Let It Flow empieza cada caso por ahí. El margen ya está resaltado y trazado cuando el técnico abre el caso.",
     "study4-kind": "encuesta",
     "hiw-title": "Se ajusta una vez, a la medida de su laboratorio. Después, cada caso llega listo, a su manera.",
     "hiw-once": "Una vez",
     "hiw-each": "Para cada caso",
     "hiw-setup-t": "El perfil de su laboratorio",
-    "hiw-setup": "En un clic, el software lee los ajustes de sus proyectos exocad, clínica por clínica, y aprende cómo hace sus muñones. Nunca los escaneos.",
+    "hiw-setup": "En un clic, el software lee los ajustes de sus proyectos exocad, clínica por clínica, y aprende cómo hace sus muñones.",
     "hiw-s1-t": "Llega el escaneo",
     "hiw-s1": "El dentista escanea como siempre, con Medit o Alliedstar. Sangre, saliva o un trozo de encía pueden quedar pegados al muñón.",
     "hiw-s2-t": "Limpio y trazado",
@@ -480,6 +484,7 @@ const i18n = {
     "bform-lbl-email": "Correo electrónico",
     "bform-submit": "Confirmar la cita",
     "rdv-before": "¿Prefiere hablar antes de la feria? <a href=\"mailto:support@letitflow.tech\">Escríbanos</a>.",
+    "rdv-done": "Su cita: {date} a las {time}, hora de Colonia. IDS 2027, pabellón 2.2, stand C078. Termine la reserva en la pestaña de Calendly que se acaba de abrir, la confirmación llega por correo.",
     "slots-pick": "Seleccione primero una fecha",
     "footer-tagline": "Preprocesamiento con IA de escaneos intraorales para laboratorios y clínicas dentales.",
     "footer-col1-title": "Producto",
@@ -499,6 +504,9 @@ const i18n = {
     "dock-collab": "Colaborar",
     "dock-login": "Iniciar sesión",
     "dock-close": "Cerrar",
+    "dock-open": "Colaborar o iniciar sesión",
+    "dock-contact": "Contacto",
+    "dock-mail": "Escríbanos",
     "collab-title": "Hágase laboratorio socio de desarrollo",
     "collab-text": "Pruebe Let It Flow con sus propios escaneos antes del lanzamiento y ayúdenos a darle forma. Hecho con usted, se ajustará a la manera de trabajar de su laboratorio, y tendrá condiciones preferentes cuando salga.",
     "collab-cta": "Contáctenos",
@@ -517,13 +525,11 @@ const i18n = {
     "nav-faq": "FAQ",
     "nav-cta-text": "Fissare un incontro all’IDS",
     "nav-cta-short": "IDS 2027",
-    "hero-title": "Le vostre scansioni arrivano pulite, con la linea di finitura già tracciata.",
-    "hero-sub": "Let It Flow pulisce ogni scansione intraorale prima che arrivi in laboratorio e traccia la linea di finitura. Aprite il caso in exocad accanto alla scansione originale e passate subito alla corona.",
+    "hero-title": "Ogni scansione intraorale arriva in laboratorio pulita, con il margine già tracciato.",
     "hero-cta": "Fissare un incontro all’IDS",
     "hero-cta2": "Vedi la prova",
     "hero-ids": "Saremo all’IDS 2027 a Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078.",
-    "proof-title": "In ogni caso, qualcuno libera i margini a mano.",
-    "proof-text": "Casi reali di laboratorio. A sinistra della linea, la scansione grezza così come è uscita dallo scanner. A destra, lo stesso caso pulito da un odontotecnico, nella stessa posizione. Il rosso mostra ciò che è stato rimosso, e più è rosso, più era lontano dalla superficie finale. È questo il lavoro che Let It Flow fa al suo posto.",
+    "proof-title": "Basta evidenziare il margine a mano. Let It Flow lo fa per voi.",
     "badge-before": "Grezzo, come scansionato",
     "badge-after": "Pulito",
     "cases-label": "Scegli un caso",
@@ -553,13 +559,13 @@ const i18n = {
     "study3-kind": "studio di laboratorio",
     "study4-num": "1.777",
     "study4-text": "dentisti statunitensi intervistati mettono il cattivo adattamento al margine in cima ai motivi di rifacimento delle corone.",
-    "study4-lif": "Let It Flow parte sempre da lì. Il margine è già liberato e tracciato quando l’odontotecnico apre il caso.",
+    "study4-lif": "Let It Flow parte sempre da lì. Il margine è già messo in evidenza e tracciato quando l’odontotecnico apre il caso.",
     "study4-kind": "sondaggio",
     "hiw-title": "Impostato una volta, su misura per il vostro laboratorio. Poi ogni caso arriva pronto, a modo vostro.",
     "hiw-once": "Una volta",
     "hiw-each": "Per ogni caso",
     "hiw-setup-t": "Il profilo del laboratorio",
-    "hiw-setup": "In un clic, il software legge le impostazioni dei vostri progetti exocad, studio per studio, e impara come fate i vostri monconi. Mai le scansioni.",
+    "hiw-setup": "In un clic, il software legge le impostazioni dei vostri progetti exocad, studio per studio, e impara come fate i vostri monconi.",
     "hiw-s1-t": "Arriva la scansione",
     "hiw-s1": "Il dentista scansiona come sempre, con Medit o Alliedstar. Sangue, saliva o un lembo di gengiva possono restare attaccati al moncone.",
     "hiw-s2-t": "Pulito e tracciato",
@@ -605,6 +611,7 @@ const i18n = {
     "bform-lbl-email": "E-mail",
     "bform-submit": "Confermare l’appuntamento",
     "rdv-before": "Preferite parlarne prima della fiera? <a href=\"mailto:support@letitflow.tech\">Scriveteci</a>.",
+    "rdv-done": "Il vostro appuntamento: {date} alle {time}, ora di Colonia. IDS 2027, padiglione 2.2, stand C078. Completate la prenotazione nella scheda Calendly appena aperta, la conferma arriva via e-mail.",
     "slots-pick": "Seleziona prima una data",
     "footer-tagline": "Pre-elaborazione con IA delle scansioni intraorali per laboratori e studi dentistici.",
     "footer-col1-title": "Prodotto",
@@ -624,6 +631,9 @@ const i18n = {
     "dock-collab": "Collaborare",
     "dock-login": "Accedi",
     "dock-close": "Chiudi",
+    "dock-open": "Collaborare o accedere",
+    "dock-contact": "Contattateci",
+    "dock-mail": "Scriveteci",
     "collab-title": "Diventate laboratorio partner di sviluppo",
     "collab-text": "Provate Let It Flow sulle vostre scansioni prima del lancio e aiutateci a dargli forma. Costruito con voi, si adatterà al modo di lavorare del vostro laboratorio, e avrete condizioni agevolate al momento dell’uscita.",
     "collab-cta": "Contattateci",
@@ -642,13 +652,11 @@ const i18n = {
     "nav-faq": "Întrebări",
     "nav-cta-text": "Programați o întâlnire la IDS",
     "nav-cta-short": "IDS 2027",
-    "hero-title": "Scanările vă ajung curate, cu limita deja trasată.",
-    "hero-sub": "Let It Flow curăță fiecare scanare intraorală înainte să ajungă în laborator și trasează limita preparației. Deschideți cazul în exocad, lângă scanarea originală, și treceți direct la coroană.",
+    "hero-title": "Fiecare scanare intraorală ajunge la laborator curată, cu limita deja trasată.",
     "hero-cta": "Programați o întâlnire la IDS",
     "hero-cta2": "Vedeți dovada",
     "hero-ids": "Vom fi la IDS 2027 la Köln, între 16 și 20 martie, hala 2.2, standul C078.",
-    "proof-title": "La fiecare caz, cineva curăță marginile de mână.",
-    "proof-text": "Cazuri reale de laborator. În stânga liniei, scanarea brută, așa cum a ieșit din scanner. În dreapta, același caz curățat de un tehnician, în aceeași poziție. Roșul arată ce s-a tăiat, și cu cât e mai roșu, cu atât era mai departe de suprafața finală. Aceasta este munca pe care o preia Let It Flow.",
+    "proof-title": "Nu mai trebuie să evidențiați limita de mână. Let It Flow o face pentru dumneavoastră.",
     "badge-before": "Brut, așa cum a fost scanat",
     "badge-after": "Curățat",
     "cases-label": "Alegeți un caz",
@@ -678,13 +686,13 @@ const i18n = {
     "study3-kind": "studiu de laborator",
     "study4-num": "1.777",
     "study4-text": "medici dentiști din SUA chestionați pun adaptarea proastă la margine pe primul loc între motivele de refacere a coroanelor.",
-    "study4-lif": "Let It Flow începe fiecare caz de acolo. Limita este deja eliberată și trasată când tehnicianul deschide cazul.",
+    "study4-lif": "Let It Flow începe fiecare caz de acolo. Limita este deja pusă în evidență și trasată când tehnicianul deschide cazul.",
     "study4-kind": "sondaj",
     "hiw-title": "Configurat o dată, pe măsura laboratorului dumneavoastră. Apoi fiecare caz sosește gata, așa cum lucrați.",
     "hiw-once": "O dată",
     "hiw-each": "Pentru fiecare caz",
     "hiw-setup-t": "Profilul laboratorului",
-    "hiw-setup": "Cu un clic, programul citește setările proiectelor dumneavoastră exocad, cabinet cu cabinet, și învață cum vă faceți bonturile. Niciodată scanările.",
+    "hiw-setup": "Cu un clic, programul citește setările proiectelor dumneavoastră exocad, cabinet cu cabinet, și învață cum vă faceți bonturile.",
     "hiw-s1-t": "Sosește scanarea",
     "hiw-s1": "Medicul scanează ca de obicei, cu Medit sau Alliedstar. Sânge, salivă sau o bucată de gingie pot rămâne lipite de bont.",
     "hiw-s2-t": "Curățat și trasat",
@@ -730,6 +738,7 @@ const i18n = {
     "bform-lbl-email": "E-mail",
     "bform-submit": "Confirmați întâlnirea",
     "rdv-before": "Vreți să vorbim înainte de târg? <a href=\"mailto:support@letitflow.tech\">Scrieți-ne</a>.",
+    "rdv-done": "Întâlnirea dumneavoastră: {date}, la ora {time}, ora Kölnului. IDS 2027, hala 2.2, standul C078. Finalizați rezervarea în fila Calendly tocmai deschisă, confirmarea vine pe e-mail.",
     "slots-pick": "Alegeți mai întâi o dată",
     "footer-tagline": "Preprocesare cu IA a scanărilor intraorale pentru laboratoare și cabinete dentare.",
     "footer-col1-title": "Produs",
@@ -749,6 +758,9 @@ const i18n = {
     "dock-collab": "Colaborați",
     "dock-login": "Conectare",
     "dock-close": "Închide",
+    "dock-open": "Colaborați sau conectați-vă",
+    "dock-contact": "Contactați-ne",
+    "dock-mail": "Scrieți-ne",
     "collab-title": "Deveniți laborator partener de dezvoltare",
     "collab-text": "Testați Let It Flow pe propriile scanări înainte de lansare și ajutați-ne să îl modelăm. Construit împreună cu dumneavoastră, se va potrivi modului în care lucrează laboratorul, iar la lansare veți beneficia de condiții preferențiale.",
     "collab-cta": "Contactați-ne",
@@ -1013,6 +1025,10 @@ function setLang(lang) {
     const name  = encodeURIComponent(document.getElementById('bform-name').value.trim());
     const email = encodeURIComponent(document.getElementById('bform-email').value.trim());
     window.open(`${CALENDLY_URL}/${yyyy}-${mm}-${dd}T${selSlot}:00+01:00?month=${yyyy}-${mm}&date=${yyyy}-${mm}-${dd}&name=${name}&email=${email}`, '_blank', 'noopener');
+    const done = document.getElementById('booking-done');
+    const day = selDate.toLocaleDateString({ fr: 'fr-FR', de: 'de-DE', es: 'es-ES', it: 'it-IT', ro: 'ro-RO' }[currentLang()] || 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+    done.textContent = t('rdv-done').replace('{date}', day).replace('{time}', selSlot);
+    done.hidden = false;
   });
 
   document.getElementById('cal-prev').addEventListener('click', () => {
@@ -1071,34 +1087,62 @@ function setLang(lang) {
 })();
 
 (function initDock() {
+  // Full bar while the hero is on screen; further down it folds into a small Let It Flow square at the bottom right.
+  // A click on the square brings the bar back (it folds again once the visitor scrolls on), the cross folds it.
   const dock = document.getElementById('dock');
-  if (!dock) return;
-  const KEY = 'lif-dock-closed';
+  const mini = document.getElementById('dock-mini');
+  if (!dock || !mini) return;
+  const KEY = 'lif-dock-folded';
   const consent = document.getElementById('consent');
-  let closed = false;
-  try { closed = sessionStorage.getItem(KEY) === '1'; } catch (e) { /* storage blocked */ }
-  const sync = () => {
-    dock.hidden = closed || (consent && !consent.hidden);
-    document.body.classList.toggle('has-dock', !dock.hidden);
+  const hero = document.querySelector('.hero');
+  let keepFolded = false, openedAt = null, folded = null, ticking = false;
+  try { keepFolded = sessionStorage.getItem(KEY) === '1'; } catch (e) { /* storage blocked */ }
+  const tabs = [...dock.querySelectorAll('.dock-tab[aria-controls]')];
+  const open = tab => {
+    dock.classList.toggle('has-panel', !!tab);
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-expanded', String(on));
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
   };
-  sync();
-  if (consent) new MutationObserver(sync).observe(consent, { attributes: true, attributeFilter: ['hidden'] });
-
-  const tabs = [...dock.querySelectorAll('.dock-tab')];
-  const open = tab => tabs.forEach(t => {
-    const on = t === tab;
-    t.setAttribute('aria-expanded', String(on));
-    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-  });
-  tabs.forEach(t => t.addEventListener('click', () => open(t.getAttribute('aria-expanded') === 'true' ? null : t)));
+  const panelOpen = () => tabs.some(t => t.getAttribute('aria-expanded') === 'true');
+  function sync() {
+    ticking = false;
+    const blocked = !!(consent && !consent.hidden);
+    dock.hidden = blocked; mini.hidden = blocked;
+    document.body.classList.toggle('has-dock', !blocked);
+    const atHero = !hero || hero.getBoundingClientRect().bottom > window.innerHeight * 0.45;
+    if (openedAt !== null && Math.abs(window.scrollY - openedAt) > 160 && !panelOpen()) openedAt = null;
+    const fold = keepFolded || (!atHero && openedAt === null && !panelOpen());
+    if (fold === folded) return;
+    folded = fold;
+    if (fold) {
+      open(null);
+      const r = dock.getBoundingClientRect();
+      if (r.width) dock.style.setProperty('--dock-dx', (window.innerWidth - 16 - r.right).toFixed(0) + 'px');
+    }
+    dock.classList.toggle('is-folded', fold);
+    mini.classList.toggle('is-on', fold);
+    mini.setAttribute('aria-expanded', String(!fold));
+  }
+  tabs.forEach(t => t.addEventListener('click', () => { open(t.getAttribute('aria-expanded') === 'true' ? null : t); sync(); }));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') open(null); });
-  document.addEventListener('click', e => { if (!dock.contains(e.target)) open(null); });
+  dock.addEventListener('click', e => { if (e.target.closest('a[href^="#"]')) open(null); });
+  document.addEventListener('click', e => { if (!dock.contains(e.target) && !mini.contains(e.target)) open(null); });
   document.getElementById('dock-close').addEventListener('click', () => {
-    closed = true;
+    keepFolded = true; openedAt = null;
     try { sessionStorage.setItem(KEY, '1'); } catch (e) { /* ignore */ }
-    open(null);
     sync();
   });
+  mini.addEventListener('click', () => {
+    keepFolded = false; openedAt = window.scrollY;
+    try { sessionStorage.removeItem(KEY); } catch (e) { /* ignore */ }
+    sync();
+  });
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(sync); } }, { passive: true });
+  if (consent) new MutationObserver(sync).observe(consent, { attributes: true, attributeFilter: ['hidden'] });
+  sync();
 })();
 
 /* Workflow cross-sections: the lines draw in each time a card comes into view. */
@@ -1122,7 +1166,7 @@ function setLang(lang) {
   const run = document.createElement('div');
   run.setAttribute('aria-hidden', 'true');
   wrap.after(run);
-  let dist = 0, start = 0, ticking = false, lastW = 0;
+  let dist = 0, start = 0, ticking = false, lastW = 0, stops = [0];
   function update() {
     ticking = false;
     if (!dist) return;
@@ -1140,6 +1184,8 @@ function setLang(lang) {
     const wr = wrap.getBoundingClientRect();
     const padR = parseFloat(getComputedStyle(wrap).paddingRight) || 0;
     dist = Math.max(0, cards[cards.length - 1].getBoundingClientRect().right - (wr.right - padR));
+    const x0 = cards[0].getBoundingClientRect().left;
+    stops = [...cards].map(c => Math.min(dist, c.getBoundingClientRect().left - x0));
     if (dist < 8 || wh > vh - navH) {
       sec.classList.remove('is-pinned');
       row.style.transform = '';
@@ -1153,6 +1199,49 @@ function setLang(lang) {
     start = sec.getBoundingClientRect().top + window.scrollY + padT - top;
     update();
   }
+  // Left-right gestures move through the cards as well: the page position drives the cards, so a sideways
+  // move scrolls the page by the same amount, and a swipe or drag settles on the next card
+  const inRange = () => dist && window.scrollY >= start - window.innerHeight * 0.6 && window.scrollY <= start + dist + 4;
+  const clampY = y => Math.min(start + dist, Math.max(start, y));
+  const go = (y, smooth) => window.scrollTo({ top: clampY(y), behavior: smooth ? 'smooth' : 'instant' });
+  function settle(dx) {
+    const cur = window.scrollY - start;
+    let to = cur;
+    if (dx < -24) to = stops.find(s => s > cur + 4) ?? dist;
+    else if (dx > 24) to = [...stops].reverse().find(s => s < cur - 4) ?? 0;
+    else to = stops.reduce((a, s) => Math.abs(s - cur) < Math.abs(a - cur) ? s : a, 0);
+    go(start + to, true);
+  }
+  sec.addEventListener('wheel', e => {
+    if (!inRange() || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    e.preventDefault();
+    go(window.scrollY + e.deltaX * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1));
+  }, { passive: false });
+  let px = 0, py = 0, sy = 0, axis = '', dragged = false;
+  row.addEventListener('pointerdown', e => {
+    if (!inRange() || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    px = e.clientX; py = e.clientY; sy = window.scrollY; axis = '?'; dragged = false;
+  });
+  row.addEventListener('pointermove', e => {
+    if (!axis) return;
+    const dx = e.clientX - px, dy = e.clientY - py;
+    if (axis === '?') {
+      if (Math.hypot(dx, dy) < 8) return;
+      axis = Math.abs(dx) > Math.abs(dy) ? 'x' : '';
+      if (!axis) return;
+      dragged = true; row.classList.add('is-dragging');
+      try { row.setPointerCapture(e.pointerId); } catch (_) {}
+    }
+    go(sy - dx);
+  });
+  function release(e) {
+    if (axis === 'x') settle(e.clientX - px);
+    axis = ''; row.classList.remove('is-dragging');
+  }
+  row.addEventListener('pointerup', release);
+  row.addEventListener('pointercancel', release);
+  row.addEventListener('click', e => { if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+  row.addEventListener('dragstart', e => e.preventDefault());
   let t = 0;
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
   addEventListener('resize', () => {

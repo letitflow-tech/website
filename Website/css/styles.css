@@ -186,9 +186,9 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 }
 .hero-inner { position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; padding: 0 var(--pad-x); }
 @media (min-width: 1400px) { .hero-inner { padding: 0 20px; } }
-.hero-content { max-width: 780px; padding: clamp(56px, 9vw, 140px) 0 clamp(40px, 6vw, 96px); }
+.hero-content { max-width: 980px; padding: clamp(56px, 9vw, 140px) 0 clamp(40px, 6vw, 96px); }
 .hero-title {
-  font-size: clamp(40px, 5.2vw, 76px);
+  font-size: clamp(46px, 7.2vw, 104px);
   line-height: 0.98;
   font-weight: 800;
   font-stretch: 68%;
@@ -642,3 +642,39 @@ body.has-dock { padding-bottom: 84px; }
 .booking-before { margin-top: 14px; font-size: 15px; color: var(--ink-2); }
 .booking-before a { font-weight: 700; }
 #rdv .cal-arrow { visibility: hidden; }   /* only March 2027 */
+/* IDS booking: the chosen day, time and stand, shown once the visitor confirms */
+.booking-done { margin-top: 14px; padding: 12px 14px; border-left: 3px solid var(--sky); background: var(--mist); font-size: 16px; line-height: 1.5; color: var(--navy); }
+
+/* Hero: the swell lines on the right, kept clear of the title and quiet enough to leave the text in full contrast */
+.hero-content { max-width: 860px; }
+.hero-chart { position: absolute; top: 0; bottom: 0; right: 0; width: 52%; pointer-events: none; opacity: 0.42;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 22%, #000 62%); mask-image: linear-gradient(90deg, transparent 0%, transparent 22%, #000 62%);
+  animation: hero-swell-in 2.4s cubic-bezier(.2,.7,.2,1) both; }
+.hero-chart img { width: 100%; height: 100%; object-fit: cover; object-position: 78% 40%; display: block;
+  animation: hero-swell 38s ease-in-out 2.4s infinite alternate; }
+@keyframes hero-swell-in { from { opacity: 0; transform: translateX(40px); } to { opacity: 0.42; transform: none; } }
+@keyframes hero-swell { from { transform: translateX(0) scale(1.04); } to { transform: translateX(-2.5%) scale(1.04); } }
+@media (max-width: 900px) { .hero-chart { display: none; } }
+@media (prefers-reduced-motion: reduce) { .hero-chart, .hero-chart img { animation: none; } }
+/* Workflow cards: they can also be dragged or swiped sideways */
+.hiw.is-pinned .wf { touch-action: pan-y; cursor: grab; }
+.hiw.is-pinned .wf.is-dragging { cursor: grabbing; user-select: none; }
+.studies-close { margin-top: 48px; font-size: 19px; }
+a.dock-tab { text-decoration: none; }
+.dock-tab { white-space: nowrap; }
+.dock { width: auto; }
+.dock.has-panel { width: min(620px, calc(100% - 20px)); }
+/* Dock: the full bar over the hero, folded into a small Let It Flow square at the bottom right further down */
+.dock { transform-origin: 100% 100%; transition: transform .4s cubic-bezier(.5,0,.2,1), opacity .3s ease; }
+.dock.is-folded { transform: translateX(-50%) translateX(var(--dock-dx, 0px)) scale(.1); opacity: 0; visibility: hidden; pointer-events: none;
+  transition: transform .4s cubic-bezier(.5,0,.2,1), opacity .25s ease .15s, visibility 0s .4s; }
+.dock-mini { position: fixed; right: 16px; bottom: 16px; z-index: 150; width: 58px; height: 58px; padding: 0;
+  display: grid; place-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 16px; cursor: pointer;
+  filter: drop-shadow(0 8px 20px rgba(0, 25, 91, 0.24)); opacity: 0; visibility: hidden; transform: scale(.4);
+  transition: transform .25s ease, opacity .2s ease, visibility 0s .25s; }
+.dock-mini.is-on { opacity: 1; visibility: visible; transform: none;
+  transition: transform .45s cubic-bezier(.3,1.5,.5,1) .3s, opacity .2s ease .3s, visibility 0s .3s; }
+.dock-mini[hidden] { display: none; }
+.dock-mini:hover { background: var(--mist); }
+.dock-mini:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .dock, .dock.is-folded, .dock-mini, .dock-mini.is-on { transition: none; } }
