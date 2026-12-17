@@ -22,6 +22,9 @@ const i18n = {
     "hero-cta": "Book a meeting at IDS",
     "hero-cta2": "See the proof",
     "hero-ids": "We will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078.",
+    "ids-pop-title": "Meet us at IDS 2027",
+    "ids-pop-text": "Cologne, March 16 to 20, hall 2.2, stand C078. Pick a free 30-minute slot.",
+    "ids-pop-open": "Open in Calendly",
     "proof-title": "Every case, someone clears the margins by hand.",
     "proof-text": "Real lab cases. Left of the line, the raw scan as it came off the scanner. On the right, the same case cleaned by a technician, in the same position. Red shows what was cut away, and the redder it is, the farther it lay from the final surface. That is the work Let It Flow does instead.",
     "badge-before": "Raw, as scanned",
@@ -55,7 +58,7 @@ const i18n = {
     "study4-text": "US dentists surveyed put poor fit at the margin at the top of the reasons crowns are remade.",
     "study4-lif": "Let It Flow starts every case there. The margin is already cleared and traced when your technician opens the file.",
     "study4-kind": "survey",
-    "hiw-title": "Set up once for your lab. Then every case arrives ready.",
+    "hiw-title": "Set up once, to fit your lab. Then every case arrives ready, your way.",
     "hiw-once": "Once",
     "hiw-each": "For every case",
     "hiw-setup-t": "Your lab profile",
@@ -64,8 +67,8 @@ const i18n = {
     "hiw-s1": "The dentist scans as usual, with Medit or Alliedstar. Blood, saliva or a scrap of gum can stick to the die.",
     "hiw-s2-t": "Cleaned and traced",
     "hiw-s2": "What stuck to the die is removed, the gum cleared and the margin traced to your settings. Left on the die, it would be copied into the crown and leave a void once it is seated.",
-    "hiw-s3-t": "Die ready in exocad",
-    "hiw-s3": "A removable die cut the way you cut yours. Undercuts are blocked out first, then the cement gap is added.",
+    "hiw-s3-t": "Removable die, ready for exocad",
+    "hiw-s3": "Cut the way you cut yours, it is ready to print and opens in exocad for checking. Undercuts are blocked out first, then the cement gap is added.",
     "hiw-l-crown": "Crown thickness",
     "hiw-l-gap": "Cement gap",
     "hiw-l-margin": "Margin",
@@ -124,7 +127,7 @@ const i18n = {
     "dock-login": "Log in",
     "dock-close": "Close",
     "collab-title": "Become a development partner lab",
-    "collab-text": "Try Let It Flow on your own cases before the launch and help us shape it. We are looking for a few labs that work with Medit or Alliedstar.",
+    "collab-text": "Try Let It Flow on your own scans before the launch and help us shape it. Built with you, it will fit the way your lab works, and you will get preferential terms when it comes out.",
     "collab-cta": "Contact us",
     "login-title": "Log in with your scanner account",
     "login-note": "Medit Link opens on Medit’s site. For Alliedstar, write to us.",
@@ -146,6 +149,9 @@ const i18n = {
     "hero-cta": "Prendre rendez-vous à l’IDS",
     "hero-cta2": "Voir la preuve",
     "hero-ids": "Nous serons à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C078.",
+    "ids-pop-title": "Rendez-vous à l’IDS 2027",
+    "ids-pop-text": "Cologne, du 16 au 20 mars, hall 2.2, stand C078. Choisissez un créneau libre de 30 minutes.",
+    "ids-pop-open": "Ouvrir dans Calendly",
     "proof-title": "À chaque cas, quelqu’un dégage les limites à la main.",
     "proof-text": "De vrais cas de laboratoire. À gauche du trait, le scan brut tel qu’il sort du scanner. À droite, le même cas nettoyé par un prothésiste, dans la même position. Le rouge montre ce qu’il a enlevé, et plus c’est rouge, plus c’était loin de la surface finale. C’est ce travail que Let It Flow fait à sa place.",
     "badge-before": "Brut, tel que scanné",
@@ -179,7 +185,7 @@ const i18n = {
     "study4-text": "dentistes américains interrogés placent le défaut d’adaptation à la limite en tête des causes de refabrication des couronnes.",
     "study4-lif": "Let It Flow commence chaque cas par là. La limite est déjà dégagée et tracée quand le prothésiste ouvre le dossier.",
     "study4-kind": "enquête",
-    "hiw-title": "Réglé une fois sur votre labo. Ensuite, chaque cas arrive prêt.",
+    "hiw-title": "Réglé une fois, sur mesure pour votre labo. Ensuite, chaque cas arrive prêt, à votre façon.",
     "hiw-once": "Une fois",
     "hiw-each": "Pour chaque cas",
     "hiw-setup-t": "Votre profil labo",
@@ -188,8 +194,8 @@ const i18n = {
     "hiw-s1": "Le dentiste scanne comme d’habitude, avec Medit ou Alliedstar. Du sang, de la salive ou un bout de gencive peuvent rester collés au moignon.",
     "hiw-s2-t": "Nettoyé et tracé",
     "hiw-s2": "Ce qui s’est collé au moignon est retiré, la gencive dégagée et la limite tracée selon vos réglages. Laissé sur le moignon, il serait recopié dans la couronne et laisserait un vide une fois posée.",
-    "hiw-s3-t": "Moignon prêt dans exocad",
-    "hiw-s3": "Un moignon mobile découpé comme vous le faites. Les contre-dépouilles sont comblées d’abord, puis vient l’espace ciment.",
+    "hiw-s3-t": "Moignon détachable, prêt pour exocad",
+    "hiw-s3": "Découpé comme vous le faites, il est prêt à imprimer et s’ouvre dans exocad pour être vérifié. Les contre-dépouilles sont comblées d’abord, puis vient l’espace ciment.",
     "hiw-l-crown": "Épaisseur de la couronne",
     "hiw-l-gap": "Espace ciment",
     "hiw-l-margin": "Limite",
@@ -248,7 +254,7 @@ const i18n = {
     "dock-login": "Connexion",
     "dock-close": "Fermer",
     "collab-title": "Devenez laboratoire partenaire de développement",
-    "collab-text": "Testez Let It Flow sur vos propres cas avant le lancement et aidez-nous à le façonner. Nous cherchons quelques laboratoires qui travaillent avec Medit ou Alliedstar.",
+    "collab-text": "Testez Let It Flow sur vos propres scans avant le lancement et aidez-nous à le façonner. Construit avec vous, il collera à la façon dont votre labo travaille, et vous profiterez de conditions préférentielles à sa sortie.",
     "collab-cta": "Nous contacter",
     "login-title": "Connectez-vous avec le compte de votre scanner",
     "login-note": "Medit Link s’ouvre sur le site de Medit. Pour Alliedstar, écrivez-nous.",
@@ -270,6 +276,9 @@ const i18n = {
     "hero-cta": "Termin auf der IDS vereinbaren",
     "hero-cta2": "Den Beweis ansehen",
     "hero-ids": "Wir sind auf der IDS 2027 in Köln, vom 16. bis 20. März, Halle 2.2, Stand C078.",
+    "ids-pop-title": "Treffen Sie uns auf der IDS 2027",
+    "ids-pop-text": "Köln, 16. bis 20. März, Halle 2.2, Stand C078. Wählen Sie einen freien Termin von 30 Minuten.",
+    "ids-pop-open": "In Calendly öffnen",
     "proof-title": "Bei jedem Fall legt jemand die Ränder von Hand frei.",
     "proof-text": "Echte Laborfälle. Links vom Strich der Rohscan, so wie er aus dem Scanner kam. Rechts derselbe Fall, von einem Zahntechniker bereinigt, in derselben Lage. Rot zeigt, was entfernt wurde, und je röter, desto weiter lag es von der Endfläche entfernt. Genau diese Arbeit übernimmt Let It Flow.",
     "badge-before": "Roh, wie gescannt",
@@ -303,7 +312,7 @@ const i18n = {
     "study4-text": "befragte US-Zahnärzte setzen die mangelhafte Passung am Rand an die Spitze der Gründe, warum Kronen neu angefertigt werden.",
     "study4-lif": "Let It Flow beginnt jeden Fall genau dort. Die Grenze ist schon freigelegt und gezogen, wenn der Techniker den Fall öffnet.",
     "study4-kind": "Umfrage",
-    "hiw-title": "Einmal auf Ihr Labor eingestellt. Danach kommt jeder Fall fertig an.",
+    "hiw-title": "Einmal auf Ihr Labor abgestimmt. Danach kommt jeder Fall fertig an, so wie Sie arbeiten.",
     "hiw-once": "Einmal",
     "hiw-each": "Für jeden Fall",
     "hiw-setup-t": "Ihr Laborprofil",
@@ -312,8 +321,8 @@ const i18n = {
     "hiw-s1": "Die Praxis scannt wie gewohnt, mit Medit oder Alliedstar. Blut, Speichel oder ein Stück Zahnfleisch können am Stumpf haften.",
     "hiw-s2-t": "Bereinigt und gezogen",
     "hiw-s2": "Was am Stumpf haftet, wird entfernt, das Zahnfleisch freigelegt und die Grenze nach Ihren Einstellungen gezogen. Bliebe es auf dem Stumpf, würde es in die Krone übernommen und hinterließe nach dem Einsetzen einen Hohlraum.",
-    "hiw-s3-t": "Stumpf fertig in exocad",
-    "hiw-s3": "Ein herausnehmbarer Stumpf, gesägt wie bei Ihnen. Erst werden Unterschnitte ausgeblockt, dann kommt der Zementspalt.",
+    "hiw-s3-t": "Herausnehmbarer Stumpf, bereit für exocad",
+    "hiw-s3": "Gesägt wie bei Ihnen, ist er druckfertig und lässt sich in exocad prüfen. Erst werden Unterschnitte ausgeblockt, dann kommt der Zementspalt.",
     "hiw-l-crown": "Wandstärke der Krone",
     "hiw-l-gap": "Zementspalt",
     "hiw-l-margin": "Präparationsgrenze",
@@ -372,7 +381,7 @@ const i18n = {
     "dock-login": "Anmelden",
     "dock-close": "Schließen",
     "collab-title": "Werden Sie Entwicklungspartner-Labor",
-    "collab-text": "Testen Sie Let It Flow vor dem Start an Ihren eigenen Fällen und gestalten Sie es mit. Wir suchen einige Labore, die mit Medit oder Alliedstar arbeiten.",
+    "collab-text": "Testen Sie Let It Flow vor dem Start mit Ihren eigenen Scans und gestalten Sie es mit. Mit Ihnen entwickelt, passt es zur Arbeitsweise Ihres Labors, und Sie erhalten zum Marktstart Vorzugskonditionen.",
     "collab-cta": "Kontakt aufnehmen",
     "login-title": "Mit Ihrem Scanner-Konto anmelden",
     "login-note": "Medit Link öffnet sich auf der Website von Medit. Für Alliedstar schreiben Sie uns.",
@@ -394,6 +403,9 @@ const i18n = {
     "hero-cta": "Pedir cita en la IDS",
     "hero-cta2": "Ver la prueba",
     "hero-ids": "Estaremos en la IDS 2027 en Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078.",
+    "ids-pop-title": "Reúnase con nosotros en la IDS 2027",
+    "ids-pop-text": "Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078. Elija un hueco libre de 30 minutos.",
+    "ids-pop-open": "Abrir en Calendly",
     "proof-title": "En cada caso, alguien despeja los márgenes a mano.",
     "proof-text": "Casos reales de laboratorio. A la izquierda de la línea, el escaneo en bruto tal como salió del escáner. A la derecha, el mismo caso limpiado por un técnico, en la misma posición. El rojo muestra lo que se recortó, y cuanto más rojo, más lejos estaba de la superficie final. Ese es el trabajo que Let It Flow hace por él.",
     "badge-before": "Escaneo en bruto",
@@ -427,7 +439,7 @@ const i18n = {
     "study4-text": "dentistas de EE. UU. encuestados sitúan el mal ajuste en el margen en el primer puesto de los motivos para rehacer coronas.",
     "study4-lif": "Let It Flow empieza cada caso por ahí. El margen ya está despejado y trazado cuando el técnico abre el caso.",
     "study4-kind": "encuesta",
-    "hiw-title": "Se configura una vez para su laboratorio. Después, cada caso llega listo.",
+    "hiw-title": "Se ajusta una vez, a la medida de su laboratorio. Después, cada caso llega listo, a su manera.",
     "hiw-once": "Una vez",
     "hiw-each": "Para cada caso",
     "hiw-setup-t": "El perfil de su laboratorio",
@@ -436,8 +448,8 @@ const i18n = {
     "hiw-s1": "El dentista escanea como siempre, con Medit o Alliedstar. Sangre, saliva o un trozo de encía pueden quedar pegados al muñón.",
     "hiw-s2-t": "Limpio y trazado",
     "hiw-s2": "Lo que quedó pegado al muñón se retira, la encía se despeja y el margen se traza según sus ajustes. Si se quedara en el muñón, se copiaría en la corona y dejaría un hueco una vez colocada.",
-    "hiw-s3-t": "Muñón listo en exocad",
-    "hiw-s3": "Un muñón removible cortado como usted lo hace. Primero se rellenan las retenciones, después el espacio de cemento.",
+    "hiw-s3-t": "Muñón removible, listo para exocad",
+    "hiw-s3": "Cortado como usted lo hace, está listo para imprimir y se abre en exocad para revisarlo. Primero se rellenan las retenciones, después el espacio de cemento.",
     "hiw-l-crown": "Grosor de la corona",
     "hiw-l-gap": "Espacio de cemento",
     "hiw-l-margin": "Margen",
@@ -496,7 +508,7 @@ const i18n = {
     "dock-login": "Iniciar sesión",
     "dock-close": "Cerrar",
     "collab-title": "Hágase laboratorio socio de desarrollo",
-    "collab-text": "Pruebe Let It Flow con sus propios casos antes del lanzamiento y ayúdenos a darle forma. Buscamos algunos laboratorios que trabajen con Medit o Alliedstar.",
+    "collab-text": "Pruebe Let It Flow con sus propios escaneos antes del lanzamiento y ayúdenos a darle forma. Hecho con usted, se ajustará a la manera de trabajar de su laboratorio, y tendrá condiciones preferentes cuando salga.",
     "collab-cta": "Contáctenos",
     "login-title": "Inicie sesión con la cuenta de su escáner",
     "login-note": "Medit Link se abre en el sitio de Medit. Para Alliedstar, escríbanos.",
@@ -518,6 +530,9 @@ const i18n = {
     "hero-cta": "Fissare un incontro all’IDS",
     "hero-cta2": "Vedi la prova",
     "hero-ids": "Saremo all’IDS 2027 a Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078.",
+    "ids-pop-title": "Incontriamoci all’IDS 2027",
+    "ids-pop-text": "Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078. Scegliete uno spazio libero di 30 minuti.",
+    "ids-pop-open": "Apri in Calendly",
     "proof-title": "In ogni caso, qualcuno libera i margini a mano.",
     "proof-text": "Casi reali di laboratorio. A sinistra della linea, la scansione grezza così come è uscita dallo scanner. A destra, lo stesso caso pulito da un odontotecnico, nella stessa posizione. Il rosso mostra ciò che è stato rimosso, e più è rosso, più era lontano dalla superficie finale. È questo il lavoro che Let It Flow fa al suo posto.",
     "badge-before": "Grezzo, come scansionato",
@@ -551,7 +566,7 @@ const i18n = {
     "study4-text": "dentisti statunitensi intervistati mettono il cattivo adattamento al margine in cima ai motivi di rifacimento delle corone.",
     "study4-lif": "Let It Flow parte sempre da lì. Il margine è già liberato e tracciato quando l’odontotecnico apre il caso.",
     "study4-kind": "sondaggio",
-    "hiw-title": "Si configura una volta sul vostro laboratorio. Poi ogni caso arriva pronto.",
+    "hiw-title": "Impostato una volta, su misura per il vostro laboratorio. Poi ogni caso arriva pronto, a modo vostro.",
     "hiw-once": "Una volta",
     "hiw-each": "Per ogni caso",
     "hiw-setup-t": "Il profilo del laboratorio",
@@ -560,8 +575,8 @@ const i18n = {
     "hiw-s1": "Il dentista scansiona come sempre, con Medit o Alliedstar. Sangue, saliva o un lembo di gengiva possono restare attaccati al moncone.",
     "hiw-s2-t": "Pulito e tracciato",
     "hiw-s2": "Ciò che è rimasto attaccato al moncone viene tolto, la gengiva liberata e il margine tracciato secondo le vostre impostazioni. Se restasse sul moncone, verrebbe copiato nella corona e lascerebbe un vuoto una volta cementata.",
-    "hiw-s3-t": "Moncone pronto in exocad",
-    "hiw-s3": "Un moncone sfilabile tagliato come lo fate voi. Prima si colmano i sottosquadri, poi lo spazio per il cemento.",
+    "hiw-s3-t": "Moncone sfilabile, pronto per exocad",
+    "hiw-s3": "Tagliato come lo fate voi, è pronto da stampare e si apre in exocad per il controllo. Prima si colmano i sottosquadri, poi lo spazio per il cemento.",
     "hiw-l-crown": "Spessore della corona",
     "hiw-l-gap": "Spazio cemento",
     "hiw-l-margin": "Margine",
@@ -620,7 +635,7 @@ const i18n = {
     "dock-login": "Accedi",
     "dock-close": "Chiudi",
     "collab-title": "Diventate laboratorio partner di sviluppo",
-    "collab-text": "Provate Let It Flow sui vostri casi prima del lancio e aiutateci a dargli forma. Cerchiamo alcuni laboratori che lavorano con Medit o Alliedstar.",
+    "collab-text": "Provate Let It Flow sulle vostre scansioni prima del lancio e aiutateci a dargli forma. Costruito con voi, si adatterà al modo di lavorare del vostro laboratorio, e avrete condizioni agevolate al momento dell’uscita.",
     "collab-cta": "Contattateci",
     "login-title": "Accedete con l’account del vostro scanner",
     "login-note": "Medit Link si apre sul sito di Medit. Per Alliedstar, scriveteci.",
@@ -642,6 +657,9 @@ const i18n = {
     "hero-cta": "Programați o întâlnire la IDS",
     "hero-cta2": "Vedeți dovada",
     "hero-ids": "Vom fi la IDS 2027 la Köln, între 16 și 20 martie, hala 2.2, standul C078.",
+    "ids-pop-title": "Întâlnire la IDS 2027",
+    "ids-pop-text": "Köln, între 16 și 20 martie, hala 2.2, standul C078. Alegeți un interval liber de 30 de minute.",
+    "ids-pop-open": "Deschide în Calendly",
     "proof-title": "La fiecare caz, cineva curăță marginile de mână.",
     "proof-text": "Cazuri reale de laborator. În stânga liniei, scanarea brută, așa cum a ieșit din scanner. În dreapta, același caz curățat de un tehnician, în aceeași poziție. Roșul arată ce s-a tăiat, și cu cât e mai roșu, cu atât era mai departe de suprafața finală. Aceasta este munca pe care o preia Let It Flow.",
     "badge-before": "Brut, așa cum a fost scanat",
@@ -675,7 +693,7 @@ const i18n = {
     "study4-text": "medici dentiști din SUA chestionați pun adaptarea proastă la margine pe primul loc între motivele de refacere a coroanelor.",
     "study4-lif": "Let It Flow începe fiecare caz de acolo. Limita este deja eliberată și trasată când tehnicianul deschide cazul.",
     "study4-kind": "sondaj",
-    "hiw-title": "Configurat o dată pentru laboratorul dumneavoastră. Apoi fiecare caz sosește gata.",
+    "hiw-title": "Configurat o dată, pe măsura laboratorului dumneavoastră. Apoi fiecare caz sosește gata, așa cum lucrați.",
     "hiw-once": "O dată",
     "hiw-each": "Pentru fiecare caz",
     "hiw-setup-t": "Profilul laboratorului",
@@ -684,8 +702,8 @@ const i18n = {
     "hiw-s1": "Medicul scanează ca de obicei, cu Medit sau Alliedstar. Sânge, salivă sau o bucată de gingie pot rămâne lipite de bont.",
     "hiw-s2-t": "Curățat și trasat",
     "hiw-s2": "Ce s-a lipit de bont este îndepărtat, gingia eliberată și limita trasată după setările dumneavoastră. Lăsat pe bont, ar fi copiat în coroană și ar lăsa un gol după fixare.",
-    "hiw-s3-t": "Bont gata în exocad",
-    "hiw-s3": "Un bont mobil decupat așa cum îl decupați dumneavoastră. Întâi se umplu retențiile, apoi se adaugă spațiul pentru ciment.",
+    "hiw-s3-t": "Bont detașabil, gata pentru exocad",
+    "hiw-s3": "Decupat așa cum îl decupați dumneavoastră, este gata de imprimat și se deschide în exocad pentru verificare. Întâi se umplu retențiile, apoi se adaugă spațiul pentru ciment.",
     "hiw-l-crown": "Grosimea coroanei",
     "hiw-l-gap": "Spațiu ciment",
     "hiw-l-margin": "Limită",
@@ -744,7 +762,7 @@ const i18n = {
     "dock-login": "Conectare",
     "dock-close": "Închide",
     "collab-title": "Deveniți laborator partener de dezvoltare",
-    "collab-text": "Încercați Let It Flow pe propriile cazuri înainte de lansare și ajutați-ne să-l modelăm. Căutăm câteva laboratoare care lucrează cu Medit sau Alliedstar.",
+    "collab-text": "Testați Let It Flow pe propriile scanări înainte de lansare și ajutați-ne să îl modelăm. Construit împreună cu dumneavoastră, se va potrivi modului în care lucrează laboratorul, iar la lansare veți beneficia de condiții preferențiale.",
     "collab-cta": "Contactați-ne",
     "login-title": "Conectați-vă cu contul scannerului",
     "login-note": "Medit Link se deschide pe site-ul Medit. Pentru Alliedstar, scrieți-ne.",
@@ -1100,4 +1118,78 @@ function setLang(lang) {
     fig.classList.add('will-draw');
     new IntersectionObserver(es => es.forEach(e => fig.classList.toggle('is-drawn', e.isIntersecting)), { threshold: 0.35 }).observe(fig);
   });
+})();
+
+/* Workflow cards: while the section is held on screen, vertical scrolling slides the cards sideways,
+   so every step gets seen. Without motion, or when the section is taller than the window, the cards stay as they are. */
+(function initHowScroll() {
+  const sec = document.querySelector('.hiw');
+  const wrap = sec && sec.querySelector('.wrap');
+  const row = sec && sec.querySelector('.wf');
+  const cards = row ? row.querySelectorAll('.wf-card') : [];
+  if (!cards.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const nav = document.querySelector('.nav');
+  const run = document.createElement('div');
+  run.setAttribute('aria-hidden', 'true');
+  wrap.after(run);
+  let dist = 0, start = 0, ticking = false, lastW = 0;
+  function update() {
+    ticking = false;
+    if (!dist) return;
+    const p = Math.min(1, Math.max(0, (window.scrollY - start) / dist));
+    row.style.transform = 'translate3d(' + (-p * dist).toFixed(1) + 'px,0,0)';
+  }
+  function layout() {
+    lastW = window.innerWidth;
+    sec.classList.add('is-pinned');
+    row.style.transform = 'none';
+    run.style.height = '0px';
+    const navH = nav ? nav.getBoundingClientRect().height : 0;
+    const vh = window.innerHeight;
+    const wh = wrap.getBoundingClientRect().height;
+    const wr = wrap.getBoundingClientRect();
+    const padR = parseFloat(getComputedStyle(wrap).paddingRight) || 0;
+    dist = Math.max(0, cards[cards.length - 1].getBoundingClientRect().right - (wr.right - padR));
+    if (dist < 8 || wh > vh - navH) {
+      sec.classList.remove('is-pinned');
+      row.style.transform = '';
+      dist = 0;
+      return;
+    }
+    const top = navH + Math.max(0, (vh - navH - wh) / 2);
+    sec.style.setProperty('--hs-top', top.toFixed(0) + 'px');
+    run.style.height = dist.toFixed(0) + 'px';
+    const padT = parseFloat(getComputedStyle(sec).paddingTop) || 0;
+    start = sec.getBoundingClientRect().top + window.scrollY + padT - top;
+    update();
+  }
+  let t = 0;
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', () => {
+    clearTimeout(t);
+    t = setTimeout(() => { if (window.innerWidth !== lastW || !dist) layout(); }, 150);
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+  addEventListener('load', layout);
+  layout();
+})();
+
+/* IDS 2027 booking: the IDS buttons open a window with the Calendly calendar, loaded only on that click.
+   Without script, or without <dialog>, the buttons open Calendly in a new tab. */
+(function initIdsBooking() {
+  const dlg = document.getElementById('ids-pop');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  const IDS_BOOKING_URL = 'https://calendly.com/letitflow-support/30min';
+  const frame = dlg.querySelector('.ids-pop-frame');
+  document.querySelectorAll('[data-ids-book]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    if (!frame.firstChild) {
+      const f = document.createElement('iframe');
+      f.src = IDS_BOOKING_URL + '?embed_domain=' + encodeURIComponent(location.hostname || 'letitflow.tech') + '&embed_type=Inline&month=2027-03';
+      f.title = dlg.querySelector('h2').textContent;
+      frame.appendChild(f);
+    }
+    dlg.showModal();
+  }));
+  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); });
 })();

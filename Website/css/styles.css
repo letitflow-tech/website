@@ -359,6 +359,16 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   .wf-txt p { font-size: 15px; }
 }
 
+/* Workflow cards: the section holds still while vertical scrolling slides the cards sideways */
+.hiw.is-pinned { overflow-x: clip; }
+.hiw.is-pinned > .wrap { position: sticky; top: var(--hs-top, 64px); }
+.hiw.is-pinned .wf { display: flex; flex-wrap: nowrap; gap: 20px; overflow: visible; scroll-snap-type: none; will-change: transform; }
+.hiw.is-pinned .wf-card { flex: 0 0 min(calc((100% - 20px) * 0.47), calc((100svh - 440px) * 1.6)); min-width: 300px; }
+@media (max-width: 760px) {
+  .hiw.is-pinned .wf { gap: 12px; }
+  .hiw.is-pinned .wf-card { flex: 0 0 84%; min-width: 0; }
+}
+
 /* ── TEAM ────────────────────────────────────────── */
 .team { background: var(--white); }
 .team-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px 40px; max-width: 880px; margin-top: 40px; }
@@ -624,3 +634,19 @@ body.has-dock { padding-bottom: 84px; }
 .dock-panel p { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
 .dock-actions { clear: both; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; padding-top: 2px; }
 .dock-note { font-size: 14px !important; }
+
+/* Team photo: the picture wrapper keeps its 88 px so the photo stays round on phones */
+.team-card > picture { flex: 0 0 88px; display: block; }
+.team-card > picture .team-photo { max-width: none; }
+
+/* IDS 2027 booking window */
+.ids-pop { width: min(1000px, calc(100% - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 0; border-radius: 4px; background: var(--white); color: var(--ink); box-shadow: 0 24px 60px rgba(0, 25, 91, 0.3); }
+.ids-pop[open] { display: flex; flex-direction: column; }
+.ids-pop::backdrop { background: rgba(0, 25, 91, 0.55); }
+.ids-pop-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 18px 20px 10px; border-bottom: 1px solid var(--line); }
+.ids-pop-head h2 { font-size: 24px; line-height: 1.1; font-weight: 800; font-stretch: 75%; color: var(--navy); }
+.ids-pop-head p { margin-top: 4px; font-size: 15px; line-height: 1.4; color: var(--ink-2); }
+.ids-pop-x { flex: 0 0 40px; height: 40px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--navy); cursor: pointer; }
+.ids-pop-frame { flex: 1 1 auto; min-height: 0; }
+.ids-pop-frame iframe { display: block; width: 100%; height: min(700px, calc(100dvh - 170px)); border: 0; }
+.ids-pop-open { display: block; padding: 8px 20px 14px; font-size: 14px; }
