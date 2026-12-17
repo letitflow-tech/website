@@ -50,9 +50,10 @@ const sha = s => createHash('sha256').update(s).digest('hex').slice(0, 24);
 const day = now => new Date(now).toISOString().slice(0, 10);
 const escRe = s => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
 // A bounce names the visitor's address or ref as a whole word: the bounce of xanne@lab.fr or anne@lab.fr.example is not
-// one of anne@lab.fr, so it never drops another visitor's message.
+// one of anne@lab.fr, so it never drops another visitor's message. ' ` and = may also start an address, but bounces put them
+// around it ('anne@lab.fr', to=anne@lab.fr), so they are not counted as part of it.
 const hasWord = (text, w, before, after) => new RegExp(`(?<!${before})${escRe(w)}(?!${after})`).test(text);
-const hasAddress = (text, a) => hasWord(text, a, "[\\w.!#$%&'*+/=?^`{|}~-]", '[\\w-]|\\.\\w');
+const hasAddress = (text, a) => hasWord(text, a, '[\\w.!#$%&*+/?^{|}~-]', '[\\w-]|\\.\\w');
 const hasRef = (text, ref) => hasWord(text, ref, '[a-z0-9]', '[a-z0-9]');
 async function within(ms, p) {                   // the answer of p, or null after ms
   let t;

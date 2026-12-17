@@ -212,6 +212,12 @@ eq((await fnNow(new Request('https://letitflow.tech/api/contact-check', { method
   eq((await handleContact({ email: 'marie@lab.fr', message: 'Bonjour' }, cx({ now: T0 + 1000 })))[0], 200);
   net.ndr = [NDR('Delivery Status Notification (Failure)', 'Delivery to the following recipient failed permanently: marie@lab.fr.')];
   dd = await processPending({ env: E, fetch, store: st, now: T0 + 1000 + WAIT_MS }); eq([dd.bounced, copies().length], [1, 1], 'a bounce naming only the whole address drops it');
+  for (const [i, said] of [a => `Your message to '${a}' couldn't be delivered.`, a => `Final-Recipient: rfc822;${a}`, a => `<${a}>: user unknown`,
+    a => `to=${a}, status=bounced`, a => `Remote server returned \`${a}\` unknown`].map((f, i) => f(`quoted${i}@lab.fr`)).entries()) {
+    eq((await handleContact({ email: `quoted${i}@lab.fr`, message: 'Bonjour' }, cx({ now: T0 + 1100 + i })))[0], 200);
+    net.ndr = [NDR('Delivery Status Notification (Failure)', said)];
+    dd = await processPending({ env: E, fetch, store: st, now: T0 + 1100 + i + WAIT_MS }); eq([dd.bounced, dd.sent], [1, 0], said);
+  }
   const rf = (await (async () => { await handleContact({ email: 'paul@lab.fr', message: 'Bonjour' }, cx({ now: T0 + 2000 })); return pending(st)[0].ref; })());
   net.ndr = [NDR('Undeliverable: x (ref. Z' + rf.slice(0, 5) + ')', ''), NDR('Undeliverable: x (ref. ' + rf.slice(1) + '9)', '')];
   dd = await processPending({ env: E, fetch, store: st, now: T0 + 2000 + WAIT_MS }); eq([dd.bounced, dd.sent], [0, 1], 'a ref is matched whole'); net.ndr = [];
