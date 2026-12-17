@@ -764,3 +764,9 @@ label.slot-btn { display: block; text-align: center; }
 
 /* Sections well below the first screen are laid out when the visitor comes near them, not at page load */
 .proof, .studies, .team, .faq, .beta, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+
+/* Arrows and check mark drawn in CSS: Archivo has none of them, and a fallback font draws them differently on every system */
+.footer-map-cta::after, .booking-confirm-badge::before, .back-link::before { content: ''; display: inline-block; width: 0.95em; height: 0.95em; vertical-align: -0.12em; background-color: currentColor; -webkit-mask: var(--glyph) center / contain no-repeat; mask: var(--glyph) center / contain no-repeat; }
+.footer-map-cta::after { --glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h11.5M9 3.5 13.5 8 9 12.5' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); margin-left: 0.35em; }
+.booking-confirm-badge::before { --glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2.5 8.5 6.2 12 13.5 4' fill='none' stroke='%23000' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); margin-right: 0.35em; }
+.back-link::before { --glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M14 8H2.5M7 3.5 2.5 8 7 12.5' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); margin-right: 0.4em; }

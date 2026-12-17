@@ -1,26 +1,26 @@
 ---
 title: "Pulizia IA delle scansioni intraorali | Let It Flow Dental Tech"
-description: "Software IA per laboratori e studi dentistici: pulizia automatica delle scansioni intraorali, margine cervicale evidenziato e modelli pronti per il CAD."
+description: "Software IA per laboratori e studi dentistici: pulizia automatica delle scansioni intraorali, margine sottogengivale evidenziato e tracciato, modelli pronti per il CAD."
 url: https://letitflow.tech/it/
 language: it
 ---
 
-# Ogni scansione intraorale arriva pulita, con il margine già tracciato.
+# Ogni scansione intraorale arriva pulita, con il margine sottogengivale già tracciato.
 
 [Prenota un incontro all’IDS](https://letitflow.tech/it/#rdv)
 [Guardate con i vostri occhi](https://letitflow.tech/it/#demo)
 
 Saremo all’IDS 2027 a Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078.
 
-## Basta evidenziare il margine a mano. Let It Flow lo fa per voi.
+## Basta cercare a mano il margine sottogengivale. Let It Flow lo evidenzia e lo traccia per voi.
 
 ### Tessuti molli rimossi
 
 Gli eccessi di guancia, lingua e gengiva acquisiti attorno all'arcata vengono eliminati.
 
-### Margine cervicale evidenziato
+### Margine sottogengivale evidenziato
 
-La linea di finitura di ogni preparazione risalta, pronta da tracciare nel vostro CAD.
+Su ogni preparazione la gengiva viene scostata e il margine che copriva viene evidenziato e tracciato.
 
 ### Sottosquadri colmati
 
@@ -30,25 +30,25 @@ I sottosquadri attorno a ogni preparazione vengono colmati e il modello è pront
 
 **37,5%** delle 1.518 corone rifatte erano dovute a un cattivo adattamento marginale. Nessun altro motivo è stato altrettanto frequente.
 
-Una corona si adatta al margine solo se la linea di finitura è posizionata correttamente nel progetto. Let It Flow la traccia su ogni caso e fornisce la scansione originale per il confronto. L’odontotecnico controlla la linea invece di disegnarla.
+Una corona si adatta al margine solo se la linea di finitura è posizionata correttamente nel progetto. Let It Flow la evidenzia e la traccia su ogni caso, anche sotto la gengiva, e fornisce la scansione originale per il confronto. L’odontotecnico controlla la linea invece di disegnarla.
 
 [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
 
 **55%** degli errori rilevati su 1.157 impronte erano errori critici sulla linea di finitura. Il più frequente era la gengiva che copriva la linea.
 
-La linea di finitura è il primo punto da controllare, ed è lì che interviene Let It Flow. Su ogni preparazione scosta la gengiva che copre la linea e la traccia, fornendo la scansione originale per la verifica.
+La linea di finitura è il primo punto da controllare, ed è lì che interviene Let It Flow. Su ogni preparazione scosta la gengiva che la copre, evidenzia il margine sottogengivale e lo traccia, fornendo la scansione originale per la verifica.
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
 **0,5 mm** sotto la gengiva, la scansione inizia a perdere precisione al margine.
 
-La scansione può essere imprecisa proprio sulla linea di finitura. Ogni caso Let It Flow viene consegnato con la scansione originale intatta, perché l’odontotecnico veda ciò che lo scanner ha realmente acquisito prima della progettazione.
+Sotto la gengiva, la scansione può essere imprecisa proprio sulla linea di finitura. Let It Flow evidenzia questo margine sottogengivale, e ogni caso viene consegnato con la scansione originale intatta, perché l’odontotecnico veda ciò che lo scanner ha realmente acquisito prima della progettazione.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), studio di laboratorio
 
 **1.777** dentisti statunitensi intervistati mettono il cattivo adattamento al margine in cima ai motivi di rifacimento delle corone.
 
-Let It Flow tratta per primo il margine. All’apertura del caso, l’odontotecnico lo trova già evidenziato e tracciato.
+Let It Flow tratta per primo il margine. All’apertura del caso, l’odontotecnico trova il margine sottogengivale già evidenziato e tracciato, il che migliora l’adattamento della corona.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), sondaggio
 
@@ -64,13 +64,13 @@ Per ogni caso
 
 ### Arriva la scansione
 
-Il dentista esegue la scansione come di consueto, con Medit o Alliedstar. I residui sul moncone, come sangue, saliva o frammenti di gengiva, vengono rimossi e la gengiva viene scostata.
+Il dentista esegue la scansione come di consueto, con Medit o Alliedstar. I residui sul moncone, come sangue, saliva o frammenti di gengiva, vengono rimossi, la gengiva viene scostata e il margine sottogengivale viene evidenziato.
 
 Per ogni caso
 
 ### Moncone sfilabile, pronto per exocad
 
-Il margine e l’asse di inserzione vengono tracciati secondo le vostre impostazioni. Ottenete così un moncone sfilabile tagliato come lo fate voi. È pronto per la stampa e si apre direttamente in exocad per il controllo.
+Il margine sottogengivale e l’asse di inserzione vengono tracciati secondo le vostre impostazioni. Ottenete così un moncone sfilabile tagliato come lo fate voi. È pronto per la stampa e si apre direttamente in exocad per il controllo.
 
 ## Creato da un dentista e da un ingegnere IA
 
@@ -103,7 +103,7 @@ Seguiteci
 
 ### Cosa fa Let It Flow?
 
-Let It Flow pulisce automaticamente le impronte dentali digitali. Rimuove rumore e artefatti dei tessuti molli e mette in evidenza il margine cervicale, così l'odontotecnico riceve un modello pronto per la progettazione della corona.
+Let It Flow pulisce automaticamente le impronte dentali digitali. Rimuove gli artefatti dei tessuti molli, scosta la gengiva, evidenzia il margine sottogengivale e lo traccia, così l’odontotecnico riceve un modello pronto per la progettazione della corona.
 
 ### Con quali scanner e software funziona?
 
@@ -123,7 +123,7 @@ Sangue, saliva o gengiva possono coprire il margine al momento della scansione. 
 
 ### Come prepara Let It Flow una scansione per il CAD?
 
-Il software viene configurato una sola volta per ogni laboratorio, leggendo le impostazioni dei suoi progetti exocad. Per ogni caso rimuove i residui sul moncone, scosta la gengiva e traccia il margine secondo le impostazioni del laboratorio. Poi taglia il moncone come lo fa il laboratorio, colma i sottosquadri, aggiunge lo spazio per il cemento e apre il caso in exocad per il controllo.
+Il software viene configurato una sola volta per ogni laboratorio, leggendo le impostazioni dei suoi progetti exocad. Per ogni caso rimuove i residui sul moncone, scosta la gengiva, evidenzia il margine sottogengivale e lo traccia secondo le impostazioni del laboratorio. Poi taglia il moncone come lo fa il laboratorio, colma i sottosquadri, aggiunge lo spazio per il cemento e apre il caso in exocad per il controllo.
 
 ### Dove incontrare Let It Flow all’IDS 2027?
 
@@ -171,7 +171,7 @@ SIRET 107 342 354 00019
 45 Rue Victor Hugo
 09100 Pamiers, France
 
-[Apri in Google Maps →](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
+[Apri in Google Maps](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
 
 © 2026 Let It Flow Dental Tech SAS. Tutti i diritti riservati.
 

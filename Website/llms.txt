@@ -1,8 +1,8 @@
 # Let It Flow Dental Tech
 
-> Let It Flow is AI software that prepares intraoral scans for dental laboratories. Every intraoral scan arrives cleaned, with the margin already traced, and opens in exocad for checking. The company is Let It Flow Dental Tech SAS, based in Pamiers, France.
+> Let It Flow is AI software that prepares intraoral scans for dental laboratories. Every intraoral scan arrives cleaned, with the subgingival margin already traced, and opens in exocad for checking. The company is Let It Flow Dental Tech SAS, based in Pamiers, France.
 
-Let It Flow is designed first for dental laboratories, and also for dentists who design restorations in their practice. The dentist takes the scan as usual, with Medit or Alliedstar. Let It Flow removes the residue left on the die (blood, saliva or a fragment of gingiva), moves aside the gingiva that covers the finish line and traces the margin and the insertion axis to the settings of the lab. The die is then cut the way the lab cuts its own, ready to print. Undercuts are blocked out first, then the cement gap is added. Every case comes with the untouched original scan, so that the technician can see what the scanner really recorded.
+Let It Flow is designed first for dental laboratories, and also for dentists who design restorations in their practice. The dentist takes the scan as usual, with Medit or Alliedstar. Let It Flow removes the residue left on the die (blood, saliva or a fragment of gingiva), moves aside the gingiva that covers the finish line, highlights the subgingival margin and traces it, with the insertion axis, to the settings of the lab. The die is then cut the way the lab cuts its own, ready to print. Undercuts are filled first, then the cement gap is added. Every case comes with the untouched original scan, so that the technician can see what the scanner really recorded.
 
 The software is set up once for each lab. It reads the settings of the lab's exocad projects, practice by practice, and learns how the lab prepares its dies.
 

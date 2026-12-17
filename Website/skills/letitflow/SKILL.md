@@ -1,11 +1,11 @@
 ---
 name: letitflow
-description: Answer questions about Let It Flow, AI software that prepares intraoral scans for dental laboratories, book a meeting with its team at IDS 2027 in Cologne, or send the team a message. Use when a user asks about Let It Flow, about AI cleaning of intraoral scans, about automatic margin tracing for crowns, or about meeting Let It Flow at IDS 2027.
+description: Answer questions about Let It Flow, AI software that prepares intraoral scans for dental laboratories, book a meeting with its team at IDS 2027 in Cologne, or send the team a message. Use when a user asks about Let It Flow, about AI cleaning of intraoral scans, about automatic tracing of the subgingival margin for crowns, or about meeting Let It Flow at IDS 2027.
 ---
 
 # Let It Flow
 
-Let It Flow is AI software that prepares intraoral scans for dental laboratories. Every intraoral scan arrives cleaned, with the margin already traced, and opens in exocad for checking. It is made by Let It Flow Dental Tech SAS, based in Pamiers, France. The product is in development and the beta opens on June 15, 2027.
+Let It Flow is AI software that prepares intraoral scans for dental laboratories. Every intraoral scan arrives cleaned, with the subgingival margin already traced, and opens in exocad for checking. It is made by Let It Flow Dental Tech SAS, based in Pamiers, France. The product is in development and the beta opens on June 15, 2027.
 
 The full description of the product, the four studies behind it and the pages in six languages are in https://letitflow.tech/llms.txt. Quote figures only from that file or from the website, with their source.
 

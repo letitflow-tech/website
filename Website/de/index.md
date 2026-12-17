@@ -1,54 +1,54 @@
 ---
 title: "KI-Bereinigung von Intraoralscans | Let It Flow Dental Tech"
-description: "KI-Software für Dentallabore und Praxen: automatische Bereinigung von Intraoralscans, Präparationsgrenze freigelegt und CAD-fertige Modelle."
+description: "KI-Software für Dentallabore und Praxen: automatische Bereinigung von Intraoralscans, subgingivale Präparationsgrenze hervorgehoben und eingezeichnet, CAD-fertige Modelle."
 url: https://letitflow.tech/de/
 language: de
 ---
 
-# Jeder Intraoralscan kommt bereinigt an, mit bereits eingezeichneter Präparationsgrenze.
+# Jeder Intraoralscan kommt bereinigt an, mit bereits eingezeichneter subgingivaler Präparationsgrenze.
 
 [Termin auf der IDS vereinbaren](https://letitflow.tech/de/#rdv)
 [Überzeugen Sie sich selbst](https://letitflow.tech/de/#demo)
 
 Wir sind auf der IDS 2027 in Köln, vom 16. bis 20. März, Halle 2.2, Stand C078.
 
-## Nie mehr die Präparationsgrenze von Hand markieren. Let It Flow übernimmt das für Sie.
+## Nie mehr die subgingivale Präparationsgrenze von Hand suchen. Let It Flow hebt sie hervor und zeichnet sie für Sie ein.
 
 ### Weichgewebe entfernt
 
 Wangen-, Zungen- und Gingivaüberschüsse rund um den Zahnbogen werden entfernt.
 
-### Präparationsgrenze freigelegt
+### Subgingivale Grenze hervorgehoben
 
-Die Grenze jeder Präparation tritt hervor, bereit zum Nachzeichnen in Ihrer CAD-Software.
+An jeder Präparation wird das Zahnfleisch zur Seite geschoben, und die verdeckte Präparationsgrenze wird hervorgehoben und eingezeichnet.
 
-### Unterschnitte ausgeblockt
+### Unterschnitte aufgefüllt
 
-Unterschnitte rund um jede Präparation werden ausgeblockt, das Modell ist konstruktionsbereit.
+Unterschnitte rund um jede Präparation werden aufgefüllt, das Modell ist konstruktionsbereit.
 
 ## Mangelhafte Randpassung ist der häufigste Grund für die Neuanfertigung von Kronen.
 
 **37,5 %** der 1.518 Kronen-Neuanfertigungen gingen auf eine mangelhafte Randpassung zurück. Kein anderer Grund war so häufig.
 
-Eine Krone passt am Rand nur, wenn die Präparationsgrenze in der Konstruktion an der richtigen Stelle liegt. Let It Flow zeichnet sie bei jedem Fall ein und liefert den Originalscan zum Vergleich mit. Der Techniker prüft die Linie, statt sie selbst zu zeichnen.
+Eine Krone passt am Rand nur, wenn die Präparationsgrenze in der Konstruktion an der richtigen Stelle liegt. Let It Flow hebt sie bei jedem Fall hervor und zeichnet sie ein, auch unter dem Zahnfleisch, und liefert den Originalscan zum Vergleich mit. Der Techniker prüft die Linie, statt sie selbst zu zeichnen.
 
 [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
 
 **55 %** der Fehler an 1.157 Abformungen waren kritische Fehler an der Präparationsgrenze. Am häufigsten verdeckte Zahnfleisch die Grenze.
 
-Die Präparationsgrenze ist die Stelle, die zuerst geprüft werden muss, und genau dort setzt Let It Flow an. An jeder Präparation legt es die vom Zahnfleisch verdeckte Grenze frei und zeichnet sie ein. Der Originalscan wird zur Kontrolle mitgeliefert.
+Die Präparationsgrenze ist die Stelle, die zuerst geprüft werden muss, und genau dort setzt Let It Flow an. An jeder Präparation schiebt es das Zahnfleisch zur Seite, hebt die subgingivale Grenze hervor und zeichnet sie ein. Der Originalscan wird zur Kontrolle mitgeliefert.
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
 **0,5 mm** unter dem Zahnfleisch beginnt der Scan an der Präparationsgrenze an Genauigkeit zu verlieren.
 
-Gerade an der Präparationsgrenze kann der Scan ungenau sein. Jeder Fall von Let It Flow wird mit dem unveränderten Originalscan geliefert, damit der Techniker vor der Konstruktion sieht, was der Scanner tatsächlich erfasst hat.
+Unter dem Zahnfleisch kann der Scan gerade an der Präparationsgrenze ungenau sein. Let It Flow hebt diese subgingivale Grenze hervor, und jeder Fall wird mit dem unveränderten Originalscan geliefert, damit der Techniker vor der Konstruktion sieht, was der Scanner tatsächlich erfasst hat.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), Laborstudie
 
 **1.777** befragte US-Zahnärzte setzen die mangelhafte Passung am Rand an die Spitze der Gründe, warum Kronen neu angefertigt werden.
 
-Let It Flow bearbeitet zuerst die Präparationsgrenze. Beim Öffnen des Falls findet der Techniker sie bereits hervorgehoben und eingezeichnet.
+Let It Flow bearbeitet zuerst die Präparationsgrenze. Beim Öffnen des Falls findet der Techniker die subgingivale Grenze bereits hervorgehoben und eingezeichnet, was die Passung der Krone verbessert.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), Umfrage
 
@@ -64,13 +64,13 @@ Für jeden Fall
 
 ### Der Scan kommt an
 
-Die Praxis scannt wie gewohnt mit Medit oder Alliedstar. Rückstände am Stumpf wie Blut, Speichel oder Reste von Zahnfleisch werden entfernt, und das Zahnfleisch wird von der Präparationsgrenze gelöst.
+Die Praxis scannt wie gewohnt mit Medit oder Alliedstar. Rückstände am Stumpf wie Blut, Speichel oder Reste von Zahnfleisch werden entfernt, das Zahnfleisch wird zur Seite geschoben und die subgingivale Präparationsgrenze hervorgehoben.
 
 Für jeden Fall
 
 ### Sägestumpf, fertig für exocad
 
-Präparationsgrenze und Einschubachse werden nach Ihren Einstellungen eingezeichnet. So erhalten Sie einen Sägestumpf, gesägt wie bei Ihnen. Er ist druckfertig und lässt sich direkt in exocad prüfen.
+Die subgingivale Präparationsgrenze und die Einschubachse werden nach Ihren Einstellungen eingezeichnet. So erhalten Sie einen Sägestumpf, gesägt wie bei Ihnen. Er ist druckfertig und lässt sich direkt in exocad prüfen.
 
 ## Entwickelt von einem Zahnarzt und einem KI-Ingenieur
 
@@ -103,7 +103,7 @@ Folgen Sie uns
 
 ### Was macht Let It Flow?
 
-Let It Flow bereitet digitale Abformungen automatisch auf. Es entfernt Rauschen und Weichgewebsartefakte und legt die Präparationsgrenze frei, damit der Zahntechniker ein Modell erhält, das für die Kronenkonstruktion bereit ist.
+Let It Flow bereitet digitale Abformungen automatisch auf. Es entfernt Weichgewebsartefakte, schiebt das Zahnfleisch zur Seite, hebt die subgingivale Präparationsgrenze hervor und zeichnet sie ein, damit der Zahntechniker ein Modell erhält, das für die Kronenkonstruktion bereit ist.
 
 ### Mit welchen Scannern und welcher Software funktioniert es?
 
@@ -123,7 +123,7 @@ Blut, Speichel oder Zahnfleisch können die Präparationsgrenze beim Scannen ver
 
 ### Wie bereitet Let It Flow einen Scan für die CAD-Konstruktion vor?
 
-Die Software wird einmal pro Labor eingerichtet und liest dazu die Einstellungen seiner exocad-Projekte. Bei jedem Fall entfernt sie Rückstände am Stumpf, löst das Zahnfleisch von der Präparationsgrenze und zeichnet die Grenze nach den Einstellungen des Labors ein. Danach sägt sie den Stumpf so, wie das Labor es tut, blockt die Unterschnitte aus, legt den Zementspalt an und öffnet den Fall zur Prüfung in exocad.
+Die Software wird einmal pro Labor eingerichtet und liest dazu die Einstellungen seiner exocad-Projekte. Bei jedem Fall entfernt sie Rückstände am Stumpf, schiebt das Zahnfleisch zur Seite, hebt die subgingivale Präparationsgrenze hervor und zeichnet sie nach den Einstellungen des Labors ein. Danach sägt sie den Stumpf so, wie das Labor es tut, füllt die Unterschnitte auf, legt den Zementspalt an und öffnet den Fall zur Prüfung in exocad.
 
 ### Wo treffe ich Let It Flow auf der IDS 2027?
 
@@ -171,7 +171,7 @@ SIRET 107 342 354 00019
 45 Rue Victor Hugo
 09100 Pamiers, France
 
-[In Google Maps öffnen →](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
+[In Google Maps öffnen](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
 
 © 2026 Let It Flow Dental Tech SAS. Alle Rechte vorbehalten.
 

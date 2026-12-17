@@ -1,54 +1,54 @@
 ---
 title: "AI Intraoral Scan Cleanup for Dental Labs | Let It Flow Dental Tech"
-description: "AI software for dental labs. Intraoral scans arrive cleaned, with the margin already traced, ready to use in exocad next to the original scan."
+description: "AI software for dental labs. Intraoral scans arrive cleaned, with the subgingival margin already traced, ready to use in exocad next to the original scan."
 url: https://letitflow.tech/
 language: en
 ---
 
-# Every intraoral scan arrives cleaned, with the margin already traced.
+# Every intraoral scan arrives cleaned, with the subgingival margin already traced.
 
 [Book a meeting at IDS](https://letitflow.tech/#rdv)
 [See the proof](https://letitflow.tech/#demo)
 
 We will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078.
 
-## No more marking the margin by hand. Let It Flow does it for you.
+## No more searching for the subgingival margin by hand. Let It Flow highlights and traces it for you.
 
 ### Soft tissue removed
 
 Cheek, tongue and gingival excess captured around the arch is cut away.
 
-### Cervical margin revealed
+### Subgingival margin highlighted
 
-The finish line of each preparation stands out, ready to trace in your CAD.
+On each preparation, the gingiva is moved aside and the margin it covered is highlighted and traced.
 
 ### Undercuts filled
 
-Undercuts around each preparation are blocked out, so the model is ready for design.
+Undercuts around each preparation are filled, so the model is ready for design.
 
 ## Poor fit at the margin is the leading cause of crown remakes.
 
 **37.5%** of the 1,518 remade crowns were sent back for a poor fit at the margin. No other reason was as frequent.
 
-A crown fits at the margin only if the margin is placed correctly in the design. Let It Flow traces it on every case and supplies the original scan for comparison. The technician checks the line instead of drawing it.
+A crown fits at the margin only if the margin is placed correctly in the design. Let It Flow highlights and traces it on every case, even below the gingiva, and supplies the original scan for comparison. The technician checks the line instead of drawing it.
 
 [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
 
 **55%** of the errors found on 1,157 impressions were critical errors at the finish line. The most common was gingiva covering the line.
 
-The finish line is the first place to look, and it is where Let It Flow works. On each preparation, it moves aside the gingiva that covers the line and traces it, with the original scan supplied for checking.
+The finish line is the first place to look, and it is where Let It Flow works. On each preparation, it moves aside the gingiva that covers the line, highlights the subgingival margin and traces it, with the original scan supplied for checking.
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
 **0.5 mm** below the gingiva, the scan starts to lose accuracy at the margin.
 
-The scan can be inaccurate precisely at the margin. Every Let It Flow case comes with the untouched original scan, so that the technician sees what the scanner really recorded before designing.
+Below the gingiva, the scan can be inaccurate precisely at the margin. Let It Flow highlights this subgingival margin, and every case comes with the untouched original scan, so that the technician sees what the scanner really recorded before designing.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), laboratory study
 
 **1,777** US dentists surveyed put poor fit at the margin at the top of the reasons crowns are remade.
 
-Let It Flow handles the margin first. When the technician opens the case, the margin is already highlighted and traced.
+Let It Flow handles the margin first. When the technician opens the case, the subgingival margin is already highlighted and traced, which improves the fit of the crown.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), survey
 
@@ -64,13 +64,13 @@ For every case
 
 ### The scan comes in
 
-The dentist takes the scan as usual, with Medit or Alliedstar. Residue on the die, such as blood, saliva or a fragment of gingiva, is removed and the gingiva is moved aside.
+The dentist takes the scan as usual, with Medit or Alliedstar. Residue on the die, such as blood, saliva or a fragment of gingiva, is removed, the gingiva is moved aside and the subgingival margin is highlighted.
 
 For every case
 
 ### Removable die, ready for exocad
 
-The margin and the insertion axis are traced to your settings. This gives you a removable die cut the way you cut yours. It is ready to print and opens directly in exocad for checking.
+The subgingival margin and the insertion axis are traced to your settings. This gives you a removable die cut the way you cut yours. It is ready to print and opens directly in exocad for checking.
 
 ## Built by a dentist and an AI engineer
 
@@ -103,7 +103,7 @@ Follow us
 
 ### What does Let It Flow do?
 
-Let It Flow cleans digital dental impressions automatically. It removes noise and soft-tissue artefacts and reveals the cervical margin, so the technician gets a model ready for crown design.
+Let It Flow cleans digital dental impressions automatically. It removes soft-tissue artefacts, moves the gingiva aside, highlights the subgingival margin and traces it, so the technician gets a model ready for crown design.
 
 ### Which scanners and software does it work with?
 
@@ -123,7 +123,7 @@ Blood, saliva or gingiva can cover the margin when the scan is taken. Of the err
 
 ### How does Let It Flow prepare a scan for CAD?
 
-The software is set up once for each lab, by reading the settings of its exocad projects. For every case, it removes the residue on the die, moves the gingiva aside and traces the margin to the lab’s settings. It then cuts a removable die the way the lab does, blocks out the undercuts, adds the cement gap and opens the case in exocad for checking.
+The software is set up once for each lab, by reading the settings of its exocad projects. For every case, it removes the residue on the die, moves the gingiva aside, highlights the subgingival margin and traces it to the lab’s settings. It then cuts a removable die the way the lab does, fills the undercuts, adds the cement gap and opens the case in exocad for checking.
 
 ### Where can I meet Let It Flow at IDS 2027?
 
@@ -171,7 +171,7 @@ SIRET 107 342 354 00019
 45 Rue Victor Hugo
 09100 Pamiers, France
 
-[Open in Google Maps →](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
+[Open in Google Maps](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
 
 © 2026 Let It Flow Dental Tech SAS. All rights reserved.
 

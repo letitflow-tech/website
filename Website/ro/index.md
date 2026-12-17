@@ -1,54 +1,54 @@
 ---
 title: "Curățarea cu IA a scanărilor intraorale | Let It Flow Dental Tech"
-description: "Software cu IA pentru laboratoare de tehnică dentară. Scanările intraorale sosesc curățate, cu limita deja trasată, gata de folosit în exocad lângă scanarea originală."
+description: "Software cu IA pentru laboratoare de tehnică dentară. Scanările intraorale sosesc curățate, cu limita subgingivală deja trasată, gata de folosit în exocad lângă scanarea originală."
 url: https://letitflow.tech/ro/
 language: ro
 ---
 
-# Fiecare scanare intraorală ajunge curățată, cu limita deja trasată.
+# Fiecare scanare intraorală ajunge curățată, cu limita subgingivală deja trasată.
 
 [Programați o întâlnire la IDS](https://letitflow.tech/ro/#rdv)
 [Vedeți dovada](https://letitflow.tech/ro/#demo)
 
 Vom fi la IDS 2027 la Köln, între 16 și 20 martie, hala 2.2, standul C078.
 
-## Nu mai trebuie să marcați limita manual. Let It Flow o face în locul dumneavoastră.
+## Nu mai trebuie să căutați manual limita subgingivală. Let It Flow o pune în evidență și o trasează în locul dumneavoastră.
 
 ### Țesuturi moi eliminate
 
 Surplusul de obraz, limbă și gingie prins în jurul arcadei este îndepărtat.
 
-### Limita cervicală pusă în evidență
+### Limita subgingivală pusă în evidență
 
-Limita fiecărei preparații iese în evidență, gata de trasat în programul de CAD.
+La fiecare preparație, gingia este dată la o parte, iar limita subgingivală este pusă în evidență și trasată.
 
-### Retenții blocate
+### Retenții umplute
 
-Retențiile din jurul fiecărei preparații sunt blocate, iar modelul este gata pentru proiectare.
+Retențiile din jurul fiecărei preparații sunt umplute, iar modelul este gata pentru proiectare.
 
 ## Adaptarea deficitară la limită este principala cauză a refacerii coroanelor.
 
 **37,5%** din cele 1.518 coroane refăcute s-au datorat unei adaptări deficitare la limită. Niciun alt motiv nu a fost la fel de frecvent.
 
-O coroană se adaptează bine la limită numai dacă limita este plasată corect în proiect. Let It Flow o trasează la fiecare caz și pune la dispoziție scanarea originală pentru comparație. Tehnicianul verifică linia în loc să o deseneze.
+O coroană se adaptează bine la limită numai dacă limita este plasată corect în proiect. Let It Flow o pune în evidență și o trasează la fiecare caz, chiar și sub gingie, și pune la dispoziție scanarea originală pentru comparație. Tehnicianul verifică linia în loc să o deseneze.
 
 [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
 
 **55%** dintre erorile găsite pe 1.157 de amprente au fost erori critice la limita preparației. Cea mai frecventă a fost gingia care acoperea limita.
 
-Limita este primul loc care trebuie verificat, iar acolo intervine Let It Flow. La fiecare preparație, programul îndepărtează gingia care acoperă limita și o trasează, iar scanarea originală este furnizată pentru verificare.
+Limita este primul loc care trebuie verificat, iar acolo intervine Let It Flow. La fiecare preparație, programul dă la o parte gingia care o acoperă, pune în evidență limita subgingivală și o trasează, iar scanarea originală este furnizată pentru verificare.
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
 **0,5 mm** sub gingie, scanarea începe să piardă din precizie la limită.
 
-Scanarea poate fi imprecisă exact la limită. Fiecare caz Let It Flow este livrat împreună cu scanarea originală neatinsă, pentru ca tehnicianul să vadă ce a înregistrat de fapt scannerul înainte de proiectare.
+Sub gingie, scanarea poate fi imprecisă exact la limită. Let It Flow pune în evidență această limită subgingivală, iar fiecare caz este livrat împreună cu scanarea originală neatinsă, pentru ca tehnicianul să vadă ce a înregistrat de fapt scannerul înainte de proiectare.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), studiu de laborator
 
 **1.777** medici dentiști din SUA chestionați pun adaptarea proastă la limită pe primul loc între motivele de refacere a coroanelor.
 
-Let It Flow tratează mai întâi limita. La deschiderea cazului, tehnicianul o găsește deja pusă în evidență și trasată.
+Let It Flow tratează mai întâi limita. La deschiderea cazului, tehnicianul găsește limita subgingivală deja pusă în evidență și trasată, ceea ce îmbunătățește adaptarea coroanei.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), sondaj
 
@@ -64,13 +64,13 @@ Pentru fiecare caz
 
 ### Sosește scanarea
 
-Medicul realizează scanarea ca de obicei, cu Medit sau Alliedstar. Resturile de pe bont, cum ar fi sânge, salivă sau fragmente de gingie, sunt îndepărtate, iar gingia este dată la o parte.
+Medicul realizează scanarea ca de obicei, cu Medit sau Alliedstar. Resturile de pe bont, cum ar fi sânge, salivă sau fragmente de gingie, sunt îndepărtate, gingia este dată la o parte, iar limita subgingivală este pusă în evidență.
 
 Pentru fiecare caz
 
 ### Bont detașabil, gata pentru exocad
 
-Limita și axa de inserție sunt trasate după setările dumneavoastră. Obțineți astfel un bont detașabil, decupat exact ca în laboratorul dumneavoastră. Este gata de imprimat și se deschide direct în exocad pentru verificare.
+Limita subgingivală și axa de inserție sunt trasate după setările dumneavoastră. Obțineți astfel un bont detașabil, decupat exact ca în laboratorul dumneavoastră. Este gata de imprimat și se deschide direct în exocad pentru verificare.
 
 ## Creat de un medic dentist și un inginer specializat în IA
 
@@ -103,7 +103,7 @@ Urmăriți-ne
 
 ### Ce face Let It Flow?
 
-Let It Flow curăță automat amprentele dentare digitale. Elimină zgomotul și artefactele de țesut moale și scoate în evidență limita cervicală, astfel încât tehnicianul primește un model gata pentru proiectarea coroanei.
+Let It Flow curăță automat amprentele dentare digitale. Elimină artefactele de țesut moale, dă la o parte gingia, pune în evidență limita subgingivală și o trasează, astfel încât tehnicianul primește un model gata pentru proiectarea coroanei.
 
 ### Cu ce scanere și programe funcționează?
 
@@ -123,7 +123,7 @@ Sângele, saliva sau gingia pot acoperi limita în momentul scanării. Dintre er
 
 ### Cum pregătește Let It Flow o scanare pentru CAD?
 
-Programul se configurează o singură dată pentru fiecare laborator, citind setările proiectelor sale exocad. Pentru fiecare caz, îndepărtează resturile de pe bont, dă la o parte gingia și trasează limita după setările laboratorului. Apoi decupează bontul exact ca laboratorul, blochează retențiile, adaugă spațiul pentru ciment și deschide cazul în exocad pentru verificare.
+Programul se configurează o singură dată pentru fiecare laborator, citind setările proiectelor sale exocad. Pentru fiecare caz, îndepărtează resturile de pe bont, dă la o parte gingia, pune în evidență limita subgingivală și o trasează după setările laboratorului. Apoi decupează bontul exact ca laboratorul, umple retențiile, adaugă spațiul pentru ciment și deschide cazul în exocad pentru verificare.
 
 ### Unde vă puteți întâlni cu Let It Flow la IDS 2027?
 
@@ -171,7 +171,7 @@ SIRET 107 342 354 00019
 45 Rue Victor Hugo
 09100 Pamiers, France
 
-[Deschideți în Google Maps →](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
+[Deschideți în Google Maps](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
 
 © 2026 Let It Flow Dental Tech SAS. Toate drepturile rezervate.
 

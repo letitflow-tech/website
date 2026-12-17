@@ -1,54 +1,54 @@
 ---
 title: "Limpieza con IA de escaneos intraorales | Let It Flow Dental Tech"
-description: "Software de IA para laboratorios y clínicas dentales: limpieza automática de escaneos intraorales, margen cervical visible y modelos listos para CAD."
+description: "Software de IA para laboratorios y clínicas dentales: limpieza automática de escaneos intraorales, margen subgingival resaltado y trazado, modelos listos para CAD."
 url: https://letitflow.tech/es/
 language: es
 ---
 
-# Cada escaneo intraoral llega limpio, con el margen ya trazado.
+# Cada escaneo intraoral llega limpio, con el margen subgingival ya trazado.
 
 [Pedir cita en la IDS](https://letitflow.tech/es/#rdv)
 [Compruébelo usted mismo](https://letitflow.tech/es/#demo)
 
 Estaremos en la IDS 2027 en Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078.
 
-## Se acabó marcar el margen a mano. Let It Flow lo hace por usted.
+## Se acabó buscar el margen subgingival a mano. Let It Flow lo resalta y lo traza por usted.
 
 ### Tejido blando eliminado
 
 Se recortan los excesos de mejilla, lengua y encía capturados alrededor de la arcada.
 
-### Margen cervical visible
+### Margen subgingival resaltado
 
-La línea de terminación de cada preparación destaca, lista para trazar en su CAD.
+En cada preparación se aparta la encía y el margen que cubría se resalta y se traza.
 
-### Retenciones bloqueadas
+### Retenciones rellenadas
 
-Las retenciones alrededor de cada preparación se bloquean y el modelo queda listo para diseñar.
+Las retenciones alrededor de cada preparación se rellenan y el modelo queda listo para diseñar.
 
 ## El mal ajuste marginal es la primera causa de repetición de coronas.
 
 **37,5 %** de las 1.518 coronas repetidas se debieron a un mal ajuste marginal. Ningún otro motivo fue tan frecuente.
 
-Una corona solo ajusta en el margen si la línea de terminación está bien situada en el diseño. Let It Flow la traza en cada caso y adjunta el escaneo original para compararlo. El técnico revisa la línea en lugar de dibujarla.
+Una corona solo ajusta en el margen si la línea de terminación está bien situada en el diseño. Let It Flow la resalta y la traza en cada caso, incluso bajo la encía, y adjunta el escaneo original para compararlo. El técnico revisa la línea en lugar de dibujarla.
 
 [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
 
 **55 %** de los errores hallados en 1.157 impresiones fueron errores críticos en la línea de terminación. El más frecuente fue la encía que cubría la línea.
 
-La línea de terminación es lo primero que debe revisarse, y es ahí donde actúa Let It Flow. En cada preparación aparta la encía que cubre la línea, la traza y adjunta el escaneo original para su comprobación.
+La línea de terminación es lo primero que debe revisarse, y es ahí donde actúa Let It Flow. En cada preparación aparta la encía que la cubre, resalta el margen subgingival y lo traza, y adjunta el escaneo original para su comprobación.
 
 [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038)
 
 **0,5 mm** bajo la encía, el escaneo empieza a perder precisión en el margen.
 
-El escaneo puede ser inexacto justo en la línea de terminación. Cada caso de Let It Flow se entrega con el escaneo original intacto, para que el técnico vea lo que el escáner registró realmente antes de diseñar.
+Bajo la encía, el escaneo puede ser inexacto justo en la línea de terminación. Let It Flow resalta ese margen subgingival, y cada caso se entrega con el escaneo original intacto, para que el técnico vea lo que el escáner registró realmente antes de diseñar.
 
 [Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x), estudio de laboratorio
 
 **1.777** dentistas de EE. UU. encuestados sitúan el mal ajuste en el margen en el primer puesto de los motivos para rehacer coronas.
 
-Let It Flow trata primero el margen. Al abrir el caso, el técnico lo encuentra ya resaltado y trazado.
+Let It Flow trata primero el margen. Al abrir el caso, el técnico encuentra el margen subgingival ya resaltado y trazado, lo que mejora el ajuste de la corona.
 
 [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015), encuesta
 
@@ -64,13 +64,13 @@ Para cada caso
 
 ### Llega el escaneo
 
-El dentista toma la impresión como de costumbre, con Medit o Alliedstar. Los restos sobre el troquel, como sangre, saliva o un fragmento de encía, se eliminan y la encía se aparta.
+El dentista toma la impresión como de costumbre, con Medit o Alliedstar. Los restos sobre el troquel, como sangre, saliva o un fragmento de encía, se eliminan, la encía se aparta y se resalta el margen subgingival.
 
 Para cada caso
 
 ### Troquel desmontable, listo para exocad
 
-El margen y el eje de inserción se trazan según sus ajustes. Así obtiene un troquel desmontable cortado como lo hace usted. Está listo para imprimir y se abre directamente en exocad para su revisión.
+El margen subgingival y el eje de inserción se trazan según sus ajustes. Así obtiene un troquel desmontable cortado como lo hace usted. Está listo para imprimir y se abre directamente en exocad para su revisión.
 
 ## Creado por un dentista y un ingeniero de IA
 
@@ -103,7 +103,7 @@ Síganos
 
 ### ¿Qué hace Let It Flow?
 
-Let It Flow limpia automáticamente las impresiones dentales digitales. Elimina el ruido y los artefactos de tejido blando y revela el margen cervical, para que el protésico disponga de un modelo listo para diseñar la corona.
+Let It Flow limpia automáticamente las impresiones dentales digitales. Elimina los artefactos de tejido blando, aparta la encía, resalta el margen subgingival y lo traza, para que el protésico disponga de un modelo listo para diseñar la corona.
 
 ### ¿Con qué escáneres y programas funciona?
 
@@ -123,7 +123,7 @@ La sangre, la saliva o la encía pueden cubrir la línea de terminación en el m
 
 ### ¿Cómo prepara Let It Flow un escaneo para el CAD?
 
-El software se configura una sola vez para cada laboratorio, leyendo los ajustes de sus proyectos exocad. En cada caso elimina los restos del troquel, aparta la encía y traza la línea de terminación según los ajustes del laboratorio. Después corta el troquel como lo hace el laboratorio, bloquea las retenciones, añade el espacio de cemento y abre el caso en exocad para su revisión.
+El software se configura una sola vez para cada laboratorio, leyendo los ajustes de sus proyectos exocad. En cada caso elimina los restos del troquel, aparta la encía, resalta el margen subgingival y lo traza según los ajustes del laboratorio. Después corta el troquel como lo hace el laboratorio, rellena las retenciones, añade el espacio de cemento y abre el caso en exocad para su revisión.
 
 ### ¿Dónde encontrar a Let It Flow en la IDS 2027?
 
@@ -171,7 +171,7 @@ SIRET 107 342 354 00019
 45 Rue Victor Hugo
 09100 Pamiers, France
 
-[Abrir en Google Maps →](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
+[Abrir en Google Maps](https://www.google.com/maps/search/?api=1&query=45%20Rue%20Victor%20Hugo%2C%2009100%20Pamiers%2C%20France)
 
 © 2026 Let It Flow Dental Tech SAS. Todos los derechos reservados.
 
