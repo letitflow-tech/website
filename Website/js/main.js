@@ -22,9 +22,6 @@ const i18n = {
     "hero-cta": "Book a meeting at IDS",
     "hero-cta2": "See the proof",
     "hero-ids": "We will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078.",
-    "ids-pop-title": "Meet us at IDS 2027",
-    "ids-pop-text": "Cologne, March 16 to 20, hall 2.2, stand C078. Pick a free 30-minute slot.",
-    "ids-pop-open": "Open in Calendly",
     "proof-title": "Every case, someone clears the margins by hand.",
     "proof-text": "Real lab cases. Left of the line, the raw scan as it came off the scanner. On the right, the same case cleaned by a technician, in the same position. Red shows what was cut away, and the redder it is, the farther it lay from the final surface. That is the work Let It Flow does instead.",
     "badge-before": "Raw, as scanned",
@@ -95,18 +92,19 @@ const i18n = {
     "faq-a3": "Dental laboratories first, and dentists who design restorations in their practice. Orthodontic analysis is on our roadmap.",
     "faq-q4": "When is it available, and how much does it cost?",
     "faq-a4": "The beta opens on June 15, 2027. Each product will be sold as a monthly or yearly subscription, with a 14-day free trial on your own scans. Book a demo to join the first testers.",
-    "beta-title": "Private beta, June 2027.",
-    "beta-text": "Take your lab to the next level with automation. Sign in with your scanner account: no export, no upload, no clicks.",
-    "cd-label": "Available in",
+    "beta-title": "Book a meeting with us at IDS 2027.",
+    "beta-text": "Half an hour at our stand to talk about your lab and about working together.",
+    "cd-label": "IDS opens in",
     "cd-unit-days": "Days",
     "cd-unit-hours": "Hours",
     "cd-unit-mins": "Min",
-    "cd-tagline": "Beta launch — <strong>June 15, 2027</strong>",
-    "booking-title": "Book a demo",
+    "cd-tagline": "Cologne, March 16 to 20, <strong>hall 2.2, stand C078</strong>",
+    "booking-title": "Pick your time at the stand",
     "booking-confirm": "✓ Email confirmation",
     "bform-lbl-name": "Your name",
     "bform-lbl-email": "Email",
-    "bform-submit": "Book on Calendly →",
+    "bform-submit": "Confirm the meeting",
+    "rdv-before": "Want to talk before the fair? <a href=\"mailto:support@letitflow.tech\">Write to us</a>.",
     "slots-pick": "Select a date first",
     "footer-tagline": "AI preprocessing of intraoral scans for dental labs and clinics.",
     "footer-col1-title": "Product",
@@ -149,9 +147,6 @@ const i18n = {
     "hero-cta": "Prendre rendez-vous à l’IDS",
     "hero-cta2": "Voir la preuve",
     "hero-ids": "Nous serons à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C078.",
-    "ids-pop-title": "Rendez-vous à l’IDS 2027",
-    "ids-pop-text": "Cologne, du 16 au 20 mars, hall 2.2, stand C078. Choisissez un créneau libre de 30 minutes.",
-    "ids-pop-open": "Ouvrir dans Calendly",
     "proof-title": "À chaque cas, quelqu’un dégage les limites à la main.",
     "proof-text": "De vrais cas de laboratoire. À gauche du trait, le scan brut tel qu’il sort du scanner. À droite, le même cas nettoyé par un prothésiste, dans la même position. Le rouge montre ce qu’il a enlevé, et plus c’est rouge, plus c’était loin de la surface finale. C’est ce travail que Let It Flow fait à sa place.",
     "badge-before": "Brut, tel que scanné",
@@ -222,18 +217,19 @@ const i18n = {
     "faq-a3": "D'abord aux laboratoires de prothèse, et aux chirurgiens-dentistes qui conçoivent leurs prothèses au cabinet. L'analyse orthodontique est dans notre feuille de route.",
     "faq-q4": "Quand sera-t-il disponible, et combien coûte-t-il ?",
     "faq-a4": "La bêta ouvre le 15 juin 2027. Chaque produit sera proposé en abonnement mensuel ou annuel, avec un essai gratuit de 14 jours sur vos propres scans. Réservez une démo pour faire partie des premiers testeurs.",
-    "beta-title": "Bêta privée, juin 2027.",
-    "beta-text": "Passez votre labo au niveau supérieur avec l’automatisation. Connectez-vous avec le compte de votre scanner : pas d’export, pas d’envoi, pas de clic.",
-    "cd-label": "Disponible dans",
+    "beta-title": "Prenez rendez-vous avec nous à l’IDS 2027.",
+    "beta-text": "Une demi-heure à notre stand pour parler de votre labo et d’une collaboration.",
+    "cd-label": "L’IDS ouvre dans",
     "cd-unit-days": "Jours",
     "cd-unit-hours": "Heures",
     "cd-unit-mins": "Min",
-    "cd-tagline": "Lancement bêta — <strong>15 juin 2027</strong>",
-    "booking-title": "Réserver une démo",
+    "cd-tagline": "Cologne, du 16 au 20 mars, <strong>hall 2.2, stand C078</strong>",
+    "booking-title": "Choisissez votre horaire au stand",
     "booking-confirm": "✓ Confirmation par e-mail",
     "bform-lbl-name": "Votre nom",
     "bform-lbl-email": "E-mail",
-    "bform-submit": "Réserver sur Calendly →",
+    "bform-submit": "Confirmer le rendez-vous",
+    "rdv-before": "Envie d’en parler avant le salon ? <a href=\"mailto:support@letitflow.tech\">Écrivez-nous</a>.",
     "slots-pick": "Sélectionnez une date",
     "footer-tagline": "Prétraitement par IA des empreintes intra-orales pour laboratoires et cabinets dentaires.",
     "footer-col1-title": "Produit",
@@ -276,9 +272,6 @@ const i18n = {
     "hero-cta": "Termin auf der IDS vereinbaren",
     "hero-cta2": "Den Beweis ansehen",
     "hero-ids": "Wir sind auf der IDS 2027 in Köln, vom 16. bis 20. März, Halle 2.2, Stand C078.",
-    "ids-pop-title": "Treffen Sie uns auf der IDS 2027",
-    "ids-pop-text": "Köln, 16. bis 20. März, Halle 2.2, Stand C078. Wählen Sie einen freien Termin von 30 Minuten.",
-    "ids-pop-open": "In Calendly öffnen",
     "proof-title": "Bei jedem Fall legt jemand die Ränder von Hand frei.",
     "proof-text": "Echte Laborfälle. Links vom Strich der Rohscan, so wie er aus dem Scanner kam. Rechts derselbe Fall, von einem Zahntechniker bereinigt, in derselben Lage. Rot zeigt, was entfernt wurde, und je röter, desto weiter lag es von der Endfläche entfernt. Genau diese Arbeit übernimmt Let It Flow.",
     "badge-before": "Roh, wie gescannt",
@@ -349,18 +342,19 @@ const i18n = {
     "faq-a3": "Zuerst für Dentallabore und für Zahnärzte, die Restaurationen in der Praxis konstruieren. Die kieferorthopädische Analyse steht auf unserer Roadmap.",
     "faq-q4": "Wann ist es verfügbar, und was kostet es?",
     "faq-a4": "Die Beta startet am 15. Juni 2027. Jedes Produkt wird als Monats- oder Jahresabonnement angeboten, mit 14 Tagen kostenlosem Test an Ihren eigenen Scans. Buchen Sie eine Demo, um zu den ersten Testern zu gehören.",
-    "beta-title": "Private Beta, Juni 2027.",
-    "beta-text": "Bringen Sie Ihr Labor mit Automatisierung auf das nächste Level. Melden Sie sich mit Ihrem Scanner-Konto an: kein Export, kein Upload, keine Klicks.",
-    "cd-label": "Verfügbar in",
+    "beta-title": "Vereinbaren Sie einen Termin mit uns auf der IDS 2027.",
+    "beta-text": "Eine halbe Stunde an unserem Stand, um über Ihr Labor und eine Zusammenarbeit zu sprechen.",
+    "cd-label": "Die IDS öffnet in",
     "cd-unit-days": "Tage",
     "cd-unit-hours": "Stunden",
     "cd-unit-mins": "Min",
-    "cd-tagline": "Beta-Start — <strong>15. Juni 2027</strong>",
-    "booking-title": "Demo buchen",
+    "cd-tagline": "Köln, 16. bis 20. März, <strong>Halle 2.2, Stand C078</strong>",
+    "booking-title": "Wählen Sie Ihre Uhrzeit am Stand",
     "booking-confirm": "✓ Bestätigung per E-Mail",
     "bform-lbl-name": "Ihr Name",
     "bform-lbl-email": "E-Mail",
-    "bform-submit": "Bei Calendly buchen →",
+    "bform-submit": "Termin bestätigen",
+    "rdv-before": "Lieber schon vor der Messe sprechen? <a href=\"mailto:support@letitflow.tech\">Schreiben Sie uns</a>.",
     "slots-pick": "Bitte zuerst ein Datum wählen",
     "footer-tagline": "KI-Aufbereitung von Intraoralscans für Dentallabore und Praxen.",
     "footer-col1-title": "Produkt",
@@ -403,9 +397,6 @@ const i18n = {
     "hero-cta": "Pedir cita en la IDS",
     "hero-cta2": "Ver la prueba",
     "hero-ids": "Estaremos en la IDS 2027 en Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078.",
-    "ids-pop-title": "Reúnase con nosotros en la IDS 2027",
-    "ids-pop-text": "Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078. Elija un hueco libre de 30 minutos.",
-    "ids-pop-open": "Abrir en Calendly",
     "proof-title": "En cada caso, alguien despeja los márgenes a mano.",
     "proof-text": "Casos reales de laboratorio. A la izquierda de la línea, el escaneo en bruto tal como salió del escáner. A la derecha, el mismo caso limpiado por un técnico, en la misma posición. El rojo muestra lo que se recortó, y cuanto más rojo, más lejos estaba de la superficie final. Ese es el trabajo que Let It Flow hace por él.",
     "badge-before": "Escaneo en bruto",
@@ -476,18 +467,19 @@ const i18n = {
     "faq-a3": "Primero para laboratorios dentales y para dentistas que diseñan restauraciones en la clínica. El análisis ortodóncico está en nuestra hoja de ruta.",
     "faq-q4": "¿Cuándo estará disponible y cuánto cuesta?",
     "faq-a4": "La beta abre el 15 de junio de 2027. Cada producto se ofrecerá con suscripción mensual o anual, con 14 días de prueba gratuita en sus propios escaneos. Reserve una demo para estar entre los primeros usuarios.",
-    "beta-title": "Beta privada, junio de 2027.",
-    "beta-text": "Lleve su laboratorio al siguiente nivel con la automatización. Inicie sesión con la cuenta de su escáner: sin exportar, sin subir archivos, sin clics.",
-    "cd-label": "Disponible en",
+    "beta-title": "Reserve una cita con nosotros en la IDS 2027.",
+    "beta-text": "Media hora en nuestro stand para hablar de su laboratorio y de una colaboración.",
+    "cd-label": "La IDS abre en",
     "cd-unit-days": "Días",
     "cd-unit-hours": "Horas",
     "cd-unit-mins": "Min",
-    "cd-tagline": "Lanzamiento beta — <strong>15 de junio de 2027</strong>",
-    "booking-title": "Reservar una demo",
+    "cd-tagline": "Colonia, del 16 al 20 de marzo, <strong>pabellón 2.2, stand C078</strong>",
+    "booking-title": "Elija su hora en el stand",
     "booking-confirm": "✓ Confirmación por correo",
     "bform-lbl-name": "Su nombre",
     "bform-lbl-email": "Correo electrónico",
-    "bform-submit": "Reservar en Calendly →",
+    "bform-submit": "Confirmar la cita",
+    "rdv-before": "¿Prefiere hablar antes de la feria? <a href=\"mailto:support@letitflow.tech\">Escríbanos</a>.",
     "slots-pick": "Seleccione primero una fecha",
     "footer-tagline": "Preprocesamiento con IA de escaneos intraorales para laboratorios y clínicas dentales.",
     "footer-col1-title": "Producto",
@@ -530,9 +522,6 @@ const i18n = {
     "hero-cta": "Fissare un incontro all’IDS",
     "hero-cta2": "Vedi la prova",
     "hero-ids": "Saremo all’IDS 2027 a Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078.",
-    "ids-pop-title": "Incontriamoci all’IDS 2027",
-    "ids-pop-text": "Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078. Scegliete uno spazio libero di 30 minuti.",
-    "ids-pop-open": "Apri in Calendly",
     "proof-title": "In ogni caso, qualcuno libera i margini a mano.",
     "proof-text": "Casi reali di laboratorio. A sinistra della linea, la scansione grezza così come è uscita dallo scanner. A destra, lo stesso caso pulito da un odontotecnico, nella stessa posizione. Il rosso mostra ciò che è stato rimosso, e più è rosso, più era lontano dalla superficie finale. È questo il lavoro che Let It Flow fa al suo posto.",
     "badge-before": "Grezzo, come scansionato",
@@ -603,18 +592,19 @@ const i18n = {
     "faq-a3": "Prima di tutto ai laboratori odontotecnici e ai dentisti che progettano i restauri in studio. L'analisi ortodontica è nella nostra roadmap.",
     "faq-q4": "Quando sarà disponibile e quanto costa?",
     "faq-a4": "La beta apre il 15 giugno 2027. Ogni prodotto sarà offerto in abbonamento mensile o annuale, con 14 giorni di prova gratuita sulle vostre scansioni. Prenotate una demo per essere tra i primi tester.",
-    "beta-title": "Beta privata, giugno 2027.",
-    "beta-text": "Portate il vostro laboratorio al livello successivo con l’automazione. Accedete con l’account del vostro scanner: niente esportazioni, niente caricamenti, niente clic.",
-    "cd-label": "Disponibile tra",
+    "beta-title": "Fissate un appuntamento con noi all’IDS 2027.",
+    "beta-text": "Mezz’ora al nostro stand per parlare del vostro laboratorio e di una collaborazione.",
+    "cd-label": "L’IDS apre tra",
     "cd-unit-days": "Giorni",
     "cd-unit-hours": "Ore",
     "cd-unit-mins": "Min",
-    "cd-tagline": "Lancio beta — <strong>15 giugno 2027</strong>",
-    "booking-title": "Prenota una demo",
+    "cd-tagline": "Colonia, dal 16 al 20 marzo, <strong>padiglione 2.2, stand C078</strong>",
+    "booking-title": "Scegliete il vostro orario allo stand",
     "booking-confirm": "✓ Conferma via e-mail",
     "bform-lbl-name": "Il vostro nome",
     "bform-lbl-email": "E-mail",
-    "bform-submit": "Prenota su Calendly →",
+    "bform-submit": "Confermare l’appuntamento",
+    "rdv-before": "Preferite parlarne prima della fiera? <a href=\"mailto:support@letitflow.tech\">Scriveteci</a>.",
     "slots-pick": "Seleziona prima una data",
     "footer-tagline": "Pre-elaborazione con IA delle scansioni intraorali per laboratori e studi dentistici.",
     "footer-col1-title": "Prodotto",
@@ -657,9 +647,6 @@ const i18n = {
     "hero-cta": "Programați o întâlnire la IDS",
     "hero-cta2": "Vedeți dovada",
     "hero-ids": "Vom fi la IDS 2027 la Köln, între 16 și 20 martie, hala 2.2, standul C078.",
-    "ids-pop-title": "Întâlnire la IDS 2027",
-    "ids-pop-text": "Köln, între 16 și 20 martie, hala 2.2, standul C078. Alegeți un interval liber de 30 de minute.",
-    "ids-pop-open": "Deschide în Calendly",
     "proof-title": "La fiecare caz, cineva curăță marginile de mână.",
     "proof-text": "Cazuri reale de laborator. În stânga liniei, scanarea brută, așa cum a ieșit din scanner. În dreapta, același caz curățat de un tehnician, în aceeași poziție. Roșul arată ce s-a tăiat, și cu cât e mai roșu, cu atât era mai departe de suprafața finală. Aceasta este munca pe care o preia Let It Flow.",
     "badge-before": "Brut, așa cum a fost scanat",
@@ -730,18 +717,19 @@ const i18n = {
     "faq-a3": "În primul rând pentru laboratoarele de tehnică dentară, apoi pentru medicii dentiști care proiectează restaurări în cabinet. Analiza ortodontică este în planurile noastre.",
     "faq-q4": "Când este disponibil și cât costă?",
     "faq-a4": "Versiunea beta se deschide pe 15 iunie 2027. Fiecare produs va fi vândut ca abonament lunar sau anual, cu o perioadă de probă gratuită de 14 zile pe propriile scanări. Programați o demonstrație ca să fiți printre primii care îl testează.",
-    "beta-title": "Beta privată, iunie 2027.",
-    "beta-text": "Duceți laboratorul la nivelul următor prin automatizare. Vă conectați cu contul scannerului: fără export, fără încărcare, fără clicuri.",
-    "cd-label": "Disponibil în",
+    "beta-title": "Programați o întâlnire cu noi la IDS 2027.",
+    "beta-text": "O jumătate de oră la standul nostru, ca să vorbim despre laboratorul dumneavoastră și despre o colaborare.",
+    "cd-label": "IDS se deschide în",
     "cd-unit-days": "Zile",
     "cd-unit-hours": "Ore",
     "cd-unit-mins": "Min",
-    "cd-tagline": "Lansarea beta — <strong>15 iunie 2027</strong>",
-    "booking-title": "Programați o demonstrație",
+    "cd-tagline": "Köln, între 16 și 20 martie, <strong>hala 2.2, standul C078</strong>",
+    "booking-title": "Alegeți ora la stand",
     "booking-confirm": "✓ Confirmare pe e-mail",
     "bform-lbl-name": "Numele dumneavoastră",
     "bform-lbl-email": "E-mail",
-    "bform-submit": "Programați pe Calendly →",
+    "bform-submit": "Confirmați întâlnirea",
+    "rdv-before": "Vreți să vorbim înainte de târg? <a href=\"mailto:support@letitflow.tech\">Scrieți-ne</a>.",
     "slots-pick": "Alegeți mai întâi o dată",
     "footer-tagline": "Preprocesare cu IA a scanărilor intraorale pentru laboratoare și cabinete dentare.",
     "footer-col1-title": "Produs",
@@ -861,7 +849,7 @@ function setLang(lang) {
 
 /* ── COUNTDOWN ─────────────────────────────────────── */
 (function initCountdown() {
-  const LAUNCH = new Date('2027-06-15T09:00:00');
+  const LAUNCH = new Date('2027-03-16T09:00:00+01:00');   // IDS 2027 opens, Cologne time
   const elDays = document.getElementById('cd-days');
   const elHours = document.getElementById('cd-hours');
   const elMins = document.getElementById('cd-mins');
@@ -885,14 +873,14 @@ function setLang(lang) {
 /* ── BOOKING WIDGET ────────────────────────────────── */
 (function initBooking() {
   const CALENDLY_URL = 'https://calendly.com/letitflow-support/30min';
-  const AVAILABLE_DOW = [1, 2, 3, 4, 5]; // Mon–Fri
-  const SLOTS = ['08:00','08:30','09:00','09:30','10:00','10:30','11:00','11:30',
-                 '14:00','14:30','15:00','15:30','16:00','16:30','17:00','17:30','18:00'];
+  // IDS 2027, Cologne, 16-20 March (Tue-Sat), fair open 9:00-18:00: 30-minute meetings with 20 minutes between them
+  const IDS_FIRST = new Date(2027, 2, 16), IDS_LAST = new Date(2027, 2, 20);
+  const SLOTS = [];
+  for (let m = 9 * 60; m + 30 <= 18 * 60; m += 50) SLOTS.push(String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'));
   let curYear, curMonth, selDate = null, selSlot = null;
 
-  const now = new Date();
-  curYear  = now.getFullYear();
-  curMonth = now.getMonth();
+  curYear  = 2027;
+  curMonth = 2;   // March
 
   const MONTH_NAMES = {
     en: ['January','February','March','April','May','June','July','August','September','October','November','December'],
@@ -900,6 +888,7 @@ function setLang(lang) {
     de: ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],
     es: ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],
     it: ['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'],
+    ro: ['Ianuarie','Februarie','Martie','Aprilie','Mai','Iunie','Iulie','August','Septembrie','Octombrie','Noiembrie','Decembrie'],
   };
   const DOW_NAMES = {
     en: ['Mo','Tu','We','Th','Fr','Sa','Su'],
@@ -907,6 +896,7 @@ function setLang(lang) {
     de: ['Mo','Di','Mi','Do','Fr','Sa','So'],
     es: ['Lu','Ma','Mi','Ju','Vi','Sá','Do'],
     it: ['Lu','Ma','Me','Gi','Ve','Sa','Do'],
+    ro: ['Lu','Ma','Mi','Jo','Vi','Sâ','Du'],
   };
 
   function monthNames() { return MONTH_NAMES[currentLang()] || MONTH_NAMES.en; }
@@ -943,7 +933,7 @@ function setLang(lang) {
       const el = document.createElement('div');
       el.textContent = d;
       const isPast = date < today;
-      const isAvail = AVAILABLE_DOW.includes(dow) && !isPast;
+      const isAvail = date >= IDS_FIRST && date <= IDS_LAST && !isPast;
       el.className = 'cal-day' + (isAvail ? ' cal-day--available' : ' cal-day--disabled');
 
       if (selDate && date.toDateString() === selDate.toDateString()) {
@@ -986,7 +976,7 @@ function setLang(lang) {
 
     const opts = { weekday: 'long', day: 'numeric', month: 'long' };
     const strong = document.createElement('strong');
-    strong.textContent = selDate.toLocaleDateString({ fr: 'fr-FR', de: 'de-DE', es: 'es-ES', it: 'it-IT' }[currentLang()] || 'en-GB', opts);
+    strong.textContent = selDate.toLocaleDateString({ fr: 'fr-FR', de: 'de-DE', es: 'es-ES', it: 'it-IT', ro: 'ro-RO' }[currentLang()] || 'en-GB', opts);
     title.innerHTML = '';
     title.appendChild(strong);
 
@@ -1022,7 +1012,7 @@ function setLang(lang) {
     const dd = String(selDate.getDate()).padStart(2, '0');
     const name  = encodeURIComponent(document.getElementById('bform-name').value.trim());
     const email = encodeURIComponent(document.getElementById('bform-email').value.trim());
-    window.open(`${CALENDLY_URL}?date=${yyyy}-${mm}-${dd}&name=${name}&email=${email}`, '_blank', 'noopener');
+    window.open(`${CALENDLY_URL}/${yyyy}-${mm}-${dd}T${selSlot}:00+01:00?month=${yyyy}-${mm}&date=${yyyy}-${mm}-${dd}&name=${name}&email=${email}`, '_blank', 'noopener');
   });
 
   document.getElementById('cal-prev').addEventListener('click', () => {
@@ -1172,24 +1162,4 @@ function setLang(lang) {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
   addEventListener('load', layout);
   layout();
-})();
-
-/* IDS 2027 booking: the IDS buttons open a window with the Calendly calendar, loaded only on that click.
-   Without script, or without <dialog>, the buttons open Calendly in a new tab. */
-(function initIdsBooking() {
-  const dlg = document.getElementById('ids-pop');
-  if (!dlg || typeof dlg.showModal !== 'function') return;
-  const IDS_BOOKING_URL = 'https://calendly.com/letitflow-support/30min';
-  const frame = dlg.querySelector('.ids-pop-frame');
-  document.querySelectorAll('[data-ids-book]').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault();
-    if (!frame.firstChild) {
-      const f = document.createElement('iframe');
-      f.src = IDS_BOOKING_URL + '?embed_domain=' + encodeURIComponent(location.hostname || 'letitflow.tech') + '&embed_type=Inline&month=2027-03';
-      f.title = dlg.querySelector('h2').textContent;
-      frame.appendChild(f);
-    }
-    dlg.showModal();
-  }));
-  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); });
 })();

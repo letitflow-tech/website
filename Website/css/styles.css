@@ -638,15 +638,7 @@ body.has-dock { padding-bottom: 84px; }
 /* Team photo: the picture wrapper keeps its 88 px so the photo stays round on phones */
 .team-card > picture { flex: 0 0 88px; display: block; }
 .team-card > picture .team-photo { max-width: none; }
-
-/* IDS 2027 booking window */
-.ids-pop { width: min(1000px, calc(100% - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 0; border-radius: 4px; background: var(--white); color: var(--ink); box-shadow: 0 24px 60px rgba(0, 25, 91, 0.3); }
-.ids-pop[open] { display: flex; flex-direction: column; }
-.ids-pop::backdrop { background: rgba(0, 25, 91, 0.55); }
-.ids-pop-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 18px 20px 10px; border-bottom: 1px solid var(--line); }
-.ids-pop-head h2 { font-size: 24px; line-height: 1.1; font-weight: 800; font-stretch: 75%; color: var(--navy); }
-.ids-pop-head p { margin-top: 4px; font-size: 15px; line-height: 1.4; color: var(--ink-2); }
-.ids-pop-x { flex: 0 0 40px; height: 40px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--navy); cursor: pointer; }
-.ids-pop-frame { flex: 1 1 auto; min-height: 0; }
-.ids-pop-frame iframe { display: block; width: 100%; height: min(700px, calc(100dvh - 170px)); border: 0; }
-.ids-pop-open { display: block; padding: 8px 20px 14px; font-size: 14px; }
+/* IDS meetings: a line for visitors who want to talk before the fair */
+.booking-before { margin-top: 14px; font-size: 15px; color: var(--ink-2); }
+.booking-before a { font-weight: 700; }
+#rdv .cal-arrow { visibility: hidden; }   /* only March 2027 */
