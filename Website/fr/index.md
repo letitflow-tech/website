@@ -1,6 +1,6 @@
 ---
-title: "Limite de préparation tracée par IA, prête dans exocad | Let It Flow"
-description: "Logiciel d'IA pour laboratoires de prothèse dentaire. Il nettoie le scan intra-oral, trace la limite sous-gingivale, découpe le moignon et ouvre le cas dans exocad."
+title: "Limite de préparation par IA, dans exocad | Let It Flow"
+description: "Logiciel d’IA pour laboratoires de prothèse. Il nettoie le scan intra-oral, trace la limite sous-gingivale, découpe le moignon et ouvre le cas dans exocad."
 url: https://letitflow.tech/fr/
 language: fr
 ---

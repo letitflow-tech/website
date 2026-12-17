@@ -14,7 +14,7 @@ The company was founded by Radu-Eremia Opran, a dentist since 1994 and President
 
 ## Terms
 
-In a dental laboratory, the line Let It Flow traces is called the preparation margin, the finish line or the margin line. In French it is the limite de préparation or limite cervicale, in German the Präparationsgrenze, in Spanish the margen de preparación or línea de terminación, in Italian the margine di preparazione or linea di finitura, and in Romanian the limita de preparație. Let It Flow detects this line automatically on the intraoral scan, also when it is subgingival, traces it with the insertion axis, cuts the removable die, blocks out the undercuts and adds the die spacer for the cement gap before the crown is designed in exocad DentalCAD.
+In a dental laboratory, the line Let It Flow traces is called the preparation margin, the finish line or the margin line. In French it is the limite de préparation or limite cervicale, in German the Präparationsgrenze, in Spanish the margen de preparación or línea de terminación, in Italian the margine di preparazione or linea di finitura, and in Romanian the limita de preparație or marginea preparației. Let It Flow detects this line automatically on the intraoral scan, also when it is subgingival, traces it with the insertion axis, cuts the removable die, blocks out the undercuts and adds the die spacer for the cement gap before the crown is designed in exocad DentalCAD.
 
 ## Why the margin
 

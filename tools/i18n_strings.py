@@ -86,7 +86,7 @@ EN = {
     'faq-q7':              'Where can I meet Let It Flow at IDS 2027?',
     'faq-a7':              'The team will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078. Half-hour meetings at the stand can be booked on this page, and the confirmation comes by email.',
     'faq-q8':              'Does Let It Flow detect the margin line automatically?',
-    'faq-a8':              'Yes. On every prepared tooth of the intraoral scan, Let It Flow finds the preparation margin, also called the finish line or margin line, including when it lies under the gingiva. It traces the line and the insertion axis to the lab’s settings, cuts the removable die, blocks out the undercuts and adds the die spacer for the cement gap. The case then opens in exocad DentalCAD for crown design, with the original scan next to it.',
+    'faq-a8':              'Yes. On each prepared tooth in the intraoral scan, Let It Flow finds the preparation margin, also called the finish line or margin line, including when it lies under the gingiva. It traces the line and the insertion axis to the lab’s settings, cuts the removable die, blocks out the undercuts and adds the die spacer for the cement gap. The case then opens in exocad DentalCAD for crown design, with the original scan next to it.',
     'beta-title':          'Book a meeting with us at IDS 2027.',
     'beta-text':           'We will meet you for half an hour at our stand to talk about your lab and a possible collaboration.',
     'cd-label':            'IDS opens in',
@@ -300,16 +300,16 @@ FR = {
 # Page-level metadata per language
 META = {
     'en': {
-        'title': 'AI Margin Line Detection and Die Prep for exocad | Let It Flow',
-        'description': 'AI software for dental labs. It cleans the intraoral scan, finds and traces the subgingival margin line, cuts the die and opens the case in exocad for crown design.',
+        'title': 'AI Margin Line Detection for exocad | Let It Flow',
+        'description': 'AI software for dental labs. It cleans the intraoral scan, finds and traces the subgingival margin line, cuts the die and opens the case in exocad.',
         'og-description': 'Intraoral scans reach your lab clean, with the subgingival margin already traced. Ready in exocad, next to the original scan.',
         'url': 'https://letitflow.tech/',
         'locale': 'en_GB',
         'locale-alt': 'fr_FR',
     },
     'fr': {
-        'title': 'Limite de préparation tracée par IA, prête dans exocad | Let It Flow',
-        'description': "Logiciel d'IA pour laboratoires de prothèse dentaire. Il nettoie le scan intra-oral, trace la limite sous-gingivale, découpe le moignon et ouvre le cas dans exocad.",
+        'title': 'Limite de préparation par IA, dans exocad | Let It Flow',
+        'description': "Logiciel d’IA pour laboratoires de prothèse. Il nettoie le scan intra-oral, trace la limite sous-gingivale, découpe le moignon et ouvre le cas dans exocad.",
         'og-description': 'Des empreintes intra-orales propres, avec la limite sous-gingivale déjà tracée. Prêtes dans exocad, à côté du scan d’origine.',
         'url': 'https://letitflow.tech/fr/',
         'locale': 'fr_FR',

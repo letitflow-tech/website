@@ -1,6 +1,6 @@
 ---
-title: "AI Margin Line Detection and Die Prep for exocad | Let It Flow"
-description: "AI software for dental labs. It cleans the intraoral scan, finds and traces the subgingival margin line, cuts the die and opens the case in exocad for crown design."
+title: "AI Margin Line Detection for exocad | Let It Flow"
+description: "AI software for dental labs. It cleans the intraoral scan, finds and traces the subgingival margin line, cuts the die and opens the case in exocad."
 url: https://letitflow.tech/
 language: en
 ---
@@ -127,7 +127,7 @@ The software is set up once for each lab, by reading the settings of its exocad 
 
 ### Does Let It Flow detect the margin line automatically?
 
-Yes. On every prepared tooth of the intraoral scan, Let It Flow finds the preparation margin, also called the finish line or margin line, including when it lies under the gingiva. It traces the line and the insertion axis to the lab’s settings, cuts the removable die, blocks out the undercuts and adds the die spacer for the cement gap. The case then opens in exocad DentalCAD for crown design, with the original scan next to it.
+Yes. On each prepared tooth in the intraoral scan, Let It Flow finds the preparation margin, also called the finish line or margin line, including when it lies under the gingiva. It traces the line and the insertion axis to the lab’s settings, cuts the removable die, blocks out the undercuts and adds the die spacer for the cement gap. The case then opens in exocad DentalCAD for crown design, with the original scan next to it.
 
 ### Where can I meet Let It Flow at IDS 2027?
 

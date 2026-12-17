@@ -84,8 +84,8 @@ RO = {
     'faq-a6':              'Programul se configurează o singură dată pentru fiecare laborator, citind setările proiectelor sale exocad. Pentru fiecare caz, îndepărtează resturile de pe bont, dă la o parte gingia, pune în evidență limita subgingivală și o trasează după setările laboratorului. Apoi decupează bontul exact ca laboratorul, umple retențiile, adaugă spațiul pentru ciment și deschide cazul în exocad pentru verificare.',
     'faq-q7':              'Unde vă puteți întâlni cu Let It Flow la IDS 2027?',
     'faq-a7':              'Echipa Let It Flow va fi la IDS 2027 la Köln, între 16 și 20 martie, hala 2.2, standul C078. Pe această pagină puteți programa o întâlnire de o jumătate de oră la stand, iar confirmarea vine pe e-mail.',
-    'faq-q8':              'Detectează Let It Flow automat limita de preparație?',
-    'faq-a8':              'Da. Pe fiecare dinte preparat din scanarea intraorală, Let It Flow găsește limita de preparație, numită și linie de finisare, chiar și atunci când se află sub gingie. Trasează limita și axul de inserție după setările laboratorului, decupează bontul mobil, blochează retențiile și adaugă spațiul pentru ciment. Apoi cazul se deschide în exocad DentalCAD pentru proiectarea coroanei, lângă scanarea originală.',
+    'faq-q8':              'Let It Flow detectează automat limita de preparație?',
+    'faq-a8':              'Da. Pe fiecare dinte preparat din scanarea intraorală, Let It Flow găsește limita de preparație, numită și marginea preparației sau linie de finisare, chiar și atunci când se află sub gingie. Trasează limita și axul de inserție după setările laboratorului, decupează bontul mobil, blochează retențiile și adaugă spațiul pentru ciment. Apoi cazul se deschide în exocad DentalCAD pentru proiectarea coroanei, lângă scanarea originală.',
     'beta-title':          'Programați o întâlnire cu noi la IDS 2027.',
     'beta-text':           'Vă primim o jumătate de oră la standul nostru pentru a discuta despre laboratorul dumneavoastră și despre o posibilă colaborare.',
     'cd-label':            'IDS începe peste',
@@ -150,7 +150,7 @@ RO = {
 
 META_RO = {
     'ro': {
-        'title': 'Limita de preparație trasată cu IA, gata în exocad | Let It Flow',
+        'title': 'Limita de preparație cu IA, în exocad | Let It Flow',
         'description': 'Software cu IA pentru laboratoare de tehnică dentară. Curăță scanarea intraorală, trasează limita subgingivală, decupează bontul și deschide cazul în exocad.',
         'og-description': 'Scanările intraorale ajung în laborator curate, cu limita subgingivală deja trasată. Gata în exocad, lângă scanarea originală.',
         'locale': 'ro_RO',

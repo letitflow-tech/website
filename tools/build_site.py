@@ -69,6 +69,39 @@ def faq_jsonld(d, lang="en"):
             + json.dumps(data, ensure_ascii=False) + "</script><!--FAQ-JSONLD-END-->")
 
 
+KEYWORDS = {
+    "en": ["margin line detection", "finish line", "preparation margin", "subgingival margin", "intraoral scan",
+           "digital dental impression", "removable die", "undercut blockout", "die spacer", "cement gap",
+           "insertion axis", "crown design", "dental CAD/CAM", "dental laboratory software"],
+    "fr": ["limite de préparation", "limite cervicale", "ligne de finition", "limite sous-gingivale", "scan intra-oral",
+           "empreinte optique", "moignon amovible", "contre-dépouilles", "espace ciment", "axe d’insertion",
+           "conception de couronne", "CFAO dentaire", "logiciel pour laboratoire de prothèse"],
+    "de": ["Präparationsgrenze", "Präparationsrand", "subgingivale Präparationsgrenze", "Intraoralscan",
+           "digitale Abformung", "herausnehmbarer Stumpf", "Unterschnitte ausblocken", "Zementspalt",
+           "Einschubrichtung", "Kronenkonstruktion", "dentale CAD/CAM", "Software für Dentallabore"],
+    "es": ["margen de preparación", "línea de terminación", "margen subgingival", "escaneo intraoral",
+           "impresión digital", "troquel removible", "zonas retentivas", "espacio de cemento", "eje de inserción",
+           "diseño de coronas", "CAD/CAM dental", "software para laboratorio dental"],
+    "it": ["margine di preparazione", "linea di finitura", "margine sottogengivale", "scansione intraorale",
+           "impronta digitale", "moncone sfilabile", "sottosquadri", "spazio per il cemento", "asse di inserzione",
+           "progettazione della corona", "CAD/CAM dentale", "software per laboratorio odontotecnico"],
+    "ro": ["limita de preparație", "marginea preparației", "linie de finisare", "limită subgingivală",
+           "scanare intraorală", "amprentă digitală", "bont mobil", "retenții", "spațiu pentru ciment",
+           "ax de inserție", "proiectarea coroanei", "CAD/CAM dentar", "software pentru laborator de tehnică dentară"],
+}
+
+
+def app_jsonld(lang):
+    data = {"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": BASE + "#software",
+            "name": "Let It Flow", "url": url(lang), "inLanguage": lang,
+            "publisher": {"@id": BASE + "#organization"},
+            "applicationCategory": "BusinessApplication", "applicationSubCategory": "Dental CAD/CAM",
+            "description": PAGE_META[lang]["description"],
+            "keywords": KEYWORDS[lang] + ["exocad", "Medit", "Alliedstar"]}
+    return ('<!--APP-JSONLD-START--><script type="application/ld+json">'
+            + json.dumps(data, ensure_ascii=False) + "</script><!--APP-JSONLD-END-->")
+
+
 def hreflang_block():
     lines = [f'  <link rel="alternate" hreflang="{l}" href="{url(l)}"/>' for l in LANGS]
     lines.append(f'  <link rel="alternate" hreflang="x-default" href="{BASE}"/>')
@@ -94,6 +127,7 @@ def set_common(html, lang):
     d, m = TEXTS[lang], PAGE_META[lang]
     h = apply_strings(html, d)
     h = re.sub(r"<!--FAQ-JSONLD-START-->.*?<!--FAQ-JSONLD-END-->", lambda _: faq_jsonld(d, lang), h, flags=re.S)
+    h = re.sub(r"<!--APP-JSONLD-START-->.*?<!--APP-JSONLD-END-->", lambda _: app_jsonld(lang), h, count=1, flags=re.S)
     h = re.sub(r'<html lang="\w+">', f'<html lang="{lang}">', h, count=1)
     h = re.sub(r"<title>.*?</title>", f"<title>{escape(m['title'])}</title>", h, count=1, flags=re.S)
     for prop, key in (('name="description"', "description"), ('property="og:title"', "title"),

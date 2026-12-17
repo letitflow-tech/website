@@ -1,5 +1,5 @@
 ---
-title: "KI erkennt die Präparationsgrenze, fertig in exocad | Let It Flow"
+title: "KI-Präparationsgrenze, bereit in exocad | Let It Flow"
 description: "KI-Software für Dentallabore. Sie bereinigt den Intraoralscan, zeichnet die subgingivale Präparationsgrenze ein, sägt den Stumpf und öffnet den Fall in exocad."
 url: https://letitflow.tech/de/
 language: de

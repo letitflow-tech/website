@@ -1,6 +1,6 @@
 ---
-title: "Margen de preparación trazado con IA, listo en exocad | Let It Flow"
-description: "Software de IA para laboratorios dentales. Limpia el escaneo intraoral, traza el margen subgingival, corta el troquel y abre el caso en exocad para diseñar la corona."
+title: "Margen de preparación con IA, en exocad | Let It Flow"
+description: "Software de IA para laboratorios dentales. Limpia el escaneo intraoral, traza el margen subgingival, corta el troquel y abre el caso en exocad."
 url: https://letitflow.tech/es/
 language: es
 ---
@@ -125,9 +125,9 @@ La sangre, la saliva o la encía pueden cubrir la línea de terminación en el m
 
 El software se configura una sola vez para cada laboratorio, leyendo los ajustes de sus proyectos exocad. En cada caso elimina los restos del troquel, aparta la encía, resalta el margen subgingival y lo traza según los ajustes del laboratorio. Después corta el troquel como lo hace el laboratorio, rellena las retenciones, añade el espacio de cemento y abre el caso en exocad para su revisión.
 
-### ¿Detecta Let It Flow la línea de margen de forma automática?
+### ¿Detecta Let It Flow automáticamente el margen de preparación?
 
-Sí. En cada diente preparado del escaneo intraoral, Let It Flow localiza el margen de preparación, también llamado línea de terminación o línea de margen, incluso cuando queda bajo la encía. Traza la línea y el eje de inserción según los ajustes del laboratorio, corta el troquel removible, bloquea las retenciones y añade el espacio de cemento. Después el caso se abre en exocad DentalCAD para diseñar la corona, junto al escaneo original.
+Sí. En cada diente preparado del escaneo intraoral, Let It Flow localiza el margen de preparación, también llamado línea de terminación o límite cervical, incluso cuando queda bajo la encía. Traza la línea y el eje de inserción según los ajustes del laboratorio, corta el troquel removible, bloquea las zonas retentivas y añade el espacio de cemento. Después el caso se abre en exocad DentalCAD para diseñar la corona, junto al escaneo original.
 
 ### ¿Dónde encontrar a Let It Flow en la IDS 2027?
 
