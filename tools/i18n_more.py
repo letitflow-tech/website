@@ -134,7 +134,7 @@ DE = {
     'login-note':          'Medit Link öffnet sich auf der Website von Medit. Für Alliedstar schreiben Sie uns.',
     'consent-title':       'Analyse-Cookies',
     'consent-text':        'Wir möchten mit ContentSquare messen, wie Besucher diese Website nutzen. Ohne Ihre Zustimmung wird nichts geladen.',
-    'consent-more':        'Mehr erfahren',
+    'consent-more':        'Unsere Datenschutzerklärung lesen',
     'consent-no':          'Ablehnen',
     'consent-yes':         'Akzeptieren',
 }
@@ -273,7 +273,7 @@ ES = {
     'login-note':          'Medit Link se abre en el sitio de Medit. Para Alliedstar, escríbanos.',
     'consent-title':       'Cookies de analítica',
     'consent-text':        'Nos gustaría medir cómo se usa este sitio con ContentSquare. No se carga nada sin su consentimiento.',
-    'consent-more':        'Más información',
+    'consent-more':        'Leer nuestra política de privacidad',
     'consent-no':          'Rechazar',
     'consent-yes':         'Aceptar',
 }
@@ -412,7 +412,7 @@ IT = {
     'login-note':          'Medit Link si apre sul sito di Medit. Per Alliedstar, scriveteci.',
     'consent-title':       'Cookie di analisi',
     'consent-text':        "Vorremmo misurare l'uso di questo sito con ContentSquare. Nulla viene caricato senza il vostro consenso.",
-    'consent-more':        'Scopri di più',
+    'consent-more':        'Leggi la nostra informativa sulla privacy',
     'consent-no':          'Rifiuta',
     'consent-yes':         'Accetta',
 }

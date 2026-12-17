@@ -135,7 +135,7 @@ EN = {
     'login-note':          'Medit Link opens on Medit’s site. For Alliedstar, write to us.',
     'consent-title':       'Analytics cookies',
     'consent-text':        'We would like to measure how visitors use this site with ContentSquare. Nothing is loaded unless you accept.',
-    'consent-more':        'Learn more',
+    'consent-more':        'Read our privacy policy',
     'consent-no':          'Refuse',
     'consent-yes':         'Accept',
 }
@@ -274,7 +274,7 @@ FR = {
     'login-note':          'Medit Link s’ouvre sur le site de Medit. Pour Alliedstar, écrivez-nous.',
     'consent-title':       "Cookies de mesure d'audience",
     'consent-text':        "Nous aimerions mesurer l'utilisation de ce site avec ContentSquare. Rien n'est chargé sans votre accord.",
-    'consent-more':        'En savoir plus',
+    'consent-more':        'Lire notre politique de confidentialité',
     'consent-no':          'Refuser',
     'consent-yes':         'Accepter',
 }

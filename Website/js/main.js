@@ -144,7 +144,7 @@ const i18n = {
     "login-note": "Medit Link opens on Medit’s site. For Alliedstar, write to us.",
     "consent-title": "Analytics cookies",
     "consent-text": "We would like to measure how visitors use this site with ContentSquare. Nothing is loaded unless you accept.",
-    "consent-more": "Learn more",
+    "consent-more": "Read our privacy policy",
     "consent-no": "Refuse",
     "consent-yes": "Accept"
   },
@@ -282,7 +282,7 @@ const i18n = {
     "login-note": "Medit Link s’ouvre sur le site de Medit. Pour Alliedstar, écrivez-nous.",
     "consent-title": "Cookies de mesure d'audience",
     "consent-text": "Nous aimerions mesurer l'utilisation de ce site avec ContentSquare. Rien n'est chargé sans votre accord.",
-    "consent-more": "En savoir plus",
+    "consent-more": "Lire notre politique de confidentialité",
     "consent-no": "Refuser",
     "consent-yes": "Accepter"
   },
@@ -420,7 +420,7 @@ const i18n = {
     "login-note": "Medit Link öffnet sich auf der Website von Medit. Für Alliedstar schreiben Sie uns.",
     "consent-title": "Analyse-Cookies",
     "consent-text": "Wir möchten mit ContentSquare messen, wie Besucher diese Website nutzen. Ohne Ihre Zustimmung wird nichts geladen.",
-    "consent-more": "Mehr erfahren",
+    "consent-more": "Unsere Datenschutzerklärung lesen",
     "consent-no": "Ablehnen",
     "consent-yes": "Akzeptieren"
   },
@@ -558,7 +558,7 @@ const i18n = {
     "login-note": "Medit Link se abre en el sitio de Medit. Para Alliedstar, escríbanos.",
     "consent-title": "Cookies de analítica",
     "consent-text": "Nos gustaría medir cómo se usa este sitio con ContentSquare. No se carga nada sin su consentimiento.",
-    "consent-more": "Más información",
+    "consent-more": "Leer nuestra política de privacidad",
     "consent-no": "Rechazar",
     "consent-yes": "Aceptar"
   },
@@ -696,7 +696,7 @@ const i18n = {
     "login-note": "Medit Link si apre sul sito di Medit. Per Alliedstar, scriveteci.",
     "consent-title": "Cookie di analisi",
     "consent-text": "Vorremmo misurare l'uso di questo sito con ContentSquare. Nulla viene caricato senza il vostro consenso.",
-    "consent-more": "Scopri di più",
+    "consent-more": "Leggi la nostra informativa sulla privacy",
     "consent-no": "Rifiuta",
     "consent-yes": "Accetta"
   },
@@ -834,7 +834,7 @@ const i18n = {
     "login-note": "Medit Link se deschide pe site-ul Medit. Pentru Alliedstar, scrieți-ne.",
     "consent-title": "Cookie-uri de analiză",
     "consent-text": "Am dori să măsurăm, cu ContentSquare, cum folosesc vizitatorii acest site. Nu se încarcă nimic dacă nu acceptați.",
-    "consent-more": "Aflați mai multe",
+    "consent-more": "Citiți politica noastră de confidențialitate",
     "consent-no": "Refuz",
     "consent-yes": "Accept"
   }

@@ -134,7 +134,7 @@ RO = {
     'login-note':          'Medit Link se deschide pe site-ul Medit. Pentru Alliedstar, scrieți-ne.',
     'consent-title':       'Cookie-uri de analiză',
     'consent-text':        'Am dori să măsurăm, cu ContentSquare, cum folosesc vizitatorii acest site. Nu se încarcă nimic dacă nu acceptați.',
-    'consent-more':        'Aflați mai multe',
+    'consent-more':        'Citiți politica noastră de confidențialitate',
     'consent-no':          'Refuz',
     'consent-yes':         'Accept',
 }
