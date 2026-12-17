@@ -148,6 +148,10 @@ def build():
     en_path.write_text(en, encoding="utf8", newline="\n")
     for lang in LANGS[1:]:
         page = localize_paths(set_common(en, lang), lang)
+        if lang == "ro":  # its hero title has an ă: fetch the latin-ext font early on that page only
+            lat = '<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin/>'
+            assert page.count(lat) == 1
+            page = page.replace(lat, lat + '\n  ' + lat.replace("archivo-latin.woff2", "archivo-latin-ext.woff2"))
         (SITE / lang).mkdir(exist_ok=True)
         (SITE / lang / "index.html").write_text(page, encoding="utf8", newline="\n")
 
