@@ -85,11 +85,17 @@ const i18n = {
     "faq-q1": "What does Let It Flow do?",
     "faq-a1": "Let It Flow cleans digital dental impressions automatically. It removes noise and soft-tissue artefacts and reveals the cervical margin, so the technician gets a model ready for crown design.",
     "faq-q2": "Which scanners and software does it work with?",
-    "faq-a2": "We connect to the cloud platforms of several major intraoral scanner brands. The cleaned model opens in your usual dental CAD software.",
+    "faq-a2": "Let It Flow works with scans taken with Medit and Alliedstar intraoral scanners. Each case opens in exocad for checking, and the original scan is supplied for comparison.",
     "faq-q3": "Who is it for?",
     "faq-a3": "Let It Flow is designed first for dental laboratories, and also for dentists who design restorations in their practice. Orthodontic analysis is on our roadmap.",
     "faq-q4": "When is it available, and how much does it cost?",
     "faq-a4": "The beta opens on June 15, 2027. Each product will be sold as a monthly or yearly subscription, with a 14-day free trial on your own scans. Book a demo to join the first testers.",
+    "faq-q5": "Why is the margin hard to read on an intraoral scan?",
+    "faq-a5": "Blood, saliva or gingiva can cover the margin when the scan is taken. Of the errors found on 1,157 impressions, 55% were critical errors at the finish line, and the most common was gingiva covering the line (Rau et al., JADA, 2017). A laboratory study also found that the scan starts to lose accuracy at the margin 0.5 mm below the gingiva (Son, Son and Lee, Scientific Reports, 2022).",
+    "faq-q6": "How does Let It Flow prepare a scan for CAD?",
+    "faq-a6": "The software is set up once for each lab, by reading the settings of its exocad projects. For every case, it removes the residue on the die, moves the gingiva aside and traces the margin to the lab’s settings. It then cuts a removable die the way the lab does, blocks out the undercuts, adds the cement gap and opens the case in exocad for checking.",
+    "faq-q7": "Where can I meet Let It Flow at IDS 2027?",
+    "faq-a7": "The team will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078. Half-hour meetings at the stand can be booked on this page, and the confirmation comes by email.",
     "beta-title": "Book a meeting with us at IDS 2027.",
     "beta-text": "We will meet you for half an hour at our stand to talk about your lab and a possible collaboration.",
     "cd-label": "IDS opens in",
@@ -223,11 +229,17 @@ const i18n = {
     "faq-q1": "Que fait Let It Flow ?",
     "faq-a1": "Let It Flow nettoie automatiquement les empreintes dentaires numériques. Il supprime le bruit et les artefacts de tissus mous et fait ressortir la limite cervicale, pour fournir au prothésiste un modèle prêt pour la conception de la couronne.",
     "faq-q2": "Avec quels scanners et logiciels fonctionne-t-il ?",
-    "faq-a2": "Nous nous connectons aux plateformes cloud de plusieurs grandes marques de scanners intra-oraux. Le modèle nettoyé s'ouvre dans votre logiciel de CAO dentaire habituel.",
+    "faq-a2": "Let It Flow fonctionne avec les scans pris sur les scanners intra-oraux Medit et Alliedstar. Chaque cas s’ouvre dans exocad pour vérification, et le scan d’origine est fourni pour comparaison.",
     "faq-q3": "À qui s'adresse-t-il ?",
     "faq-a3": "Let It Flow s’adresse d’abord aux laboratoires de prothèse, ainsi qu’aux chirurgiens-dentistes qui conçoivent leurs prothèses au cabinet. L’analyse orthodontique figure dans notre feuille de route.",
     "faq-q4": "Quand sera-t-il disponible, et combien coûte-t-il ?",
     "faq-a4": "La bêta ouvre le 15 juin 2027. Chaque produit sera proposé en abonnement mensuel ou annuel, avec un essai gratuit de 14 jours sur vos propres scans. Réservez une démo pour faire partie des premiers testeurs.",
+    "faq-q5": "Pourquoi la limite est-elle difficile à lire sur un scan intra-oral ?",
+    "faq-a5": "Du sang, de la salive ou de la gencive peuvent recouvrir la limite au moment du scan. Parmi les erreurs relevées sur 1 157 empreintes, 55 % étaient des erreurs critiques à la limite, et la plus fréquente était la présence de gencive sur la limite (Rau et al., JADA, 2017). Une étude en laboratoire montre aussi que le scan commence à perdre en précision à la limite dès 0,5 mm sous la gencive (Son, Son et Lee, Scientific Reports, 2022).",
+    "faq-q6": "Comment Let It Flow prépare-t-il un scan pour la CAO ?",
+    "faq-a6": "Le logiciel est réglé une seule fois pour chaque laboratoire, en lisant les réglages de ses projets exocad. Pour chaque cas, il retire les résidus présents sur le moignon, écarte la gencive et trace la limite selon les réglages du laboratoire. Il découpe ensuite le moignon selon la méthode du laboratoire, comble les contre-dépouilles, ajoute l’espace ciment et ouvre le cas dans exocad pour vérification.",
+    "faq-q7": "Où rencontrer Let It Flow à l’IDS 2027 ?",
+    "faq-a7": "L’équipe sera à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C078. Vous pouvez réserver sur cette page un rendez-vous d’une demi-heure au stand, et la confirmation arrive par e-mail.",
     "beta-title": "Prenez rendez-vous avec nous à l’IDS 2027.",
     "beta-text": "Nous vous recevons une demi-heure sur notre stand pour parler de votre laboratoire et d’une éventuelle collaboration.",
     "cd-label": "L’IDS ouvre dans",
@@ -361,11 +373,17 @@ const i18n = {
     "faq-q1": "Was macht Let It Flow?",
     "faq-a1": "Let It Flow bereitet digitale Abformungen automatisch auf. Es entfernt Rauschen und Weichgewebsartefakte und legt die Präparationsgrenze frei, damit der Zahntechniker ein Modell erhält, das für die Kronenkonstruktion bereit ist.",
     "faq-q2": "Mit welchen Scannern und welcher Software funktioniert es?",
-    "faq-a2": "Wir verbinden uns mit den Cloud-Plattformen mehrerer großer Intraoralscanner-Marken. Das aufbereitete Modell öffnet sich in Ihrer gewohnten dentalen CAD-Software.",
+    "faq-a2": "Let It Flow arbeitet mit Scans der Intraoralscanner von Medit und Alliedstar. Jeder Fall öffnet sich zur Prüfung in exocad, und der Originalscan wird zum Vergleich mitgeliefert.",
     "faq-q3": "Für wen ist es gedacht?",
     "faq-a3": "Let It Flow richtet sich zuerst an Dentallabore und außerdem an Zahnärzte, die Restaurationen in der Praxis konstruieren. Die kieferorthopädische Analyse steht auf unserer Roadmap.",
     "faq-q4": "Wann ist es verfügbar, und was kostet es?",
     "faq-a4": "Die Beta startet am 15. Juni 2027. Jedes Produkt wird als Monats- oder Jahresabonnement angeboten, mit 14 Tagen kostenlosem Test an Ihren eigenen Scans. Buchen Sie eine Demo, um zu den ersten Testern zu gehören.",
+    "faq-q5": "Warum ist die Präparationsgrenze auf einem Intraoralscan schwer zu erkennen?",
+    "faq-a5": "Blut, Speichel oder Zahnfleisch können die Präparationsgrenze beim Scannen verdecken. Von den Fehlern, die an 1.157 Abformungen gefunden wurden, waren 55 % kritische Fehler an der Präparationsgrenze. Am häufigsten verdeckte Zahnfleisch die Grenze (Rau et al., JADA, 2017). Eine Laborstudie zeigt außerdem, dass der Scan 0,5 mm unter dem Zahnfleisch an der Präparationsgrenze an Genauigkeit zu verlieren beginnt (Son, Son und Lee, Scientific Reports, 2022).",
+    "faq-q6": "Wie bereitet Let It Flow einen Scan für die CAD-Konstruktion vor?",
+    "faq-a6": "Die Software wird einmal pro Labor eingerichtet und liest dazu die Einstellungen seiner exocad-Projekte. Bei jedem Fall entfernt sie Rückstände am Stumpf, löst das Zahnfleisch von der Präparationsgrenze und zeichnet die Grenze nach den Einstellungen des Labors ein. Danach sägt sie den Stumpf so, wie das Labor es tut, blockt die Unterschnitte aus, legt den Zementspalt an und öffnet den Fall zur Prüfung in exocad.",
+    "faq-q7": "Wo treffe ich Let It Flow auf der IDS 2027?",
+    "faq-a7": "Das Team ist vom 16. bis 20. März auf der IDS 2027 in Köln, Halle 2.2, Stand C078. Auf dieser Seite können Sie ein halbstündiges Gespräch am Stand buchen, und die Bestätigung kommt per E-Mail.",
     "beta-title": "Vereinbaren Sie einen Termin mit uns auf der IDS 2027.",
     "beta-text": "Wir nehmen uns an unserem Stand eine halbe Stunde Zeit, um über Ihr Labor und eine mögliche Zusammenarbeit zu sprechen.",
     "cd-label": "Die IDS beginnt in",
@@ -499,11 +517,17 @@ const i18n = {
     "faq-q1": "¿Qué hace Let It Flow?",
     "faq-a1": "Let It Flow limpia automáticamente las impresiones dentales digitales. Elimina el ruido y los artefactos de tejido blando y revela el margen cervical, para que el protésico disponga de un modelo listo para diseñar la corona.",
     "faq-q2": "¿Con qué escáneres y programas funciona?",
-    "faq-a2": "Nos conectamos a las plataformas en la nube de varias grandes marcas de escáneres intraorales. El modelo limpio se abre en su software CAD dental habitual.",
+    "faq-a2": "Let It Flow trabaja con escaneos tomados con los escáneres intraorales Medit y Alliedstar. Cada caso se abre en exocad para su revisión, junto con el escaneo original para comparar.",
     "faq-q3": "¿Para quién es?",
     "faq-a3": "Let It Flow está pensado en primer lugar para laboratorios dentales, y también para dentistas que diseñan restauraciones en la clínica. El análisis ortodóncico figura en nuestra hoja de ruta.",
     "faq-q4": "¿Cuándo estará disponible y cuánto cuesta?",
     "faq-a4": "La beta abre el 15 de junio de 2027. Cada producto se ofrecerá con suscripción mensual o anual, con 14 días de prueba gratuita en sus propios escaneos. Reserve una demo para estar entre los primeros usuarios.",
+    "faq-q5": "¿Por qué cuesta leer la línea de terminación en un escaneo intraoral?",
+    "faq-a5": "La sangre, la saliva o la encía pueden cubrir la línea de terminación en el momento del escaneo. De los errores hallados en 1.157 impresiones, el 55 % fueron errores críticos en la línea de terminación, y el más frecuente fue la encía que cubría la línea (Rau et al., JADA, 2017). Un estudio de laboratorio muestra además que el escaneo empieza a perder precisión en el margen a 0,5 mm bajo la encía (Son, Son y Lee, Scientific Reports, 2022).",
+    "faq-q6": "¿Cómo prepara Let It Flow un escaneo para el CAD?",
+    "faq-a6": "El software se configura una sola vez para cada laboratorio, leyendo los ajustes de sus proyectos exocad. En cada caso elimina los restos del troquel, aparta la encía y traza la línea de terminación según los ajustes del laboratorio. Después corta el troquel como lo hace el laboratorio, bloquea las retenciones, añade el espacio de cemento y abre el caso en exocad para su revisión.",
+    "faq-q7": "¿Dónde encontrar a Let It Flow en la IDS 2027?",
+    "faq-a7": "El equipo estará en la IDS 2027 en Colonia, del 16 al 20 de marzo, pabellón 2.2, stand C078. En esta página puede reservar una cita de media hora en el stand, y la confirmación llega por correo.",
     "beta-title": "Reserve una cita con nosotros en la IDS 2027.",
     "beta-text": "Le recibimos media hora en nuestro stand para hablar de su laboratorio y de una posible colaboración.",
     "cd-label": "La IDS empieza en",
@@ -637,11 +661,17 @@ const i18n = {
     "faq-q1": "Cosa fa Let It Flow?",
     "faq-a1": "Let It Flow pulisce automaticamente le impronte dentali digitali. Rimuove rumore e artefatti dei tessuti molli e mette in evidenza il margine cervicale, così l'odontotecnico riceve un modello pronto per la progettazione della corona.",
     "faq-q2": "Con quali scanner e software funziona?",
-    "faq-a2": "Ci colleghiamo alle piattaforme cloud di diversi grandi marchi di scanner intraorali. Il modello pulito si apre nel vostro abituale software CAD dentale.",
+    "faq-a2": "Let It Flow lavora con le scansioni eseguite con gli scanner intraorali Medit e Alliedstar. Ogni caso si apre in exocad per il controllo, insieme alla scansione originale per il confronto.",
     "faq-q3": "A chi è rivolto?",
     "faq-a3": "Let It Flow si rivolge innanzitutto ai laboratori odontotecnici e anche ai dentisti che progettano i restauri in studio. L’analisi ortodontica è nella nostra roadmap.",
     "faq-q4": "Quando sarà disponibile e quanto costa?",
     "faq-a4": "La beta apre il 15 giugno 2027. Ogni prodotto sarà offerto in abbonamento mensile o annuale, con 14 giorni di prova gratuita sulle vostre scansioni. Prenotate una demo per essere tra i primi tester.",
+    "faq-q5": "Perché il margine è difficile da leggere su una scansione intraorale?",
+    "faq-a5": "Sangue, saliva o gengiva possono coprire il margine al momento della scansione. Degli errori rilevati su 1.157 impronte, il 55% erano errori critici sulla linea di finitura, e il più frequente era la gengiva che copriva la linea (Rau et al., JADA, 2017). Uno studio di laboratorio mostra inoltre che la scansione inizia a perdere precisione al margine già 0,5 mm sotto la gengiva (Son, Son e Lee, Scientific Reports, 2022).",
+    "faq-q6": "Come prepara Let It Flow una scansione per il CAD?",
+    "faq-a6": "Il software viene configurato una sola volta per ogni laboratorio, leggendo le impostazioni dei suoi progetti exocad. Per ogni caso rimuove i residui sul moncone, scosta la gengiva e traccia il margine secondo le impostazioni del laboratorio. Poi taglia il moncone come lo fa il laboratorio, colma i sottosquadri, aggiunge lo spazio per il cemento e apre il caso in exocad per il controllo.",
+    "faq-q7": "Dove incontrare Let It Flow all’IDS 2027?",
+    "faq-a7": "Il team sarà all’IDS 2027 a Colonia, dal 16 al 20 marzo, padiglione 2.2, stand C078. Su questa pagina potete prenotare un incontro di mezz’ora allo stand, e la conferma arriva via e-mail.",
     "beta-title": "Fissate un appuntamento con noi all’IDS 2027.",
     "beta-text": "Vi riceviamo per mezz’ora al nostro stand per parlare del vostro laboratorio e di una possibile collaborazione.",
     "cd-label": "L’IDS apre tra",
@@ -775,11 +805,17 @@ const i18n = {
     "faq-q1": "Ce face Let It Flow?",
     "faq-a1": "Let It Flow curăță automat amprentele dentare digitale. Elimină zgomotul și artefactele de țesut moale și scoate în evidență limita cervicală, astfel încât tehnicianul primește un model gata pentru proiectarea coroanei.",
     "faq-q2": "Cu ce scanere și programe funcționează?",
-    "faq-a2": "Ne conectăm la platformele cloud ale mai multor mărci importante de scanere intraorale. Modelul curățat se deschide în programul de CAD dentar pe care îl folosiți deja.",
+    "faq-a2": "Let It Flow lucrează cu scanările realizate cu scanerele intraorale Medit și Alliedstar. Fiecare caz se deschide în exocad pentru verificare, împreună cu scanarea originală pentru comparație.",
     "faq-q3": "Pentru cine este?",
     "faq-a3": "Let It Flow se adresează în primul rând laboratoarelor de tehnică dentară, dar și medicilor dentiști care proiectează restaurări în cabinet. Analiza ortodontică face parte din planurile noastre.",
     "faq-q4": "Când este disponibil și cât costă?",
     "faq-a4": "Versiunea beta se deschide pe 15 iunie 2027. Fiecare produs va fi vândut ca abonament lunar sau anual, cu o perioadă de probă gratuită de 14 zile pe propriile scanări. Programați o demonstrație ca să fiți printre primii care îl testează.",
+    "faq-q5": "De ce este greu de citit limita pe o scanare intraorală?",
+    "faq-a5": "Sângele, saliva sau gingia pot acoperi limita în momentul scanării. Dintre erorile găsite pe 1.157 de amprente, 55% au fost erori critice la limita preparației, iar cea mai frecventă a fost gingia care acoperea limita (Rau et al., JADA, 2017). Un studiu de laborator arată, de asemenea, că scanarea începe să piardă din precizie la limită la 0,5 mm sub gingie (Son, Son și Lee, Scientific Reports, 2022).",
+    "faq-q6": "Cum pregătește Let It Flow o scanare pentru CAD?",
+    "faq-a6": "Programul se configurează o singură dată pentru fiecare laborator, citind setările proiectelor sale exocad. Pentru fiecare caz, îndepărtează resturile de pe bont, dă la o parte gingia și trasează limita după setările laboratorului. Apoi decupează bontul exact ca laboratorul, blochează retențiile, adaugă spațiul pentru ciment și deschide cazul în exocad pentru verificare.",
+    "faq-q7": "Unde vă puteți întâlni cu Let It Flow la IDS 2027?",
+    "faq-a7": "Echipa Let It Flow va fi la IDS 2027 la Köln, între 16 și 20 martie, hala 2.2, standul C078. Pe această pagină puteți programa o întâlnire de o jumătate de oră la stand, iar confirmarea vine pe e-mail.",
     "beta-title": "Programați o întâlnire cu noi la IDS 2027.",
     "beta-text": "Vă primim o jumătate de oră la standul nostru pentru a discuta despre laboratorul dumneavoastră și despre o posibilă colaborare.",
     "cd-label": "IDS începe peste",
@@ -864,7 +900,7 @@ function setLang(lang) {
   document.querySelectorAll('.lang-btn').forEach(b => {
     const active = b.dataset.lang === lang;
     b.classList.toggle('active', active);
-    b.setAttribute('aria-selected', String(active));
+    if (active) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   });
 
   document.dispatchEvent(new CustomEvent('langchange', { detail: { lang } }));
@@ -881,12 +917,13 @@ function setLang(lang) {
     const open = langList.classList.toggle('open');
     langSelected.setAttribute('aria-expanded', String(open));
   });
-  document.addEventListener('click', e => {
-    if (!dropdown.contains(e.target)) {
-      langList.classList.remove('open');
-      langSelected.setAttribute('aria-expanded', 'false');
-    }
+  const close = () => { langList.classList.remove('open'); langSelected.setAttribute('aria-expanded', 'false'); };
+  document.addEventListener('click', e => { if (!dropdown.contains(e.target)) close(); });
+  // Escape closes the menu and gives focus back to its button, focus leaving the menu closes it
+  dropdown.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && langList.classList.contains('open')) { close(); langSelected.focus(); e.stopPropagation(); }
   });
+  dropdown.addEventListener('focusout', e => { if (!dropdown.contains(e.relatedTarget)) close(); });
 
   setLang(i18n[currentLang()] ? currentLang() : 'en');
 })();
@@ -966,6 +1003,7 @@ function setLang(lang) {
   const SLOTS = [];
   for (let m = 9 * 60; m + 30 <= 18 * 60; m += 50) SLOTS.push(String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'));
   let curYear, curMonth, selDate = null, selSlot = null;
+  const loc = () => ({ fr: 'fr-FR', de: 'de-DE', es: 'es-ES', it: 'it-IT', ro: 'ro-RO' }[currentLang()] || 'en-GB');
 
   curYear  = 2027;
   curMonth = 2;   // March
@@ -1017,29 +1055,28 @@ function setLang(lang) {
 
     for (let d = 1; d <= daysInMonth; d++) {
       const date = new Date(curYear, curMonth, d);
-      const dow = date.getDay();
-      const el = document.createElement('div');
-      el.textContent = d;
       const isPast = date < today;
       const isAvail = date >= IDS_FIRST && date <= IDS_LAST && !isPast;
-      el.className = 'cal-day' + (isAvail ? ' cal-day--available' : ' cal-day--disabled');
-
-      if (selDate && date.toDateString() === selDate.toDateString()) {
-        el.classList.add('cal-day--selected');
+      if (!isAvail) {
+        const el = document.createElement('div');
+        el.className = 'cal-day cal-day--disabled';
+        el.textContent = d;
+        grid.appendChild(el);
+        continue;
       }
-
-      if (isAvail) {
-        el.setAttribute('role', 'button');
-        el.setAttribute('tabindex', '0');
-        const pick = () => {
-          selDate = date; selSlot = null;
-          buildCalendar();
-          buildSlots();
-          updateSubmit();
-        };
-        el.addEventListener('click', pick);
-        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { pick(); e.preventDefault(); } });
-      }
+      // a bookable day is a real radio button: keyboards, screen readers and agents all see a choice
+      const el = document.createElement('label');
+      el.className = 'cal-day cal-day--available';
+      const input = document.createElement('input');
+      input.type = 'radio'; input.name = 'date'; input.required = true; input.className = 'radio-hidden';
+      input.value = `${curYear}-${String(curMonth + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+      input.setAttribute('toolparamdescription', 'Day of the meeting at IDS 2027 in Cologne, between 16 and 20 March 2027.');
+      input.checked = !!(selDate && date.toDateString() === selDate.toDateString());
+      input.setAttribute('aria-label', date.toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
+      const num = document.createElement('span');
+      num.setAttribute('aria-hidden', 'true');
+      num.textContent = d;
+      el.append(input, num);
       grid.appendChild(el);
     }
   }
@@ -1047,54 +1084,41 @@ function setLang(lang) {
   function buildSlots() {
     const grid = document.getElementById('slots-grid');
     const title = document.getElementById('slots-title');
-    grid.innerHTML = '';
-
-    if (!selDate) {
-      title.textContent = t('slots-pick');
-      for (let i = 0; i < 6; i++) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'slot-btn slot--nodate';
-        btn.textContent = '—';
-        btn.disabled = true;
-        grid.appendChild(btn);
-      }
-      return;
+    if (!selDate) title.textContent = t('slots-pick');
+    else {
+      const strong = document.createElement('strong');
+      strong.textContent = selDate.toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' });
+      title.replaceChildren(strong);
     }
-
-    const opts = { weekday: 'long', day: 'numeric', month: 'long' };
-    const strong = document.createElement('strong');
-    strong.textContent = selDate.toLocaleDateString({ fr: 'fr-FR', de: 'de-DE', es: 'es-ES', it: 'it-IT', ro: 'ro-RO' }[currentLang()] || 'en-GB', opts);
-    title.innerHTML = '';
-    title.appendChild(strong);
-
+    if (grid.childElementCount) return;   // the times are the same every day: built once
     SLOTS.forEach(s => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'slot-btn' + (selSlot === s ? ' slot--selected' : '');
-      btn.textContent = s;
-      btn.addEventListener('click', () => {
-        selSlot = s;
-        buildSlots();
-        updateSubmit();
-      });
-      grid.appendChild(btn);
+      const el = document.createElement('label');
+      el.className = 'slot-btn';
+      const input = document.createElement('input');
+      input.type = 'radio'; input.name = 'time'; input.value = s; input.required = true; input.className = 'radio-hidden';
+      input.setAttribute('toolparamdescription', 'Start time of the 30-minute meeting, Cologne time (CET, UTC+1).');
+      const txt = document.createElement('span');
+      txt.textContent = s;
+      el.append(input, txt);
+      grid.appendChild(el);
     });
   }
 
-  function updateSubmit() {
-    const btn = document.getElementById('bform-submit');
-    btn.disabled = !(selDate && selSlot &&
-      document.getElementById('bform-name').value.trim() &&
-      document.getElementById('bform-email').value.trim());
+  // the form is the source of truth: a person clicking and an agent filling it in end up in the same state
+  const form = document.getElementById('booking-form');
+  function sync() {
+    const dv = form.elements.date ? form.elements.date.value : '';
+    const tv = form.elements.time ? form.elements.time.value : '';
+    if (dv) { const [y, m, d] = dv.split('-').map(Number); selDate = new Date(y, m - 1, d); }
+    selSlot = tv || null;
+    buildSlots();
   }
+  form.addEventListener('change', sync);
 
-  document.getElementById('bform-name').addEventListener('input', updateSubmit);
-  document.getElementById('bform-email').addEventListener('input', updateSubmit);
-
-  document.getElementById('booking-form').addEventListener('submit', e => {
+  form.addEventListener('submit', e => {
     e.preventDefault();
-    if (!selDate || !selSlot) return;
+    sync();
+    if (!form.reportValidity() || !selDate || !selSlot) return;
     const yyyy = selDate.getFullYear();
     const mm = String(selDate.getMonth() + 1).padStart(2, '0');
     const dd = String(selDate.getDate()).padStart(2, '0');
@@ -1102,10 +1126,21 @@ function setLang(lang) {
     const email = encodeURIComponent(document.getElementById('bform-email').value.trim());
     window.open(`${CALENDLY_URL}/${yyyy}-${mm}-${dd}T${selSlot}:00+01:00?month=${yyyy}-${mm}&date=${yyyy}-${mm}-${dd}&name=${name}&email=${email}`, '_blank', 'noopener');
     const done = document.getElementById('booking-done');
-    const day = selDate.toLocaleDateString({ fr: 'fr-FR', de: 'de-DE', es: 'es-ES', it: 'it-IT', ro: 'ro-RO' }[currentLang()] || 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+    const day = selDate.toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' });
     done.textContent = t('rdv-done').replace('{date}', day).replace('{time}', selSlot);
     done.hidden = false;
+    done.focus();
+    if (e.agentInvoked && e.respondWith) e.respondWith(Promise.resolve(done.textContent));
   });
+
+  // an agent that fills the booking form brings the visitor to it
+  if (document.modelContext && document.modelContext.addEventListener) {
+    document.modelContext.addEventListener('toolactivated', ({ toolName }) => {
+      if (toolName !== 'book_ids_meeting') return;
+      document.getElementById('rdv').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      sync();
+    });
+  }
 
   document.getElementById('cal-prev').addEventListener('click', () => {
     curMonth--; if (curMonth < 0) { curMonth = 11; curYear--; }
@@ -1146,16 +1181,23 @@ function setLang(lang) {
     } catch (e) { /* storage blocked */ }
     return null;
   }
+  let opener = null;
   function save(ok) {
     try { localStorage.setItem(KEY, JSON.stringify({ ok, t: Date.now() })); } catch (e) { /* ignore */ }
+    const hadFocus = box.contains(document.activeElement);
     box.hidden = true;
+    if (hadFocus && opener) opener.focus();
+    opener = null;
     if (ok) loadAnalytics();
   }
 
   document.getElementById('consent-yes').addEventListener('click', () => save(true));
   document.getElementById('consent-no').addEventListener('click', () => save(false));
   const settings = document.getElementById('cookie-settings');
-  if (settings) settings.addEventListener('click', () => { box.hidden = false; });
+  if (settings) settings.addEventListener('click', () => {
+    box.hidden = false; opener = settings;
+    document.getElementById('consent-no').focus();
+  });
 
   const choice = read();
   if (choice === true) loadAnalytics();
@@ -1202,8 +1244,18 @@ function setLang(lang) {
     mini.classList.toggle('is-on', fold);
     mini.setAttribute('aria-expanded', String(!fold));
   }
-  tabs.forEach(t => t.addEventListener('click', () => { open(t.getAttribute('aria-expanded') === 'true' ? null : t); sync(); }));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') open(null); });
+  tabs.forEach(t => t.addEventListener('click', () => {
+    const opening = t.getAttribute('aria-expanded') !== 'true';
+    open(opening ? t : null); sync();
+    if (opening) document.getElementById(t.getAttribute('aria-controls')).focus();
+  }));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || !panelOpen()) return;
+    const tab = tabs.find(x => x.getAttribute('aria-expanded') === 'true');
+    const inside = document.getElementById(tab.getAttribute('aria-controls')).contains(document.activeElement);
+    open(null); sync();
+    if (inside) tab.focus();
+  });
   dock.addEventListener('click', e => { if (e.target.closest('a[href^="#"]')) open(null); });
   document.addEventListener('click', e => {
     // links such as "write to us" under the calendar open the message form in the dock
@@ -1386,23 +1438,40 @@ function setLang(lang) {
   const status = document.getElementById('cf-status');
   const send = document.getElementById('cf-send');
   const say = (key, err) => { status.textContent = t(key); status.classList.toggle('is-error', !!err); status.hidden = false; };
-  form.addEventListener('submit', async e => {
+  form.addEventListener('submit', e => {
     e.preventDefault();
-    if (!form.reportValidity()) return;
-    send.disabled = true; say('contact-sending');
-    const data = { email: form.email.value.trim(), message: form.message.value.trim(), website: form.website.value,
-                   lang: currentLang(), page: location.pathname };
-    try {
-      const r = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
-      const ok = r.ok && (await r.json().catch(() => ({}))).ok === true;
-      if (!ok) throw new Error('send');
-      form.reset(); say('contact-sent');
-    } catch (err) {
-      say('contact-error', true);
-    } finally {
-      send.disabled = false;
+    const agent = e.agentInvoked && e.respondWith;
+    if (!form.reportValidity()) {
+      if (agent) e.respondWith(Promise.resolve('Not sent: the email address or the message is missing or not valid.'));
+      return;
     }
+    send.disabled = true; say('contact-sending');
+    const data = { email: form.email.value.trim(), message: form.message.value.trim(), website: document.getElementById('cf-web').value,
+                   lang: currentLang(), page: location.pathname };
+    const job = (async () => {
+      try {
+        const r = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
+        const ok = r.ok && (await r.json().catch(() => ({}))).ok === true;
+        if (!ok) throw new Error('send');
+        form.reset(); say('contact-sent');
+        return `Sent. The Let It Flow team will reply by email to ${data.email}.`;
+      } catch (err) {
+        say('contact-error', true);
+        return 'Not sent: the server did not accept the message. The address support@letitflow.tech can be used instead.';
+      } finally {
+        send.disabled = false;
+      }
+    })();
+    if (agent) e.respondWith(job);
   });
+  // an agent that fills the contact form opens the panel that holds it
+  if (document.modelContext && document.modelContext.addEventListener) {
+    document.modelContext.addEventListener('toolactivated', ({ toolName }) => {
+      if (toolName !== 'send_message' || !document.getElementById('dock-contact').hidden) return;
+      const tab = document.querySelector('.dock-tab[aria-controls="dock-contact"]');
+      if (tab) tab.click();
+    });
+  }
   const copy = document.getElementById('cf-copy');
   copy.addEventListener('click', async () => {
     const addr = 'support@letitflow.tech';
@@ -1417,4 +1486,19 @@ function setLang(lang) {
     copy.textContent = t('contact-copied');
     clearTimeout(copy._t); copy._t = setTimeout(() => { copy.textContent = t('contact-copy'); }, 2500);
   });
+})();
+
+// A link to one FAQ answer (for example /fr/#faq-scanners, as cited by an answer engine) opens that answer
+(function openLinkedAnswer() {
+  const open = () => {
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!el || el.tagName !== 'DETAILS') return;
+    el.open = true;
+    // the pinned sections above change the page height while it loads: scroll once the layout is final
+    const go = () => (document.fonts ? document.fonts.ready : Promise.resolve())
+      .then(() => requestAnimationFrame(() => el.scrollIntoView({ block: 'start', behavior: 'instant' })));
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
+  };
+  open();
+  window.addEventListener('hashchange', open);
 })();

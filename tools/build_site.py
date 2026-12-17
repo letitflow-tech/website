@@ -56,13 +56,15 @@ def apply_strings(html, d):
     return pat.sub(rep, html)
 
 
-def faq_jsonld(d):
+def faq_jsonld(d, lang="en"):
     items, i = [], 1
     while f"faq-q{i}" in d:
         items.append({"@type": "Question", "name": d[f"faq-q{i}"],
                       "acceptedAnswer": {"@type": "Answer", "text": d[f"faq-a{i}"]}})
         i += 1
-    data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": items}
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "@id": url(lang) + "#faq", "url": url(lang),
+            "inLanguage": lang, "dateModified": date.today().isoformat(),
+            "isPartOf": {"@id": BASE + "#website"}, "about": {"@id": BASE + "#organization"}, "mainEntity": items}
     return ('<!--FAQ-JSONLD-START--><script type="application/ld+json">'
             + json.dumps(data, ensure_ascii=False) + "</script><!--FAQ-JSONLD-END-->")
 
@@ -82,16 +84,16 @@ def switcher(cur):
         active = l == cur
         items.append(
             f'          <li><a class="lang-btn{" active" if active else ""}" href="{href}" hreflang="{l}" lang="{l}" '
-            f'data-lang="{l}" role="option" aria-selected="{str(active).lower()}">'
+            f'data-lang="{l}" aria-label="{NAMES[l]}"{' aria-current="page"' if active else ''}>'
             f'<img src="{prefix}assets/flag-{"gb" if l == "en" else l}.svg" alt="" class="lang-flag-img" width="30" height="20"/>'
-            f'<span class="lang-code" aria-label="{NAMES[l]}">{l.upper()}</span></a></li>')
+            f'<span class="lang-code">{l.upper()}</span></a></li>')
     return "\n".join(items)
 
 
 def set_common(html, lang):
     d, m = TEXTS[lang], PAGE_META[lang]
     h = apply_strings(html, d)
-    h = re.sub(r"<!--FAQ-JSONLD-START-->.*?<!--FAQ-JSONLD-END-->", lambda _: faq_jsonld(d), h, flags=re.S)
+    h = re.sub(r"<!--FAQ-JSONLD-START-->.*?<!--FAQ-JSONLD-END-->", lambda _: faq_jsonld(d, lang), h, flags=re.S)
     h = re.sub(r'<html lang="\w+">', f'<html lang="{lang}">', h, count=1)
     h = re.sub(r"<title>.*?</title>", f"<title>{escape(m['title'])}</title>", h, count=1, flags=re.S)
     for prop, key in (('name="description"', "description"), ('property="og:title"', "title"),
@@ -114,6 +116,10 @@ def set_common(html, lang):
     return h
 
 
+CHANGE_LANG = {"en": "Change language", "fr": "Changer de langue", "de": "Sprache ändern",
+               "es": "Cambiar de idioma", "it": "Cambia lingua", "ro": "Schimbați limba"}
+
+
 def localize_paths(h, lang):
     m = PAGE_META[lang]
     for a in ('href="css/', 'src="js/', 'href="assets/', 'src="assets/', 'srcset="assets/',
@@ -122,12 +128,23 @@ def localize_paths(h, lang):
     h = h.replace(', assets/', ', ../assets/')   # second and later srcset candidates
     h = h.replace('aria-label="Let It Flow Dental Tech — homepage"', f'aria-label="Let It Flow Dental Tech — {m["home"]}"')
     h = h.replace(' on LinkedIn"', m["on-linkedin"])
+    h = h.replace('aria-label="Change language"', 'aria-label="' + CHANGE_LANG[lang] + '"')
     return h
+
+
+def inline_css(h):
+    """The stylesheet goes inside each page: one request less before the first paint."""
+    css = (SITE / "css" / "styles.css").read_text(encoding="utf8")
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};])\s*", r"\1", css).strip()
+    return re.sub(r"<!--CSS-INLINE-START-->.*?<!--CSS-INLINE-END-->",
+                  lambda m: "<!--CSS-INLINE-START--><style>" + css + "</style><!--CSS-INLINE-END-->", h, flags=re.S)
 
 
 def build():
     en_path = SITE / "index.html"
-    en = set_common(en_path.read_text(encoding="utf8"), "en")
+    en = inline_css(set_common(en_path.read_text(encoding="utf8"), "en"))
     en_path.write_text(en, encoding="utf8", newline="\n")
     for lang in LANGS[1:]:
         page = localize_paths(set_common(en, lang), lang)

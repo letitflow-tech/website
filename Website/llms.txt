@@ -25,6 +25,23 @@ Poor fit at the margin is the leading cause of crown remakes. Of 1,518 remade cr
 - [Let It Flow, italiano](https://letitflow.tech/it/)
 - [Let It Flow, română](https://letitflow.tech/ro/)
 
+## Answers
+
+- [Why poor fit at the margin is the leading cause of crown remakes](https://letitflow.tech/#why-the-margin): four studies with their sources
+- [How Let It Flow works](https://letitflow.tech/#how-it-works): set up once per lab, then every case cleaned, traced and cut for exocad
+- [Which scanners and CAD software it works with](https://letitflow.tech/#faq-scanners): Medit and Alliedstar scans, cases open in exocad
+- [Why the margin is hard to read on an intraoral scan](https://letitflow.tech/#faq-margin)
+- [How Let It Flow prepares a scan for CAD](https://letitflow.tech/#faq-cad)
+- [When it is available and how it is sold](https://letitflow.tech/#faq-price)
+- [Where to meet Let It Flow at IDS 2027](https://letitflow.tech/#faq-ids): hall 2.2, stand C078, March 16 to 20, 2027
+- [The team](https://letitflow.tech/#team)
+
+## For AI agents
+
+- [Agent Skill for Let It Flow](https://letitflow.tech/skills/letitflow/SKILL.md): how to answer about Let It Flow, book a meeting at IDS 2027 and send a message to the team
+- [ARD manifest](https://letitflow.tech/.well-known/ard.json): the agentic resources of letitflow.tech
+- The booking form and the contact form of every page are WebMCP tools, named book_ids_meeting and send_message
+
 ## Sources
 
 - [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)

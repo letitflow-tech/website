@@ -15,6 +15,7 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Cross-Origin-Opener-Policy = "same-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Link = "</.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </llms.txt>; rel=\"alternate\"; type=\"text/plain\""
 
 # The font never changes under this name: give a new file name if it is ever replaced.
 [[headers]]
@@ -26,3 +27,27 @@
   for = "/llms.txt"
   [headers.values]
     Content-Type = "text/plain; charset=utf-8"
+
+# Agentic Resource Discovery: the manifest is served as an AI catalog, under both well-known names.
+[[headers]]
+  for = "/.well-known/ard.json"
+  [headers.values]
+    Content-Type = "application/ai-catalog+json; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/.well-known/ai-catalog.json"
+  [headers.values]
+    Content-Type = "application/ai-catalog+json; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/skills/*"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[redirects]]
+  from = "/.well-known/ai-catalog.json"
+  to = "/.well-known/ard.json"
+  status = 200

@@ -729,3 +729,15 @@ html[lang="de"] .hero-title { font-size: clamp(46px, min(7.6vw, 10.8vh), 124px);
 @media (max-width: 760px) { html[lang="de"] .hero-title { font-size: clamp(34px, 10.4vw, 52px); } }
 @media (max-width: 900px) { .hero-chart { display: block; opacity: 0.22; } .hero-chart img { object-position: 70% 50%; transform: scale(1.9); animation: none; } }
 .hero-content { padding-bottom: clamp(84px, 12vh, 128px); }   /* keeps the IDS line clear of the dock */
+
+/* Booking: days and times are radio buttons inside labels. The radio is hidden, the label shows the state. */
+.booking-flow { display: contents; }
+.radio-hidden { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+label.cal-day, label.slot-btn { position: relative; }
+label.slot-btn { display: block; text-align: center; }
+.cal-day:has(> input:checked) { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+.slot-btn:has(> input:checked) { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+.cal-day:has(> input:focus-visible), .slot-btn:has(> input:focus-visible) { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+/* Panels and messages that receive focus by script are not controls: no focus ring around them */
+.dock-panel:focus, .booking-done:focus { outline: none; }
