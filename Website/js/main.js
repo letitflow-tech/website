@@ -132,10 +132,13 @@ const i18n = {
     "contact-title": "Write to us",
     "contact-email": "Your email address",
     "contact-msg": "Your message",
-    "contact-note": "Your address is used only to reply to you.",
+    "contact-note": "Your address is used only to send you a summary of your message and to reply to you.",
     "contact-send": "Send the message",
     "contact-sending": "Sending…",
     "contact-sent": "Message sent. We will reply to the address you gave.",
+    "contact-sent-recap": "Message sent. A summary has just been emailed to you, and we will reply to that address soon.",
+    "contact-bad-address": "This email address cannot receive messages. Please check it and send again.",
+    "contact-limit": "Too many messages have been sent from this address today. Please write to us directly at support@letitflow.tech.",
     "contact-error": "The message could not be sent. Please write to us directly at support@letitflow.tech.",
     "contact-alt": "You can also write to us at <a href=\"mailto:support@letitflow.tech\">support@letitflow.tech</a>.",
     "contact-copy": "Copy the address",
@@ -276,10 +279,13 @@ const i18n = {
     "contact-title": "Écrivez-nous",
     "contact-email": "Votre adresse e-mail",
     "contact-msg": "Votre message",
-    "contact-note": "Votre adresse sert uniquement à vous répondre.",
+    "contact-note": "Votre adresse sert uniquement à vous envoyer un récapitulatif de votre message et à vous répondre.",
     "contact-send": "Envoyer le message",
     "contact-sending": "Envoi en cours…",
     "contact-sent": "Message envoyé. Nous vous répondrons à l’adresse indiquée.",
+    "contact-sent-recap": "Message envoyé. Un récapitulatif vient de vous être envoyé par e-mail et nous vous répondrons prochainement à cette adresse.",
+    "contact-bad-address": "Cette adresse e-mail ne peut pas recevoir de messages. Vérifiez-la et envoyez à nouveau.",
+    "contact-limit": "Trop de messages ont été envoyés depuis cette adresse aujourd’hui. Écrivez-nous directement à support@letitflow.tech.",
     "contact-error": "Le message n’a pas pu être envoyé. Écrivez-nous directement à support@letitflow.tech.",
     "contact-alt": "Vous pouvez aussi nous écrire à <a href=\"mailto:support@letitflow.tech\">support@letitflow.tech</a>.",
     "contact-copy": "Copier l’adresse",
@@ -420,10 +426,13 @@ const i18n = {
     "contact-title": "Schreiben Sie uns",
     "contact-email": "Ihre E-Mail-Adresse",
     "contact-msg": "Ihre Nachricht",
-    "contact-note": "Ihre Adresse dient nur dazu, Ihnen zu antworten.",
+    "contact-note": "Ihre Adresse dient nur dazu, Ihnen eine Zusammenfassung Ihrer Nachricht zu senden und Ihnen zu antworten.",
     "contact-send": "Nachricht senden",
     "contact-sending": "Wird gesendet…",
     "contact-sent": "Nachricht gesendet. Wir antworten an die angegebene Adresse.",
+    "contact-sent-recap": "Nachricht gesendet. Sie haben soeben eine Zusammenfassung per E-Mail erhalten, wir antworten Ihnen in Kürze an diese Adresse.",
+    "contact-bad-address": "An diese E-Mail-Adresse können keine Nachrichten zugestellt werden. Bitte prüfen Sie sie und senden Sie erneut.",
+    "contact-limit": "Von dieser Adresse wurden heute zu viele Nachrichten gesendet. Bitte schreiben Sie uns direkt an support@letitflow.tech.",
     "contact-error": "Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie uns direkt an support@letitflow.tech.",
     "contact-alt": "Sie erreichen uns auch unter <a href=\"mailto:support@letitflow.tech\">support@letitflow.tech</a>.",
     "contact-copy": "Adresse kopieren",
@@ -564,10 +573,13 @@ const i18n = {
     "contact-title": "Escríbanos",
     "contact-email": "Su correo electrónico",
     "contact-msg": "Su mensaje",
-    "contact-note": "Su dirección solo se utiliza para responderle.",
+    "contact-note": "Su dirección solo se utiliza para enviarle un resumen de su mensaje y responderle.",
     "contact-send": "Enviar el mensaje",
     "contact-sending": "Enviando…",
     "contact-sent": "Mensaje enviado. Le responderemos a la dirección indicada.",
+    "contact-sent-recap": "Mensaje enviado. Acabamos de enviarle un resumen por correo electrónico y le responderemos pronto a esa dirección.",
+    "contact-bad-address": "Esta dirección de correo no puede recibir mensajes. Compruébela y vuelva a enviar.",
+    "contact-limit": "Hoy se han enviado demasiados mensajes desde esta dirección. Escríbanos directamente a support@letitflow.tech.",
     "contact-error": "No se ha podido enviar el mensaje. Escríbanos directamente a support@letitflow.tech.",
     "contact-alt": "También puede escribirnos a <a href=\"mailto:support@letitflow.tech\">support@letitflow.tech</a>.",
     "contact-copy": "Copiar la dirección",
@@ -708,10 +720,13 @@ const i18n = {
     "contact-title": "Scriveteci",
     "contact-email": "Il vostro indirizzo e-mail",
     "contact-msg": "Il vostro messaggio",
-    "contact-note": "Il vostro indirizzo serve solo per rispondervi.",
+    "contact-note": "Il vostro indirizzo serve solo per inviarvi un riepilogo del vostro messaggio e per rispondervi.",
     "contact-send": "Invia il messaggio",
     "contact-sending": "Invio in corso…",
     "contact-sent": "Messaggio inviato. Vi risponderemo all’indirizzo indicato.",
+    "contact-sent-recap": "Messaggio inviato. Vi abbiamo appena inviato un riepilogo per e-mail e vi risponderemo a breve a questo indirizzo.",
+    "contact-bad-address": "Questo indirizzo e-mail non può ricevere messaggi. Verificatelo e inviate di nuovo.",
+    "contact-limit": "Oggi sono stati inviati troppi messaggi da questo indirizzo. Scriveteci direttamente a support@letitflow.tech.",
     "contact-error": "Non è stato possibile inviare il messaggio. Scriveteci direttamente a support@letitflow.tech.",
     "contact-alt": "Potete anche scriverci a <a href=\"mailto:support@letitflow.tech\">support@letitflow.tech</a>.",
     "contact-copy": "Copia l’indirizzo",
@@ -852,10 +867,13 @@ const i18n = {
     "contact-title": "Scrieți-ne",
     "contact-email": "Adresa dumneavoastră de e-mail",
     "contact-msg": "Mesajul dumneavoastră",
-    "contact-note": "Adresa dumneavoastră este folosită doar pentru a vă răspunde.",
+    "contact-note": "Adresa dumneavoastră este folosită doar pentru a vă trimite un rezumat al mesajului și pentru a vă răspunde.",
     "contact-send": "Trimiteți mesajul",
     "contact-sending": "Se trimite…",
     "contact-sent": "Mesajul a fost trimis. Vă vom răspunde la adresa indicată.",
+    "contact-sent-recap": "Mesajul a fost trimis. V-am trimis un rezumat prin e-mail și vă vom răspunde în curând la această adresă.",
+    "contact-bad-address": "Această adresă de e-mail nu poate primi mesaje. Verificați-o și trimiteți din nou.",
+    "contact-limit": "Astăzi s-au trimis prea multe mesaje de la această adresă. Scrieți-ne direct la support@letitflow.tech.",
     "contact-error": "Mesajul nu a putut fi trimis. Scrieți-ne direct la support@letitflow.tech.",
     "contact-alt": "Ne puteți scrie și la <a href=\"mailto:support@letitflow.tech\">support@letitflow.tech</a>.",
     "contact-copy": "Copiați adresa",
@@ -1435,7 +1453,8 @@ function setLang(lang) {
 })();
 
 (function initContact() {
-  // The message goes to /api/contact (a Netlify function that passes it on to us); the visitor's address is required
+  // The message goes to /api/contact (a Netlify function that mails the visitor a summary, then passes the message on to us),
+  // the visitor's address is required
   const form = document.getElementById('contact-form');
   if (!form) return;
   const status = document.getElementById('cf-status');
@@ -1454,13 +1473,20 @@ function setLang(lang) {
     const job = (async () => {
       try {
         const r = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
-        const ok = r.ok && (await r.json().catch(() => ({}))).ok === true;
-        if (!ok) throw new Error('send');
-        form.reset(); say('contact-sent');
-        return `Sent. The Let It Flow team will reply by email to ${data.email}.`;
+        const res = await r.json().catch(() => ({}));
+        if (!r.ok || res.ok !== true) throw Object.assign(new Error('send'), { why: res.error });
+        form.reset(); say(res.recap ? 'contact-sent-recap' : 'contact-sent');
+        return res.recap ? `Sent. A summary was emailed to ${data.email}, and the Let It Flow team will reply to that address.`
+                         : `Sent. The Let It Flow team will reply by email to ${data.email}.`;
       } catch (err) {
-        say('contact-error', true);
-        return 'Not sent: the server did not accept the message. The address support@letitflow.tech can be used instead.';
+        // an address that cannot receive mail is the visitor's to correct, the other failures leave our address as the way to write
+        if (err.why === 'domain' || err.why === 'email') {
+          say('contact-bad-address', true); form.email.focus();
+          return `Not sent: ${data.email} cannot receive email. A working address is needed for the reply.`;
+        }
+        say(err.why === 'limit' ? 'contact-limit' : 'contact-error', true);
+        return err.why === 'limit' ? 'Not sent: the daily limit for this address is reached. The address support@letitflow.tech can be used instead.'
+                                   : 'Not sent: the server did not accept the message. The address support@letitflow.tech can be used instead.';
       } finally {
         send.disabled = false;
       }

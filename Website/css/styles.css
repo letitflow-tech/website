@@ -337,6 +337,7 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .sec-art .sx-rm-fill { fill: rgba(219, 33, 31, 0.2); stroke: none; }
 .sec-art .sx-rm-line { fill: none; stroke: #db211f; stroke-width: 2.6; stroke-dasharray: 7 5; }
 .sec-art .sx-add-fill { fill: rgba(22, 150, 80, 0.28); stroke: none; }
+.sec-art .sx-uz { fill: none; stroke: rgba(22, 150, 80, 0.5); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
 .sec-art .sx-add-fill-solid { fill: #b9e5c9; stroke: none; }
 .sec-art .sx-add-line, .sec-art .sx-add-line-c { fill: none; stroke: #13864a; stroke-width: 2.6; stroke-dasharray: 7 5; }
 .sec-art .sx-ghost-fill { fill: #eef1f7; stroke: none; }

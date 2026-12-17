@@ -1,0 +1,187 @@
+// Contact form of letitflow.tech, shared by the functions in netlify/functions.
+// 1. The visitor's message is checked, then a summary is mailed to the visitor from support@letitflow.tech (Microsoft Graph).
+// 2. The message waits in Netlify Blobs. Ten minutes later a scheduled check looks for a non-delivery report in the support@
+//    inbox: none means the address receives mail, so the message goes to our Telegram chat. A bounce drops it.
+// Until the Microsoft app is set up (MS_TENANT_ID, MS_CLIENT_ID, MS_CLIENT_SECRET, MAIL_FROM), messages go straight to Telegram.
+import { createHash, randomInt } from 'node:crypto';
+
+export const WAIT_MS = 10 * 60 * 1000;          // a mailbox that does not exist bounces within minutes
+export const DROP_MS = 48 * 60 * 60 * 1000;     // nothing waits longer than two days
+export const BLIND_MS = 30 * 60 * 1000;        // inbox unreadable for this long: the message is passed on unchecked rather than lost
+export const LIMITS = { address: 3, ip: 10, all: 200 };   // summaries per day: one address, one visitor, the whole site
+export const EMAIL = /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]{1,64}@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}$/;
+const LANGS = ['en', 'fr', 'de', 'es', 'it', 'ro'];
+const URLS = /\b(?:https?:\/\/|www\.)[^\s<>"]+/gi;
+const QUOTE_MAX = 1500;
+
+// The summary, in the language of the page the visitor wrote from. Links are taken out of the quoted message, so the form
+// cannot be used to send links to someone else's address from ours.
+const RECAP = {
+  en: { subject: 'Your message to Let It Flow (ref. {ref})', link: '[link removed]',
+    body: 'Hello,\n\nThank you for contacting us. Here is a summary of your message, and we will reply soon.\n\n{quote}\n\nThe Let It Flow team\nhttps://letitflow.tech\n\nYou are receiving this email because this address was entered in the contact form on letitflow.tech. If that was not you, you can ignore it.' },
+  fr: { subject: 'Votre message à Let It Flow (réf. {ref})', link: '[lien retiré]',
+    body: 'Bonjour,\n\nMerci de nous avoir contactés. Voici un récapitulatif de votre message, nous vous répondrons prochainement.\n\n{quote}\n\nL’équipe Let It Flow\nhttps://letitflow.tech\n\nVous recevez cet e-mail parce que cette adresse a été saisie dans le formulaire de contact de letitflow.tech. Si ce n’est pas vous, vous pouvez l’ignorer.' },
+  de: { subject: 'Ihre Nachricht an Let It Flow (Ref. {ref})', link: '[Link entfernt]',
+    body: 'Guten Tag,\n\nvielen Dank für Ihre Nachricht. Hier ist eine Zusammenfassung, wir antworten Ihnen in Kürze.\n\n{quote}\n\nIhr Let It Flow Team\nhttps://letitflow.tech\n\nSie erhalten diese E-Mail, weil diese Adresse im Kontaktformular auf letitflow.tech angegeben wurde. Falls Sie das nicht waren, können Sie sie ignorieren.' },
+  es: { subject: 'Su mensaje a Let It Flow (ref. {ref})', link: '[enlace eliminado]',
+    body: 'Hola:\n\nGracias por ponerse en contacto con nosotros. Aquí tiene un resumen de su mensaje, le responderemos en breve.\n\n{quote}\n\nEl equipo de Let It Flow\nhttps://letitflow.tech\n\nRecibe este correo porque esta dirección se introdujo en el formulario de contacto de letitflow.tech. Si no fue usted, puede ignorarlo.' },
+  it: { subject: 'Il vostro messaggio a Let It Flow (rif. {ref})', link: '[link rimosso]',
+    body: 'Buongiorno,\n\ngrazie per averci contattato. Ecco un riepilogo del vostro messaggio, vi risponderemo a breve.\n\n{quote}\n\nIl team di Let It Flow\nhttps://letitflow.tech\n\nRicevete questa e-mail perché questo indirizzo è stato inserito nel modulo di contatto di letitflow.tech. Se non siete stati voi, potete ignorarla.' },
+  ro: { subject: 'Mesajul dumneavoastră către Let It Flow (ref. {ref})', link: '[link eliminat]',
+    body: 'Bună ziua,\n\nVă mulțumim că ne-ați contactat. Iată un rezumat al mesajului dumneavoastră, vă vom răspunde în curând.\n\n{quote}\n\nEchipa Let It Flow\nhttps://letitflow.tech\n\nPrimiți acest e-mail pentru că această adresă a fost introdusă în formularul de contact de pe letitflow.tech. Dacă nu ați fost dumneavoastră, îl puteți ignora.' },
+};
+
+export function recap(lang, message, ref) {
+  const L = RECAP[LANGS.includes(lang) ? lang : 'en'];
+  let q = message.replace(URLS, L.link);
+  if (q.length > QUOTE_MAX) q = q.slice(0, QUOTE_MAX) + ' […]';
+  const quote = q.split('\n').map(l => '> ' + l).join('\n');
+  return { subject: L.subject.replace('{ref}', ref), body: L.body.replace('{quote}', quote) };
+}
+
+const trim = v => (v || '').trim();   // a space or line break pasted with a value makes the services refuse it
+export const mailReady = env => ['MS_TENANT_ID', 'MS_CLIENT_ID', 'MS_CLIENT_SECRET', 'MAIL_FROM'].every(k => trim(env[k]));
+const sha = s => createHash('sha256').update(s).digest('hex').slice(0, 24);
+const day = now => new Date(now).toISOString().slice(0, 10);
+export function newRef() {
+  const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let r = '';
+  for (let i = 0; i < 6; i++) r += A[randomInt(A.length)];
+  return r;
+}
+
+// Does the domain take mail? false only when the DNS says so (no such domain, or no mail server and no address).
+// A DNS that does not answer gives null: the message is not refused for that, the bounce check still runs.
+export async function receivesMail(domain, dns) {
+  try {
+    const mx = await dns.resolveMx(domain);
+    return mx.some(r => r.exchange && r.exchange !== '.');
+  } catch (e) {
+    if (e.code === 'ENOTFOUND') return false;
+    if (e.code !== 'ENODATA') return null;
+  }
+  for (const f of ['resolve4', 'resolve6']) {     // no MX record: mail goes to the domain's own address (RFC 5321)
+    try { if ((await dns[f](domain)).length) return true; } catch { /* next */ }
+  }
+  return false;
+}
+
+export async function telegram(env, text, fetch) {
+  const token = trim(env.TELEGRAM_BOT_TOKEN), chat = trim(env.TELEGRAM_CHAT_ID);
+  if (!token || !chat) return { ok: false, error: 'setup' };
+  const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+    method: 'POST', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }),
+  });
+  if (r.ok) return { ok: true };
+  // Telegram says why it refused (wrong token, unknown chat, bot blocked): written to the function log, never the token
+  const why = await r.json().catch(() => ({}));
+  console.error('telegram refused', r.status, why.description || '');
+  return { ok: false, error: 'send' };
+}
+
+export async function graphToken(env, fetch) {
+  const r = await fetch(`https://login.microsoftonline.com/${encodeURIComponent(trim(env.MS_TENANT_ID))}/oauth2/v2.0/token`, {
+    method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({ client_id: trim(env.MS_CLIENT_ID), client_secret: trim(env.MS_CLIENT_SECRET),
+      scope: 'https://graph.microsoft.com/.default', grant_type: 'client_credentials' }).toString(),
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || !j.access_token) { console.error('microsoft sign-in refused', r.status, j.error || '', (j.error_codes || []).join(',')); return null; }
+  return j.access_token;
+}
+
+const graph = (env, path) => `https://graph.microsoft.com/v1.0/users/${encodeURIComponent(trim(env.MAIL_FROM))}${path}`;
+
+export async function sendRecap(env, fetch, token, to, mail) {
+  const r = await fetch(graph(env, '/sendMail'), {
+    method: 'POST', headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ message: { subject: mail.subject, body: { contentType: 'Text', content: mail.body },
+      toRecipients: [{ emailAddress: { address: to } }] }, saveToSentItems: true }),
+  });
+  if (r.status === 202 || r.ok) return { ok: true };
+  const j = await r.json().catch(() => ({})); const code = (j.error && j.error.code) || '';
+  console.error('microsoft refused the summary', r.status, code);
+  return { ok: false, error: /InvalidRecipient/i.test(code) ? 'email' : 'send' };
+}
+
+// Non-delivery reports in the support@ inbox since a given time: message class REPORT.IPM.Note.NDR
+export async function bounces(env, fetch, token, since) {
+  const q = new URLSearchParams({ $filter: `receivedDateTime ge ${new Date(since).toISOString()}`, $top: '50',
+    $select: 'subject,bodyPreview,receivedDateTime', $expand: "singleValueExtendedProperties($filter=id eq 'String 0x001A')" });
+  let url = graph(env, `/mailFolders/inbox/messages?${q}`); const out = [];
+  for (let page = 0; url && page < 6; page++) {
+    const r = await fetch(url, { headers: { authorization: `Bearer ${token}` } });
+    if (!r.ok) { console.error('microsoft refused the inbox check', r.status); return null; }
+    const j = await r.json();
+    for (const m of j.value || []) {
+      const cls = ((m.singleValueExtendedProperties || [])[0] || {}).value || '';
+      if (/^REPORT\..*\.NDR$/i.test(cls)) out.push(`${m.subject || ''}\n${m.bodyPreview || ''}`.toLowerCase());
+    }
+    url = j['@odata.nextLink'];
+  }
+  return out;
+}
+
+async function count(store, key, max) {
+  const n = ((await store.get(key, { type: 'json' })) || {}).n || 0;
+  return { key, n, over: n >= max };
+}
+
+// POST /api/contact. data = the form fields, ip = the visitor's address (only its hash is kept, for the daily limits).
+export async function handleContact(data, { env, fetch, dns, store, ip, now = Date.now() }) {
+  if (data.website) return [200, { ok: true }];          // hidden field filled in: a robot, drop it quietly
+  const email = String(data.email || '').trim(), message = String(data.message || '').trim();
+  if (email.length > 254 || !EMAIL.test(email)) return [400, { ok: false, error: 'email' }];
+  if (message.length < 2 || message.length > 3500) return [400, { ok: false, error: 'message' }];
+  const lang = LANGS.includes(String(data.lang)) ? String(data.lang) : 'en', page = String(data.page || '').slice(0, 80);
+  if (!mailReady(env)) {
+    if (!trim(env.TELEGRAM_BOT_TOKEN) || !trim(env.TELEGRAM_CHAT_ID)) return [503, { ok: false, error: 'setup' }];
+    const t = await telegram(env, `Message from letitflow.tech (${lang}, ${page || '/'})\nReply to: ${email}\n\n${message}`, fetch);
+    return t.ok ? [200, { ok: true }] : [502, { ok: false, error: t.error }];
+  }
+  if ((await receivesMail(email.split('@')[1].toLowerCase(), dns)) === false) return [400, { ok: false, error: 'domain' }];
+  const d = day(now), counters = [await count(store, `count/${d}/all`, LIMITS.all), await count(store, `count/${d}/a/${sha(email.toLowerCase())}`, LIMITS.address)];
+  if (ip) counters.push(await count(store, `count/${d}/i/${sha(ip)}`, LIMITS.ip));
+  if (counters.some(c => c.over)) return [429, { ok: false, error: 'limit' }];
+  const token = await graphToken(env, fetch);
+  if (!token) return [502, { ok: false, error: 'send' }];
+  const ref = newRef(), key = `pending/${now}-${ref}`;
+  await store.setJSON(key, { ts: now, ref, email, message, lang, page });
+  const s = await sendRecap(env, fetch, token, email, recap(lang, message, ref));
+  if (!s.ok) { await store.delete(key); return [s.error === 'email' ? 400 : 502, { ok: false, error: s.error }]; }
+  for (const c of counters) await store.setJSON(c.key, { n: c.n + 1 });
+  return [200, { ok: true, recap: true }];   // recap: the page tells the visitor to look for the summary
+}
+
+// Scheduled every 5 minutes: messages whose summary was not returned after WAIT_MS go to Telegram, bounced ones are dropped.
+export async function processPending({ env, fetch, store, now = Date.now() }) {
+  const done = { sent: 0, bounced: 0, waiting: 0, dropped: 0, failed: 0 };
+  const { blobs } = await store.list({ prefix: 'pending/' });
+  const items = [];
+  for (const b of blobs) { const v = await store.get(b.key, { type: 'json' }); if (v) items.push([b.key, v]); }
+  const due = items.filter(([, v]) => now - v.ts >= WAIT_MS);
+  done.waiting = items.length - due.length;
+  if (due.length && mailReady(env)) {
+    const token = await graphToken(env, fetch);
+    const ndr = token && await bounces(env, fetch, token, Math.min(...due.map(([, v]) => v.ts)) - 60000);
+    for (const [key, v] of due) {
+      const age = Math.round((now - v.ts) / 60000);
+      if (ndr && ndr.some(t => t.includes(v.ref.toLowerCase()) || t.includes(v.email.toLowerCase()))) {
+        await store.delete(key); done.bounced++; console.log('summary returned, message dropped', v.ref); continue;
+      }
+      if (!ndr && now - v.ts < BLIND_MS) { done.failed++; continue; }   // the inbox could not be read: try again at the next run
+      const check = ndr ? `Address checked: the summary sent to it was not returned after ${age} min`
+                        : `Address NOT checked: our inbox could not be read for ${age} min, the summary may have bounced`;
+      const t = await telegram(env, `Message from letitflow.tech (${v.lang}, ${v.page || '/'}, ref. ${v.ref})\nReply to: ${v.email}\n${check}\n\n${v.message}`, fetch);
+      if (t.ok) { await store.delete(key); done.sent++; }
+      else if (now - v.ts > DROP_MS) { await store.delete(key); done.dropped++; console.error('message dropped after two days', v.ref); }
+      else done.failed++;
+    }
+  }
+  if (due.length && !mailReady(env)) {             // the Microsoft settings were removed: nothing can be checked any more
+    for (const [key, v] of due) if (now - v.ts > DROP_MS) { await store.delete(key); done.dropped++; } else done.failed++;
+  }
+  const today = day(now);                          // daily counters of earlier days are no longer needed
+  for (const b of (await store.list({ prefix: 'count/' })).blobs) if (b.key.slice(6, 16) < today) await store.delete(b.key);
+  return done;
+}
