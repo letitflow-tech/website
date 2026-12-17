@@ -53,7 +53,7 @@ RO = {
     'hiw-s2-t':            'Curățat și trasat',
     'hiw-s2':              'Resturile de pe bont sunt îndepărtate, gingia este dată la o parte, iar limita este trasată după setările dumneavoastră. Un rest rămas pe bont s-ar reproduce în coroană și ar lăsa un gol după cimentare.',
     'hiw-s3-t':            'Bont detașabil, gata pentru exocad',
-    'hiw-s3':              'Bontul este decupat exact ca în laboratorul dumneavoastră, este gata de imprimat și se deschide în exocad pentru verificare. Mai întâi se blochează retențiile, apoi se adaugă spațiul pentru ciment.',
+    'hiw-s3':              'Bontul este decupat exact ca în laboratorul dumneavoastră, este gata de imprimat și se deschide în exocad pentru verificare. Axa de inserție este aleasă astfel încât să rămână cât mai puține retenții. Cele care rămân sunt blocate, apoi se adaugă spațiul pentru ciment.',
     'hiw-l-crown':         'Grosimea coroanei',
     'hiw-l-gap':           'Spațiu ciment',
     'hiw-l-margin':        'Limită',
