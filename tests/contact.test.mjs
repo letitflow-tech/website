@@ -51,6 +51,10 @@ eq(await handleContact({ email: 'a@lab.fr', message: 'Bonjour' }, { env: {}, fet
 eq(await handleContact({ email: 'a@lab.fr', message: 'Bonjour' }, { env: TG, fetch, dns, store: s }), [200, { ok: true }]);
 eq(tg().length, 1); ok(JSON.parse(tg()[0].opt.body).text.includes('Reply to: a@lab.fr\n\nBonjour')); eq(s.m.size, 0, 'nothing stored');
 eq(await handleContact({ email: 'a@lab.fr', message: 'spam', website: 'x' }, { env: TG, fetch, dns, store: s }), [200, { ok: true }]); eq(tg().length, 1, 'robot dropped');
+eq(await handleContact({ email: 'a@nowhere.example', message: 'Bonjour' }, { env: TG, fetch, dns, store: s }), [400, { ok: false, error: 'domain' }]);
+eq(await handleContact({ email: 'a@nullmx.fr', message: 'Bonjour' }, { env: TG, fetch, dns, store: s }), [400, { ok: false, error: 'domain' }]);
+eq(await handleContact({ email: 'a@slow.fr', message: 'Bonjour' }, { env: TG, fetch, dns, store: s }), [200, { ok: true }], 'DNS silent: sent');
+eq(tg().length, 2, 'no Telegram for a domain that takes no mail');
 
 // with the Microsoft settings: refusals before anything is sent
 calls.length = 0; s = makeStore(); const env = MS, ctx = (o = {}) => ({ env, fetch, dns, store: s, ip: '203.0.113.9', now: T0, ...o });

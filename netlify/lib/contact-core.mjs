@@ -134,12 +134,13 @@ export async function handleContact(data, { env, fetch, dns, store, ip, now = Da
   if (email.length > 254 || !EMAIL.test(email)) return [400, { ok: false, error: 'email' }];
   if (message.length < 2 || message.length > 3500) return [400, { ok: false, error: 'message' }];
   const lang = LANGS.includes(String(data.lang)) ? String(data.lang) : 'en', page = String(data.page || '').slice(0, 80);
+  // a domain that takes no mail is refused even without the Microsoft settings (the mailbox itself is checked by the summary)
+  if ((await receivesMail(email.split('@')[1].toLowerCase(), dns)) === false) return [400, { ok: false, error: 'domain' }];
   if (!mailReady(env)) {
     if (!trim(env.TELEGRAM_BOT_TOKEN) || !trim(env.TELEGRAM_CHAT_ID)) return [503, { ok: false, error: 'setup' }];
     const t = await telegram(env, `Message from letitflow.tech (${lang}, ${page || '/'})\nReply to: ${email}\n\n${message}`, fetch);
     return t.ok ? [200, { ok: true }] : [502, { ok: false, error: t.error }];
   }
-  if ((await receivesMail(email.split('@')[1].toLowerCase(), dns)) === false) return [400, { ok: false, error: 'domain' }];
   const d = day(now), counters = [await count(store, `count/${d}/all`, LIMITS.all), await count(store, `count/${d}/a/${sha(email.toLowerCase())}`, LIMITS.address)];
   if (ip) counters.push(await count(store, `count/${d}/i/${sha(ip)}`, LIMITS.ip));
   if (counters.some(c => c.over)) return [429, { ok: false, error: 'limit' }];

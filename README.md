@@ -39,7 +39,7 @@ Environment variables (Netlify → Site configuration → Environment variables,
 | `MS_CLIENT_SECRET` | its client secret (it expires: note the date) |
 | `MAIL_FROM` | `support@letitflow.tech` |
 
-Without the four `MS_*`/`MAIL_FROM` values the form sends straight to Telegram, as before.
+Without the four `MS_*`/`MAIL_FROM` values the address is still checked (format, then the domain's mail servers), then the message goes straight to Telegram. Only the summary e-mail can show that the mailbox itself exists.
 
 Microsoft setup, by the tenant admin:
 
