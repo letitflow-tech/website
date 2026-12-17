@@ -12,6 +12,7 @@ export const WAIT_MS = 10 * 60 * 1000;          // a mailbox that does not exist
 export const DROP_MS = 48 * 60 * 60 * 1000;     // nothing waits longer than two days
 export const BLIND_MS = 30 * 60 * 1000;        // inbox unreadable for this long: the message is passed on unchecked rather than lost
 export const LIMITS = { address: 3, ip: 10, all: 200 };   // summaries per day: one address, one visitor, the whole site
+export const DNS_MS = 4000;                     // a DNS slower than this is not waited for: the address is not refused for it
 export const EMAIL = /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]{1,64}@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}$/;
 const LANGS = ['en', 'fr', 'de', 'es', 'it', 'ro'];
 const URLS = /\b(?:https?:\/\/|www\.)[^\s<>"]+/gi;
@@ -39,13 +40,24 @@ export function recap(lang, message, ref) {
   let q = message.replace(URLS, L.link);
   if (q.length > QUOTE_MAX) q = q.slice(0, QUOTE_MAX) + ' […]';
   const quote = q.split('\n').map(l => '> ' + l).join('\n');
-  return { subject: L.subject.replace('{ref}', ref), body: L.body.replace('{quote}', quote) };
+  // a function, so that $& or $' typed by the visitor stays text instead of a replacement pattern
+  return { subject: L.subject.replace('{ref}', () => ref), body: L.body.replace('{quote}', () => quote) };
 }
 
 const trim = v => (v || '').trim();   // a space or line break pasted with a value makes the services refuse it
 export const mailReady = env => ['MS_TENANT_ID', 'MS_CLIENT_ID', 'MS_CLIENT_SECRET', 'MAIL_FROM'].every(k => trim(env[k]));
 const sha = s => createHash('sha256').update(s).digest('hex').slice(0, 24);
 const day = now => new Date(now).toISOString().slice(0, 10);
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
+// A bounce names the visitor's address or ref as a whole word: the bounce of xanne@lab.fr or anne@lab.fr.example is not
+// one of anne@lab.fr, so it never drops another visitor's message.
+const hasWord = (text, w, before, after) => new RegExp(`(?<!${before})${escRe(w)}(?!${after})`).test(text);
+const hasAddress = (text, a) => hasWord(text, a, "[\\w.!#$%&'*+/=?^`{|}~-]", '[\\w-]|\\.\\w');
+const hasRef = (text, ref) => hasWord(text, ref, '[a-z0-9]', '[a-z0-9]');
+async function within(ms, p) {                   // the answer of p, or null after ms
+  let t;
+  try { return await Promise.race([p, new Promise(r => { t = setTimeout(r, ms, null); })]); } finally { clearTimeout(t); }
+}
 export function newRef() {
   const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let r = '';
   for (let i = 0; i < 6; i++) r += A[randomInt(A.length)];
@@ -71,10 +83,13 @@ export async function receivesMail(domain, dns) {
 export async function telegram(env, text, fetch) {
   const token = trim(env.TELEGRAM_BOT_TOKEN), chat = trim(env.TELEGRAM_CHAT_ID);
   if (!token || !chat) return { ok: false, error: 'setup' };
-  const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
-    method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }),
-  });
+  let r;
+  try {
+    r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }),
+    });
+  } catch (e) { console.error('telegram unreachable', e.name || ''); return { ok: false, error: 'send' }; }   // never the URL: it holds the token
   if (r.ok) return { ok: true };
   // Telegram says why it refused (wrong token, unknown chat, bot blocked): written to the function log, never the token
   const why = await r.json().catch(() => ({}));
@@ -83,11 +98,12 @@ export async function telegram(env, text, fetch) {
 }
 
 export async function graphToken(env, fetch) {
-  const r = await fetch(`https://login.microsoftonline.com/${encodeURIComponent(trim(env.MS_TENANT_ID))}/oauth2/v2.0/token`, {
+  let r;
+  try { r = await fetch(`https://login.microsoftonline.com/${encodeURIComponent(trim(env.MS_TENANT_ID))}/oauth2/v2.0/token`, {
     method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ client_id: trim(env.MS_CLIENT_ID), client_secret: trim(env.MS_CLIENT_SECRET),
       scope: 'https://graph.microsoft.com/.default', grant_type: 'client_credentials' }).toString(),
-  });
+  }); } catch (e) { console.error('microsoft sign-in unreachable', e.name || ''); return null; }
   const j = await r.json().catch(() => ({}));
   if (!r.ok || !j.access_token) { console.error('microsoft sign-in refused', r.status, j.error || '', (j.error_codes || []).join(',')); return null; }
   return j.access_token;
@@ -96,12 +112,13 @@ export async function graphToken(env, fetch) {
 const graph = (env, path) => `https://graph.microsoft.com/v1.0/users/${encodeURIComponent(trim(env.MAIL_FROM))}${path}`;
 
 async function sendMail(env, fetch, token, { to, replyTo, subject, body, save, what }) {
-  const r = await fetch(graph(env, '/sendMail'), {
+  let r;
+  try { r = await fetch(graph(env, '/sendMail'), {
     method: 'POST', headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
     body: JSON.stringify({ message: { subject, body: { contentType: 'Text', content: body },
       toRecipients: [{ emailAddress: { address: to } }],
       ...(replyTo ? { replyTo: [{ emailAddress: { address: replyTo } }] } : {}) }, saveToSentItems: save }),
-  });
+  }); } catch (e) { console.error(`microsoft unreachable for the ${what}`, e.name || ''); return { ok: false, error: 'send' }; }
   if (r.status === 202 || r.ok) return { ok: true };
   const j = await r.json().catch(() => ({})); const code = (j.error && j.error.code) || '';
   console.error(`microsoft refused the ${what}`, r.status, code);
@@ -131,9 +148,10 @@ export async function bounces(env, fetch, token, since) {
     $select: 'subject,bodyPreview,receivedDateTime', $expand: "singleValueExtendedProperties($filter=id eq 'String 0x001A')" });
   let url = graph(env, `/mailFolders/inbox/messages?${q}`); const out = [];
   for (let page = 0; url && page < 6; page++) {
-    const r = await fetch(url, { headers: { authorization: `Bearer ${token}` } });
+    let r, j;
+    try { r = await fetch(url, { headers: { authorization: `Bearer ${token}` } }); if (r.ok) j = await r.json(); }
+    catch (e) { console.error('microsoft unreachable for the inbox check', e.name || ''); return null; }
     if (!r.ok) { console.error('microsoft refused the inbox check', r.status); return null; }
-    const j = await r.json();
     for (const m of j.value || []) {
       const cls = ((m.singleValueExtendedProperties || [])[0] || {}).value || '';
       if (/^REPORT\..*\.NDR$/i.test(cls)) out.push(`${m.subject || ''}\n${m.bodyPreview || ''}`.toLowerCase());
@@ -149,14 +167,15 @@ async function count(store, key, max) {
 }
 
 // POST /api/contact. data = the form fields, ip = the visitor's address (only its hash is kept, for the daily limits).
-export async function handleContact(data, { env, fetch, dns, store, ip, now = Date.now() }) {
+export async function handleContact(data, { env, fetch, dns, store, ip, now = Date.now(), dnsMs = DNS_MS }) {
   if (data.website) return [200, { ok: true }];          // hidden field filled in: a robot, drop it quietly
   const email = String(data.email || '').trim(), message = String(data.message || '').trim();
   if (email.length > 254 || !EMAIL.test(email)) return [400, { ok: false, error: 'email' }];
   if (message.length < 2 || message.length > 3500) return [400, { ok: false, error: 'message' }];
-  const lang = LANGS.includes(String(data.lang)) ? String(data.lang) : 'en', page = String(data.page || '').slice(0, 80);
+  const lang = LANGS.includes(String(data.lang)) ? String(data.lang) : 'en';
+  const page = String(data.page || '').replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]+/g, ' ').slice(0, 80);   // one line in the copy and on Telegram
   // a domain that takes no mail is refused even without the Microsoft settings (the mailbox itself is checked by the summary)
-  if ((await receivesMail(email.split('@')[1].toLowerCase(), dns)) === false) return [400, { ok: false, error: 'domain' }];
+  if ((await within(dnsMs, receivesMail(email.split('@')[1].toLowerCase(), dns))) === false) return [400, { ok: false, error: 'domain' }];
   if (!mailReady(env)) {
     if (!trim(env.TELEGRAM_BOT_TOKEN) || !trim(env.TELEGRAM_CHAT_ID)) return [503, { ok: false, error: 'setup' }];
     const t = await telegram(env, `Message from letitflow.tech (${lang}, ${page || '/'})\nReply to: ${email}\n\n${message}`, fetch);
@@ -171,7 +190,8 @@ export async function handleContact(data, { env, fetch, dns, store, ip, now = Da
   await store.setJSON(key, { ts: now, ref, email, message, lang, page });
   const s = await sendRecap(env, fetch, token, email, recap(lang, message, ref));
   if (!s.ok) { await store.delete(key); return [s.error === 'email' ? 400 : 502, { ok: false, error: s.error }]; }
-  for (const c of counters) await store.setJSON(c.key, { n: c.n + 1 });
+  try { for (const c of counters) await store.setJSON(c.key, { n: c.n + 1 }); }   // the summary is sent: the visitor must not be told otherwise
+  catch (e) { console.error('daily counters not saved', ref, e.name || ''); }
   return [200, { ok: true, recap: true }];   // recap: the page tells the visitor to look for the summary
 }
 
@@ -187,25 +207,27 @@ export async function processPending({ env, fetch, store, now = Date.now() }) {
   if (due.length && mailReady(env)) {
     const token = await graphToken(env, fetch);
     const ndr = token && await bounces(env, fetch, token, Math.min(...due.map(([, v]) => v.ts)) - 60000);
-    for (const [key, v] of due) {
+    for (const [key, v] of due) try {             // an item that fails is retried at the next run, the others go on
       const age = Math.round((now - v.ts) / 60000);
-      if (ndr && ndr.some(t => t.includes(v.ref.toLowerCase()) || t.includes(v.email.toLowerCase()))) {
+      if (ndr && ndr.some(t => hasRef(t, v.ref.toLowerCase()) || hasAddress(t, v.email.toLowerCase()))) {
         await store.delete(key); done.bounced++; console.log('summary returned, message dropped', v.ref); continue;
       }
       if (!ndr && now - v.ts < BLIND_MS) { done.failed++; continue; }   // the inbox could not be read: try again at the next run
       const check = ndr ? `Address checked: the summary sent to it was not returned after ${age} min`
                         : `Address NOT checked: our inbox could not be read for ${age} min, the summary may have bounced`;
       const support = trim(env.REPLY_TO), chat = trim(env.TELEGRAM_BOT_TOKEN) && trim(env.TELEGRAM_CHAT_ID);
-      if (support && !v.copied && token && (await sendCopy(env, fetch, token, v, copyMail(v, !!ndr, age))).ok) v.copied = true;
+      if (support && !v.copied && token && (await sendCopy(env, fetch, token, v, copyMail(v, !!ndr, age))).ok) {
+        v.copied = true; await store.setJSON(key, v);   // saved at once: a later failure never sends the copy twice
+      }
       if (chat && !v.told && (await telegram(env, `Message from letitflow.tech (${v.lang}, ${v.page || '/'}, ref. ${v.ref})\nReply to: ${v.email}\n${check}`
-        + `${v.copied ? '\nCopied to support@, reply from there' : ''}\n\n${v.message}`, fetch)).ok) v.told = true;
+        + `${v.copied ? '\nCopied to support@, reply from there' : ''}\n\n${v.message}`, fetch)).ok) { v.told = true; await store.setJSON(key, v); }
       if ((support || chat) && (!support || v.copied) && (!chat || v.told)) { await store.delete(key); done.sent++; }
       else if (now - v.ts > DROP_MS) {
         await store.delete(key); done.dropped++;
         console.error('message dropped after two days', v.ref, v.copied ? '(its copy is in support@)' : v.told ? '(it went to Telegram)' : '');
       }
       else { done.failed++; await store.setJSON(key, v); }   // keeps what was done, for the next run
-    }
+    } catch (e) { done.failed++; console.error('pending message not handled, tried again at the next run', v.ref, e.name || ''); }
   }
   if (due.length && !mailReady(env)) {             // the Microsoft settings were removed: nothing can be checked any more
     for (const [key, v] of due) if (now - v.ts > DROP_MS) { await store.delete(key); done.dropped++; } else done.failed++;

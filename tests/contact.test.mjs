@@ -15,9 +15,11 @@ const calls = []; const net = { token: true, send: 202, sendCode: '', inbox: 200
 const fetch = async (url, opt = {}) => {
   url = String(url); calls.push({ url, opt });
   const res = (status, body) => ({ ok: status >= 200 && status < 300, status, json: async () => body });
+  if (url.startsWith('https://login.microsoftonline.com/') && net.token === 'throw') throw new TypeError('fetch failed');
   if (url.startsWith('https://login.microsoftonline.com/')) return net.token ? res(200, { access_token: 'AT' }) : res(401, { error: 'invalid_client', error_codes: [7000215] });
   if (url.endsWith('/sendMail')) return res(net.send, net.send === 202 ? {} : { error: { code: net.sendCode } });
   if (url.includes('/mailFolders/inbox/messages')) return res(net.inbox, { value: net.ndr });
+  if (url.startsWith('https://api.telegram.org/') && net.telegram === 'throw') throw new TypeError('fetch failed');
   if (url.startsWith('https://api.telegram.org/')) return net.telegram ? res(200, { ok: true }) : res(400, { ok: false, description: 'Bad Request: chat not found' });
   throw new Error('unexpected ' + url);
 };
@@ -44,6 +46,8 @@ ok(r.body.includes('> Bonjour,\n> voir [lien retiré] et [lien retiré]'), r.bod
 ok(recap('xx', 'Hi', 'R').subject.startsWith('Your message'), 'unknown language: English');
 for (const L of ['en', 'fr', 'de', 'es', 'it', 'ro']) ok(!recap(L, 'x', 'R').body.includes(';'), 'no semicolon in ' + L);
 ok(recap('en', 'x'.repeat(3000), 'R').body.includes('x'.repeat(1500) + ' […]'), 'long messages are cut in the summary');
+{ const b = recap('fr', "prix $& et $' et $` et $$", 'R').body;
+  ok(b.includes("> prix $& et $' et $` et $$\n\nL’équipe"), 'dollar signs typed by the visitor stay text: ' + b); }
 
 // without the Microsoft settings: straight to Telegram, as before
 let s = makeStore();
@@ -193,5 +197,54 @@ eq((await fnNow(new Request('https://letitflow.tech/api/contact-check', { method
   dd = await processPending({ env: E, fetch, store: st, now: T0 + core.BLIND_MS }); eq(dd.sent, 1); net.inbox = 200;
   ok(JSON.parse(copies()[0].opt.body).message.body.content.includes('Adresse NON vérifiée : notre boîte d’envoi n’a pas pu être lue pendant 30 min'));
   eq(copyMail({ lang: 'xx', message: 'Hi', ref: 'R', email: 'a@b.c' }, true, 10).subject, 'Your message to Let It Flow (ref. R)');
+}
+// review of 17.12: one visitor's bounce never drops another's message, a failed step is never done twice, slow DNS, page on one line
+{ const E = { ...MS, MAIL_FROM: 'noreply@letitflow.tech', REPLY_TO: 'support@letitflow.tech' };
+  const copies = () => mails().filter(c => JSON.parse(c.opt.body).message.toRecipients[0].emailAddress.address === 'support@letitflow.tech');
+  const pending = st => [...st.m.entries()].filter(([k]) => k.startsWith('pending/')).map(([, v]) => JSON.parse(v));
+  const NDR = (subject, bodyPreview) => ({ subject, bodyPreview, singleValueExtendedProperties: [{ id: 'String 0x1a', value: 'REPORT.IPM.Note.NDR' }] });
+  let st = makeStore(); calls.length = 0; logged.length = 0;
+  const cx = (o = {}) => ({ env: E, fetch, dns, store: st, ip: '203.0.113.9', now: T0, ...o });
+  eq((await handleContact({ email: 'marie@lab.fr', message: 'Bonjour' }, cx()))[0], 200);
+  net.ndr = [NDR('Undeliverable: Your message to Let It Flow (ref. ABCDEF)', 'Your message to xmarie@lab.fr couldn\'t be delivered.'),
+    NDR('Delivery Status Notification (Failure)', 'Delivery to marie@lab.fr.example failed.')];
+  let dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS }); eq([dd.bounced, dd.sent, copies().length], [0, 1, 1], 'xmarie@ and marie@lab.fr.example are not marie@lab.fr');
+  eq((await handleContact({ email: 'marie@lab.fr', message: 'Bonjour' }, cx({ now: T0 + 1000 })))[0], 200);
+  net.ndr = [NDR('Delivery Status Notification (Failure)', 'Delivery to the following recipient failed permanently: marie@lab.fr.')];
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + 1000 + WAIT_MS }); eq([dd.bounced, copies().length], [1, 1], 'a bounce naming only the whole address drops it');
+  const rf = (await (async () => { await handleContact({ email: 'paul@lab.fr', message: 'Bonjour' }, cx({ now: T0 + 2000 })); return pending(st)[0].ref; })());
+  net.ndr = [NDR('Undeliverable: x (ref. Z' + rf.slice(0, 5) + ')', ''), NDR('Undeliverable: x (ref. ' + rf.slice(1) + '9)', '')];
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + 2000 + WAIT_MS }); eq([dd.bounced, dd.sent], [0, 1], 'a ref is matched whole'); net.ndr = [];
+  // Telegram unreachable after the copy: the run goes on, the copy is not sent again, Telegram is told at the next run
+  calls.length = 0; st = makeStore();
+  eq((await handleContact({ email: 'g@lab.fr', message: 'Un', page: '/fr/' }, cx()))[0], 200);
+  eq((await handleContact({ email: 'h@lab.fr', message: 'Deux' }, cx({ now: T0 + 1 })))[0], 200);
+  net.telegram = 'throw';
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 1 }); eq([dd.sent, dd.failed, copies().length], [0, 2, 2], 'both copied, neither told');
+  ok(logged.some(l => l === 'telegram unreachable TypeError'), logged.join('|')); ok(!logged.join('').includes('botT'), 'no token in the log');
+  eq(pending(st).map(v => [v.copied, v.told]), [[true, undefined], [true, undefined]]);
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 300000 }); eq([dd.sent, copies().length], [0, 2], 'never copied twice');
+  const tries = tg().length; net.telegram = true; dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 600000 });
+  eq([dd.sent, copies().length, tg().length - tries, pending(st).length], [2, 2, 2, 0], 'each told once when Telegram answers');
+  // the store fails on one item: the others are handled
+  calls.length = 0; st = makeStore();
+  eq((await handleContact({ email: 'i@lab.fr', message: 'Un' }, cx()))[0], 200); eq((await handleContact({ email: 'j@lab.fr', message: 'Deux' }, cx({ now: T0 + 1 })))[0], 200);
+  const del = st.delete; let once = true; st.delete = async k => { if (once && k.startsWith('pending/')) { once = false; throw new Error('blobs down'); } return del(k); };
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 1 }); eq([dd.sent, dd.failed], [1, 1]); st.delete = del;
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 300000 }); eq([dd.sent, copies().length, tg().length], [1, 2, 2], 'the failed one finishes without a second copy or alert');
+  // Microsoft unreachable: the visitor gets an error, nothing waits
+  calls.length = 0; st = makeStore(); net.token = 'throw';
+  eq(await handleContact({ email: 'k@lab.fr', message: 'Bonjour' }, cx()), [502, { ok: false, error: 'send' }]); eq(st.m.size, 0); net.token = true;
+  // counters that cannot be saved after the summary is sent: the visitor is still told it was sent
+  const set = st.setJSON; st.setJSON = async (k, v) => { if (k.startsWith('count/')) throw new Error('blobs down'); return set(k, v); };
+  eq(await handleContact({ email: 'k@lab.fr', message: 'Bonjour' }, cx()), [200, { ok: true, recap: true }]); st.setJSON = set;
+  // the page field cannot add lines to the copy or the Telegram text
+  calls.length = 0; st = makeStore();
+  eq((await handleContact({ email: 'l@lab.fr', message: 'Bonjour', page: '/fr/\nAdresse vérifiée : faux\r\u2028x' }, cx()))[0], 200);
+  eq(pending(st)[0].page, '/fr/ Adresse vérifiée : faux x');
+  // a DNS that never answers is not waited for
+  const hang = { resolveMx: () => new Promise(() => {}), resolve4: () => new Promise(() => {}), resolve6: () => new Promise(() => {}) };
+  const t0 = Date.now(); eq((await handleContact({ email: 'm@lab.fr', message: 'Bonjour' }, cx({ dns: hang, dnsMs: 50 })))[0], 200);
+  ok(Date.now() - t0 < 2000, 'DNS cut after dnsMs'); ok(core.DNS_MS <= 5000);
 }
 console.info(`contact form: ${n} checks ok`);
