@@ -3,7 +3,7 @@
 Run:  python build_site.py
 - writes all texts (i18n_strings.py + i18n_more.py) into js/main.js
 - refreshes the EN texts, language switcher, hreflang and FAQ JSON-LD in index.html
-- generates one indexable page per other language: fr/, de/, es/, it/
+- generates one indexable page per other language: fr/, de/, es/, it/, ro/
 - writes sitemap.xml
 Edit texts in the i18n_*.py files, never directly in the generated xx/index.html pages.
 Files are written with LF line endings, also on Windows.
@@ -15,15 +15,16 @@ from pathlib import Path
 
 from i18n_strings import EN, FR, META
 from i18n_more import DE, ES, IT, META_MORE
+from i18n_ro import RO, META_RO
 
 SITE = Path(__file__).resolve().parent.parent / "Website"
 BASE = "https://letitflow.tech/"
 
-LANGS = ["en", "fr", "de", "es", "it"]
-TEXTS = {"en": EN, "fr": FR, "de": DE, "es": ES, "it": IT}
-NAMES = {"en": "English", "fr": "Français", "de": "Deutsch", "es": "Español", "it": "Italiano"}
-LOCALES = {"en": "en_GB", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT"}
-PAGE_META = {"en": META["en"], "fr": {**META["fr"], "home": "accueil", "on-linkedin": ' sur LinkedIn"'}, **META_MORE}
+LANGS = ["en", "fr", "de", "es", "it", "ro"]
+TEXTS = {"en": EN, "fr": FR, "de": DE, "es": ES, "it": IT, "ro": RO}
+NAMES = {"en": "English", "fr": "Français", "de": "Deutsch", "es": "Español", "it": "Italiano", "ro": "Română"}
+LOCALES = {"en": "en_GB", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT", "ro": "ro_RO"}
+PAGE_META = {"en": META["en"], "fr": {**META["fr"], "home": "accueil", "on-linkedin": ' sur LinkedIn"'}, **META_MORE, **META_RO}
 
 
 def url(lang):
