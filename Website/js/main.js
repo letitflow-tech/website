@@ -28,9 +28,8 @@ const i18n = {
     "badge-before": "Raw, as scanned",
     "badge-after": "Cleaned by the lab",
     "cases-label": "Choose a case",
-    "case-1": "Upper, 14 to 24",
-    "case-2": "Upper, 13 to 23",
-    "case-3": "Lower, 34 to 46",
+    "case-1": "Upper jaw",
+    "case-2": "Lower jaw",
     "compare-label": "Compare the raw scan with the model cleaned by the lab",
     "legend-kept": "Kept",
     "legend-cut": "Cut away, from 0.05 mm to 1 mm and more off the final surface",
@@ -133,9 +132,8 @@ const i18n = {
     "badge-before": "Brut, tel que scanné",
     "badge-after": "Nettoyé par le labo",
     "cases-label": "Choisir un cas",
-    "case-1": "Maxillaire, 14 à 24",
-    "case-2": "Maxillaire, 13 à 23",
-    "case-3": "Mandibule, 34 à 46",
+    "case-1": "Maxillaire",
+    "case-2": "Mandibule",
     "compare-label": "Comparer le scan brut et le modèle nettoyé par le labo",
     "legend-kept": "Conservé",
     "legend-cut": "Retiré, de 0,05 mm à plus de 1 mm de la surface finale",
@@ -238,9 +236,8 @@ const i18n = {
     "badge-before": "Roh, wie gescannt",
     "badge-after": "Vom Labor bereinigt",
     "cases-label": "Fall auswählen",
-    "case-1": "Oberkiefer, 14 bis 24",
-    "case-2": "Oberkiefer, 13 bis 23",
-    "case-3": "Unterkiefer, 34 bis 46",
+    "case-1": "Oberkiefer",
+    "case-2": "Unterkiefer",
     "compare-label": "Rohscan und vom Labor bereinigtes Modell vergleichen",
     "legend-kept": "Behalten",
     "legend-cut": "Entfernt, mit 0,05 mm bis über 1 mm Abstand zur Endfläche",
@@ -343,9 +340,8 @@ const i18n = {
     "badge-before": "Escaneo en bruto",
     "badge-after": "Limpiado por el laboratorio",
     "cases-label": "Elegir un caso",
-    "case-1": "Maxilar, 14 a 24",
-    "case-2": "Maxilar, 13 a 23",
-    "case-3": "Mandíbula, 34 a 46",
+    "case-1": "Maxilar",
+    "case-2": "Mandíbula",
     "compare-label": "Comparar el escaneo en bruto con el modelo limpiado por el laboratorio",
     "legend-kept": "Conservado",
     "legend-cut": "Recortado, de 0,05 mm a más de 1 mm de la superficie final",
@@ -448,9 +444,8 @@ const i18n = {
     "badge-before": "Grezzo, come scansionato",
     "badge-after": "Pulito dal laboratorio",
     "cases-label": "Scegli un caso",
-    "case-1": "Mascellare, da 14 a 24",
-    "case-2": "Mascellare, da 13 a 23",
-    "case-3": "Mandibola, da 34 a 46",
+    "case-1": "Mascellare",
+    "case-2": "Mandibola",
     "compare-label": "Confrontare la scansione grezza con il modello pulito dal laboratorio",
     "legend-kept": "Conservato",
     "legend-cut": "Rimosso, da 0,05 mm a oltre 1 mm dalla superficie finale",
@@ -640,7 +635,7 @@ function setLang(lang) {
   const apply = () => box.style.setProperty('--cut', range.value);
   range.addEventListener('input', apply);
   apply();
-  // three cases: swap both renders, keep the line where it is
+  // one button per case: swap both renders, keep the line where it is
   const before = box.querySelector('.cmp-before');
   const after = box.querySelector('.cmp-after');
   const btns = document.querySelectorAll('.case-btn');
