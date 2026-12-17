@@ -19,10 +19,9 @@ python tools/build_site.py
 
 - Archivo (variable font, latin subset) is self-hosted in `Website/assets/fonts/`, under the SIL Open Font License 1.1 (`Website/assets/fonts/OFL-Archivo.txt`). The wordmark in the logo images uses it too.
 - `Website/assets/chart-clean.svg`, the depth lines behind the booking section, draws an invented dental arch computed from a formula, not a patient scan. Regenerate it with `node tools/contours.mjs Website/assets` (the script also writes a raw version the page no longer uses).
-- The how-it-works pictures are renders of a real lab case (`assets/cases/case-2-*.webp`): images only, no mesh is published. `case-2-scan.webp` is the raw render with its distance colours turned back to the mesh grey.
 
 ## Netlify
 
 Until the site is linked, deploys stay manual. To deploy from this repository (Netlify → the site → Site configuration → Build & deploy → Link repository): choose GitHub, authorize Netlify on `letitflow-tech` for this repository only, pick `website`, branch `main`, **build command empty, publish directory `Website`**. Check that a deploy preview shows the same pages as the live site before switching.
 
-Contact on the site: contact@letitflow.tech only (never a personal phone number).
+Contact on the site: support@letitflow.tech only (never a personal phone number).
