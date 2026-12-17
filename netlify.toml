@@ -41,6 +41,81 @@
     Content-Type = "application/ai-catalog+json; charset=utf-8"
     Access-Control-Allow-Origin = "*"
 
+# Markdown version of each page for agents (tools/build_markdown.py). The HTML page stays the canonical one.
+# The same file is served at the page's own address to a request that asks for text/markdown (netlify/edge-functions/markdown.js).
+[[headers]]
+  for = "/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+    Link = "<https://letitflow.tech/>; rel=\"canonical\""
+
+[[headers]]
+  for = "/fr/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+    Link = "<https://letitflow.tech/fr/>; rel=\"canonical\""
+
+[[headers]]
+  for = "/de/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+    Link = "<https://letitflow.tech/de/>; rel=\"canonical\""
+
+[[headers]]
+  for = "/es/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+    Link = "<https://letitflow.tech/es/>; rel=\"canonical\""
+
+[[headers]]
+  for = "/it/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+    Link = "<https://letitflow.tech/it/>; rel=\"canonical\""
+
+[[headers]]
+  for = "/ro/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+    Link = "<https://letitflow.tech/ro/>; rel=\"canonical\""
+
+# The page answers HTML or Markdown depending on the Accept header.
+[[headers]]
+  for = "/"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/fr/"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/de/"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/es/"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/it/"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/ro/"
+  [headers.values]
+    Vary = "Accept"
+
 [[headers]]
   for = "/skills/*"
   [headers.values]

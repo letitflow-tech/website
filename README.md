@@ -5,7 +5,7 @@ Source of the public site [letitflow.tech](https://letitflow.tech): a static sit
 | Folder | Content |
 |---|---|
 | [Website/](Website/) | The published site: `index.html` (EN), `fr/`, `de/`, `es/`, `it/` (generated), legal pages, `css/`, `js/main.js`, `assets/`, `robots.txt`, `sitemap.xml` |
-| [tools/](tools/) | Build step: `build_site.py` writes the texts of `i18n_strings.py` and `i18n_more.py` into `js/main.js`, the language pages, hreflang, FAQ JSON-LD and `sitemap.xml` |
+| [tools/](tools/) | Build step: `build_site.py` writes the texts of `i18n_strings.py` and `i18n_more.py` into `js/main.js`, the language pages, hreflang, FAQ JSON-LD and `sitemap.xml`, then `build_markdown.py` writes the Markdown version of each page (`index.md`) for agents. [netlify/edge-functions/markdown.js](netlify/edge-functions/markdown.js) serves it at the page's address to a request with `Accept: text/markdown` |
 
 ## Edit and build
 

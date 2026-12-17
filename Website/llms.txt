@@ -40,6 +40,7 @@ Poor fit at the margin is the leading cause of crown remakes. Of 1,518 remade cr
 
 - [Agent Skill for Let It Flow](https://letitflow.tech/skills/letitflow/SKILL.md): how to answer about Let It Flow, book a meeting at IDS 2027 and send a message to the team
 - [ARD manifest](https://letitflow.tech/.well-known/ard.json): the agentic resources of letitflow.tech
+- [The page in Markdown](https://letitflow.tech/index.md): the full text of the page, also served at https://letitflow.tech/ to a request with Accept: text/markdown. Other languages: [fr](https://letitflow.tech/fr/index.md), [de](https://letitflow.tech/de/index.md), [es](https://letitflow.tech/es/index.md), [it](https://letitflow.tech/it/index.md), [ro](https://letitflow.tech/ro/index.md)
 - The booking form and the contact form of every page are WebMCP tools, named book_ids_meeting and send_message
 
 ## Sources

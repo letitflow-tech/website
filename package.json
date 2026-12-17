@@ -6,6 +6,6 @@
     "@netlify/blobs": "^10.7.13"
   },
   "scripts": {
-    "test": "node tests/contact.test.mjs"
+    "test": "node tests/contact.test.mjs && node tests/markdown.test.mjs"
   }
 }

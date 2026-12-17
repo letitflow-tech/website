@@ -170,3 +170,5 @@ if __name__ == "__main__":
     build()
     write_sitemap()
     print("built:", ", ".join(["index.html"] + [f"{l}/index.html" for l in LANGS[1:]] + ["js/main.js", "sitemap.xml"]))
+    import build_markdown   # the Markdown version of each page, for agents
+    print("markdown:", ", ".join(build_markdown.build()))
