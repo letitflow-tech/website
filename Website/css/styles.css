@@ -724,6 +724,8 @@ a.dock-tab { text-decoration: none; }
 @keyframes hero-swell-big-in { from { opacity: 0; } to { opacity: 0.3; } }
 @keyframes hero-swell-big { from { transform: translateX(0) scale(1.55); } to { transform: translateX(-3%) scale(1.55); } }
 .hero-ids { max-width: none; }
+@media (max-width: 760px) { .hero-title { font-size: clamp(40px, 12.4vw, 60px); } .hero-actions { margin-top: 28px; } }
 html[lang="de"] .hero-title { font-size: clamp(46px, min(7.6vw, 10.8vh), 124px); }   /* the German title runs to five lines */
+@media (max-width: 760px) { html[lang="de"] .hero-title { font-size: clamp(34px, 10.4vw, 52px); } }
 @media (max-width: 900px) { .hero-chart { display: block; opacity: 0.22; } .hero-chart img { object-position: 70% 50%; transform: scale(1.9); animation: none; } }
 .hero-content { padding-bottom: clamp(84px, 12vh, 128px); }   /* keeps the IDS line clear of the dock */

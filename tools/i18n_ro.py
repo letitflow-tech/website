@@ -7,7 +7,7 @@ RO = {
     'nav-faq':             'Întrebări',
     'nav-cta-text':        'Programați o întâlnire la IDS',
     'nav-cta-short':       'IDS 2027',
-    'hero-title':          'Fiecare scanare intraorală ajunge la laborator curată, cu limita deja trasată.',
+    'hero-title':          'Fiecare scanare intraorală ajunge curățată, cu limita deja trasată.',
     'hero-cta':            'Programați o întâlnire la IDS',
     'hero-cta2':           'Vedeți dovada',
     'hero-ids':            'Vom fi la IDS 2027 la Köln, între 16 și 20 martie, hala 2.2, standul C078.',
