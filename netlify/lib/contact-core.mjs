@@ -1,14 +1,11 @@
 // Contact form of letitflow.tech, shared by the functions in netlify/functions.
-// 1. The visitor's message is checked. With Zammad set up (ZAMMAD_URL, ZAMMAD_TOKEN) it becomes a ticket at once, and the
-//    summary mailed to the visitor from MAIL_FROM (Microsoft Graph) gives the ticket number, with Zammad's ticket hook in the
-//    subject so that the visitor's reply to support@ lands in the same ticket.
+// 1. The visitor's message is checked, then a summary with a reference (ref. K7Q2MX) is mailed to the visitor from MAIL_FROM
+//    (noreply@letitflow.tech, Microsoft Graph). Replies to it go to REPLY_TO (support@letitflow.tech).
 // 2. The message waits in Netlify Blobs. Ten minutes later a scheduled check looks for a non-delivery report in the MAIL_FROM
-//    inbox: none means the address receives mail, so the message goes to our Telegram chat (and a note says so in the ticket).
-//    A bounce drops it and closes its ticket.
-// Until the Microsoft app is set up (MS_TENANT_ID, MS_CLIENT_ID, MS_CLIENT_SECRET, MAIL_FROM), messages go straight to Telegram
-// (and to Zammad when it is set up).
-// REPLY_TO (optional): where the visitor's reply to the summary goes, when MAIL_FROM is a no-reply mailbox.
-// ZAMMAD_GROUP (optional, default Users) and ZAMMAD_HOOK (optional, default Ticket#) follow the Zammad settings.
+//    inbox: none means the address receives mail, so the message is copied to REPLY_TO, under the subject of the summary and
+//    with the visitor as reply address, and our Telegram chat is told. A bounce drops it.
+//    In Outlook the copy and the visitor's replies then share one conversation, and answering the copy writes to the visitor.
+// Until the Microsoft app is set up (MS_TENANT_ID, MS_CLIENT_ID, MS_CLIENT_SECRET, MAIL_FROM), messages go straight to Telegram.
 import { createHash, randomInt } from 'node:crypto';
 
 export const WAIT_MS = 10 * 60 * 1000;          // a mailbox that does not exist bounces within minutes
@@ -37,25 +34,12 @@ const RECAP = {
     body: 'Bună ziua,\n\nVă mulțumim că ne-ați contactat. Iată un rezumat al mesajului dumneavoastră, vă vom răspunde în curând.\n\n{quote}\n\nEchipa Let It Flow\nhttps://letitflow.tech\n\nPrimiți acest e-mail pentru că această adresă a fost introdusă în formularul de contact de pe letitflow.tech. Dacă nu ați fost dumneavoastră, îl puteți ignora.' },
 };
 
-// With a ticket: the subject carries Zammad's hook ([Ticket#31007]) and the body says the request number in words.
-const TICKET = {
-  en: { subject: 'Your request to Let It Flow [{hook}{ref}]', number: 'Your request number is {ref}.' },
-  fr: { subject: 'Votre demande à Let It Flow [{hook}{ref}]', number: 'Votre demande porte le numéro {ref}.' },
-  de: { subject: 'Ihre Anfrage an Let It Flow [{hook}{ref}]', number: 'Ihre Anfrage hat die Nummer {ref}.' },
-  es: { subject: 'Su solicitud a Let It Flow [{hook}{ref}]', number: 'Su solicitud tiene el número {ref}.' },
-  it: { subject: 'La vostra richiesta a Let It Flow [{hook}{ref}]', number: 'La vostra richiesta ha il numero {ref}.' },
-  ro: { subject: 'Solicitarea dumneavoastră către Let It Flow [{hook}{ref}]', number: 'Solicitarea dumneavoastră are numărul {ref}.' },
-};
-
-export function recap(lang, message, ref, hook = '') {
-  const lg = LANGS.includes(lang) ? lang : 'en', L = RECAP[lg];
+export function recap(lang, message, ref) {
+  const L = RECAP[LANGS.includes(lang) ? lang : 'en'];
   let q = message.replace(URLS, L.link);
   if (q.length > QUOTE_MAX) q = q.slice(0, QUOTE_MAX) + ' […]';
   const quote = q.split('\n').map(l => '> ' + l).join('\n');
-  if (!hook) return { subject: L.subject.replace('{ref}', ref), body: L.body.replace('{quote}', quote) };
-  const T = TICKET[lg];
-  return { subject: T.subject.replace('{hook}', hook).replace('{ref}', ref),
-    body: L.body.replace('\n\n{quote}', ' ' + T.number.replace('{ref}', ref) + '\n\n{quote}').replace('{quote}', quote) };
+  return { subject: L.subject.replace('{ref}', ref), body: L.body.replace('{quote}', quote) };
 }
 
 const trim = v => (v || '').trim();   // a space or line break pasted with a value makes the services refuse it
@@ -111,19 +95,35 @@ export async function graphToken(env, fetch) {
 
 const graph = (env, path) => `https://graph.microsoft.com/v1.0/users/${encodeURIComponent(trim(env.MAIL_FROM))}${path}`;
 
-export async function sendRecap(env, fetch, token, to, mail) {
+async function sendMail(env, fetch, token, { to, replyTo, subject, body, save, what }) {
   const r = await fetch(graph(env, '/sendMail'), {
     method: 'POST', headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ message: { subject: mail.subject, body: { contentType: 'Text', content: mail.body },
+    body: JSON.stringify({ message: { subject, body: { contentType: 'Text', content: body },
       toRecipients: [{ emailAddress: { address: to } }],
-      // replies go to REPLY_TO (support@) when MAIL_FROM is a mailbox nobody reads
-      ...(trim(env.REPLY_TO) ? { replyTo: [{ emailAddress: { address: trim(env.REPLY_TO) } }] } : {}) }, saveToSentItems: true }),
+      ...(replyTo ? { replyTo: [{ emailAddress: { address: replyTo } }] } : {}) }, saveToSentItems: save }),
   });
   if (r.status === 202 || r.ok) return { ok: true };
   const j = await r.json().catch(() => ({})); const code = (j.error && j.error.code) || '';
-  console.error('microsoft refused the summary', r.status, code);
+  console.error(`microsoft refused the ${what}`, r.status, code);
   return { ok: false, error: /InvalidRecipient/i.test(code) ? 'email' : 'send' };
 }
+
+// replies go to REPLY_TO (support@) when MAIL_FROM is a mailbox nobody reads
+export const sendRecap = (env, fetch, token, to, mail) =>
+  sendMail(env, fetch, token, { to, replyTo: trim(env.REPLY_TO), subject: mail.subject, body: mail.body, save: true, what: 'summary' });
+
+// The copy in support@, read by us: in French. Same subject as the summary, so that Outlook keeps it in one conversation with
+// the visitor's replies, and the visitor as reply address, so that "Reply" writes to the visitor.
+export function copyMail(v, checked, age) {
+  const check = checked ? `Adresse vérifiée : le récapitulatif envoyé à cette adresse n’est pas revenu après ${age} min.`
+    : `Adresse NON vérifiée : notre boîte d’envoi n’a pas pu être lue pendant ${age} min, le récapitulatif est peut-être revenu.`;
+  return { subject: recap(v.lang, v.message, v.ref).subject,
+    body: `Message reçu par le formulaire de contact de letitflow.tech.\n\nDe : ${v.email}\nRéf. ${v.ref} (la même que dans le récapitulatif envoyé)\n`
+      + `Langue : ${v.lang}, page ${v.page || '/'}\n${check}\n\nCliquez sur Répondre : la réponse part à ${v.email}, avec la référence dans l’objet.\n\n`
+      + `----\n\n${v.message}` };
+}
+export const sendCopy = (env, fetch, token, v, mail) =>
+  sendMail(env, fetch, token, { to: trim(env.REPLY_TO), replyTo: v.email, subject: mail.subject, body: mail.body, save: false, what: 'copy' });
 
 // Non-delivery reports in the MAIL_FROM inbox since a given time: message class REPORT.IPM.Note.NDR
 export async function bounces(env, fetch, token, since) {
@@ -143,43 +143,6 @@ export async function bounces(env, fetch, token, since) {
   return out;
 }
 
-// Zammad (hosted in Germany): the ticket manager behind support@. The token is an agent token (ticket.agent), never logged.
-export const zammadReady = env => ['ZAMMAD_URL', 'ZAMMAD_TOKEN'].every(k => trim(env[k]));
-export const ticketHook = env => trim(env.ZAMMAD_HOOK) || 'Ticket#';
-const zammad = (env, path) => trim(env.ZAMMAD_URL).replace(/\/+$/, '') + path;
-export const ticketLink = (env, id) => zammad(env, `/#ticket/zoom/${id}`);
-async function zammadCall(env, fetch, method, path, body, extra = {}) {
-  try {
-    const r = await fetch(zammad(env, path), { method, body: JSON.stringify(body),
-      headers: { authorization: `Token token=${trim(env.ZAMMAD_TOKEN)}`, 'content-type': 'application/json', ...extra } });
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok) console.error('zammad refused', method, path.replace(/\/\d+(?=\/|$)/g, '/N'), r.status, (j && j.error) || '');
-    return r.ok ? (j || {}) : null;
-  } catch (e) { console.error('zammad unreachable', method, path.replace(/\/\d+(?=\/|$)/g, '/N'), e.code || e.name); return null; }
-}
-
-// The ticket, with the visitor as customer (created by Zammad if new). Type web: a message from the site, no mail goes out.
-// Agent notifications are held back: the address is not checked yet, Telegram tells us once it is.
-export async function createTicket(env, fetch, { email, message, lang, page }) {
-  const first = (message.split('\n').find(l => l.trim()) || message).trim();
-  const title = first.length > 80 ? first.slice(0, 79) + '…' : first;
-  const j = await zammadCall(env, fetch, 'POST', '/api/v1/tickets', {
-    title, group: trim(env.ZAMMAD_GROUP) || 'Users', customer_id: `guess:${email}`,
-    article: { subject: title, body: `${message}\n\n(letitflow.tech, ${lang}, ${page || '/'})`, type: 'web', sender: 'Customer',
-      internal: false, content_type: 'text/plain' },
-  }, { 'x-zammad-suppress-notifications': 'true' });
-  return j && j.id && j.number ? { id: j.id, number: String(j.number) } : null;
-}
-export const ticketNote = (env, fetch, id, body) => zammadCall(env, fetch, 'POST', '/api/v1/ticket_articles',
-  { ticket_id: id, subject: 'letitflow.tech contact form', body, content_type: 'text/plain', type: 'note', internal: true });
-// A ticket whose address bounced, or whose summary could not be sent: closed with a note and a tag, kept for the record.
-export async function closeTicket(env, fetch, id, why) {
-  const done = await zammadCall(env, fetch, 'PUT', `/api/v1/tickets/${id}`, { state: 'closed',
-    article: { subject: 'letitflow.tech contact form', body: why, content_type: 'text/plain', type: 'note', internal: true } });
-  await zammadCall(env, fetch, 'POST', '/api/v1/tags/add', { item: 'not-verified', object: 'Ticket', o_id: id });
-  return !!done;
-}
-
 async function count(store, key, max) {
   const n = ((await store.get(key, { type: 'json' })) || {}).n || 0;
   return { key, n, over: n >= max };
@@ -195,37 +158,25 @@ export async function handleContact(data, { env, fetch, dns, store, ip, now = Da
   // a domain that takes no mail is refused even without the Microsoft settings (the mailbox itself is checked by the summary)
   if ((await receivesMail(email.split('@')[1].toLowerCase(), dns)) === false) return [400, { ok: false, error: 'domain' }];
   if (!mailReady(env)) {
-    const tk = zammadReady(env) ? await createTicket(env, fetch, { email, message, lang, page }) : null;
-    if (!trim(env.TELEGRAM_BOT_TOKEN) || !trim(env.TELEGRAM_CHAT_ID)) {
-      if (tk) return [200, { ok: true }];
-      return zammadReady(env) ? [502, { ok: false, error: 'send' }] : [503, { ok: false, error: 'setup' }];
-    }
-    const t = await telegram(env, `Message from letitflow.tech (${lang}, ${page || '/'}${tk ? `, ticket ${tk.number}` : ''})\nReply to: ${email}`
-      + `${tk ? '\n' + ticketLink(env, tk.id) : ''}\n\n${message}`, fetch);
-    return t.ok || tk ? [200, { ok: true }] : [502, { ok: false, error: t.error }];   // with a ticket the message is safe in Zammad
+    if (!trim(env.TELEGRAM_BOT_TOKEN) || !trim(env.TELEGRAM_CHAT_ID)) return [503, { ok: false, error: 'setup' }];
+    const t = await telegram(env, `Message from letitflow.tech (${lang}, ${page || '/'})\nReply to: ${email}\n\n${message}`, fetch);
+    return t.ok ? [200, { ok: true }] : [502, { ok: false, error: t.error }];
   }
   const d = day(now), counters = [await count(store, `count/${d}/all`, LIMITS.all), await count(store, `count/${d}/a/${sha(email.toLowerCase())}`, LIMITS.address)];
   if (ip) counters.push(await count(store, `count/${d}/i/${sha(ip)}`, LIMITS.ip));
   if (counters.some(c => c.over)) return [429, { ok: false, error: 'limit' }];
   const token = await graphToken(env, fetch);
   if (!token) return [502, { ok: false, error: 'send' }];
-  // the ticket comes first, so that the summary can give its number (without Zammad, a random reference)
-  const tk = zammadReady(env) ? await createTicket(env, fetch, { email, message, lang, page }) : null;
-  const ref = tk ? tk.number : newRef(), key = `pending/${now}-${ref}`, hook = tk ? ticketHook(env) : '';
-  await store.setJSON(key, { ts: now, ref, email, message, lang, page, ...(tk ? { ticket: tk, hook } : {}) });
-  const s = await sendRecap(env, fetch, token, email, recap(lang, message, ref, hook));
-  if (!s.ok) {
-    await store.delete(key);
-    if (tk) await closeTicket(env, fetch, tk.id, s.error === 'email'
-      ? 'Microsoft refused this address, so no summary was sent. The visitor was asked to check the address. Not verified.'
-      : 'The summary could not be sent (Microsoft error). The visitor was asked to try again. Not verified.');
-    return [s.error === 'email' ? 400 : 502, { ok: false, error: s.error }];
-  }
+  const ref = newRef(), key = `pending/${now}-${ref}`;
+  await store.setJSON(key, { ts: now, ref, email, message, lang, page });
+  const s = await sendRecap(env, fetch, token, email, recap(lang, message, ref));
+  if (!s.ok) { await store.delete(key); return [s.error === 'email' ? 400 : 502, { ok: false, error: s.error }]; }
   for (const c of counters) await store.setJSON(c.key, { n: c.n + 1 });
   return [200, { ok: true, recap: true }];   // recap: the page tells the visitor to look for the summary
 }
 
-// Scheduled every 5 minutes: messages whose summary was not returned after WAIT_MS go to Telegram, bounced ones are dropped.
+// Scheduled every 5 minutes: messages whose summary was not returned after WAIT_MS are copied to support@ and told on Telegram,
+// bounced ones are dropped. A step that fails is tried again at the next run, and a step done is never done twice.
 export async function processPending({ env, fetch, store, now = Date.now() }) {
   const done = { sent: 0, bounced: 0, waiting: 0, dropped: 0, failed: 0 };
   const { blobs } = await store.list({ prefix: 'pending/' });
@@ -238,25 +189,22 @@ export async function processPending({ env, fetch, store, now = Date.now() }) {
     const ndr = token && await bounces(env, fetch, token, Math.min(...due.map(([, v]) => v.ts)) - 60000);
     for (const [key, v] of due) {
       const age = Math.round((now - v.ts) / 60000);
-      // with a ticket the subject carried [Ticket#31007]: the closing bracket keeps 31007 from matching 310071
-      const mark = (v.hook ? `${v.hook}${v.ref}]` : v.ref).toLowerCase();
-      if (ndr && ndr.some(t => t.includes(mark) || t.includes(v.email.toLowerCase()))) {
-        if (v.ticket && zammadReady(env)) await closeTicket(env, fetch, v.ticket.id,
-          `The summary sent to ${v.email} came back undeliverable: this address does not receive mail. Nothing was sent to Telegram.`);
+      if (ndr && ndr.some(t => t.includes(v.ref.toLowerCase()) || t.includes(v.email.toLowerCase()))) {
         await store.delete(key); done.bounced++; console.log('summary returned, message dropped', v.ref); continue;
       }
       if (!ndr && now - v.ts < BLIND_MS) { done.failed++; continue; }   // the inbox could not be read: try again at the next run
       const check = ndr ? `Address checked: the summary sent to it was not returned after ${age} min`
                         : `Address NOT checked: our inbox could not be read for ${age} min, the summary may have bounced`;
-      // Zammad did not answer when the message came: one more try now (the summary then had a random reference)
-      if (zammadReady(env) && !v.ticket && !v.tried) { v.tried = true; const tk = await createTicket(env, fetch, v); if (tk) v.ticket = tk; }
-      if (v.ticket && zammadReady(env) && !v.noted && await ticketNote(env, fetch, v.ticket.id, check + '.')) v.noted = true;
-      const which = !v.ticket ? `ref. ${v.ref}` : v.hook ? `ticket ${v.ref}` : `ticket ${v.ticket.number}, summary ref. ${v.ref}`;
-      const link = v.ticket ? '\n' + ticketLink(env, v.ticket.id) : zammadReady(env) ? '\nNo ticket: Zammad refused it, see the function log' : '';
-      const t = await telegram(env, `Message from letitflow.tech (${v.lang}, ${v.page || '/'}, ${which})\nReply to: ${v.email}\n${check}${link}\n\n${v.message}`, fetch);
-      if (t.ok) { await store.delete(key); done.sent++; }
-      else if (now - v.ts > DROP_MS) { await store.delete(key); done.dropped++; console.error('message dropped after two days', v.ref); }
-      else { done.failed++; await store.setJSON(key, v); }   // keeps the ticket and the note for the next run
+      const support = trim(env.REPLY_TO), chat = trim(env.TELEGRAM_BOT_TOKEN) && trim(env.TELEGRAM_CHAT_ID);
+      if (support && !v.copied && token && (await sendCopy(env, fetch, token, v, copyMail(v, !!ndr, age))).ok) v.copied = true;
+      if (chat && !v.told && (await telegram(env, `Message from letitflow.tech (${v.lang}, ${v.page || '/'}, ref. ${v.ref})\nReply to: ${v.email}\n${check}`
+        + `${v.copied ? '\nCopied to support@, reply from there' : ''}\n\n${v.message}`, fetch)).ok) v.told = true;
+      if ((support || chat) && (!support || v.copied) && (!chat || v.told)) { await store.delete(key); done.sent++; }
+      else if (now - v.ts > DROP_MS) {
+        await store.delete(key); done.dropped++;
+        console.error('message dropped after two days', v.ref, v.copied ? '(its copy is in support@)' : v.told ? '(it went to Telegram)' : '');
+      }
+      else { done.failed++; await store.setJSON(key, v); }   // keeps what was done, for the next run
     }
   }
   if (due.length && !mailReady(env)) {             // the Microsoft settings were removed: nothing can be checked any more

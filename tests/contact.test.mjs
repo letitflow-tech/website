@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 const base = (process.argv[2] || new URL('..', import.meta.url).href).replace(/\/$/, '');
 const core = await import(base + '/netlify/lib/contact-core.mjs');
-const { handleContact, processPending, recap, receivesMail, WAIT_MS, DROP_MS } = core;
+const { handleContact, processPending, recap, receivesMail, copyMail, WAIT_MS, DROP_MS } = core;
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; }; const eq = (a, b, m) => { assert.deepEqual(a, b, m); n++; };
 const logged = []; console.error = (...a) => logged.push(a.join(' ')); console.log = () => {};
 
@@ -143,99 +143,55 @@ eq((await fnNow(new Request('https://letitflow.tech/api/contact-check', { method
   eq(await core.sendRecap(env2, f2, 'AT', 'anne@lab.fr', { subject: 's', body: 'b' }), { ok: true });
   ok(c2[0].url === 'https://graph.microsoft.com/v1.0/users/noreply%40letitflow.tech/sendMail', c2[0].url);
   eq(JSON.parse(c2[0].opt.body).message.replyTo, [{ emailAddress: { address: 'support@letitflow.tech' } }]); }
-// Zammad: each message becomes a ticket, its number is in the summary, the ticket is closed when the address bounces
-{ const z = { send: 202, sendCode: '', ndr: [], down: false, next: 7 }, zc = [];
-  const res = (status, body) => ({ ok: status >= 200 && status < 300, status, json: async () => body });
-  const f3 = async (url, opt = {}) => {
-    url = String(url); const body = url.startsWith('https://login.') || !opt.body ? null : JSON.parse(opt.body);
-    zc.push({ url, method: opt.method || 'GET', headers: opt.headers || {}, body });
-    if (url.startsWith('https://login.microsoftonline.com/')) return res(200, { access_token: 'AT' });
-    if (url.endsWith('/sendMail')) return res(z.send, z.send === 202 ? {} : { error: { code: z.sendCode } });
-    if (url.includes('/mailFolders/inbox/messages')) return res(200, { value: z.ndr });
-    if (url.startsWith('https://api.telegram.org/')) return res(200, { ok: true });
-    if (url.startsWith('https://lif.zammad.test/api/v1/')) {
-      if (z.down) throw err('ECONNREFUSED');
-      if (url.endsWith('/api/v1/tickets') && opt.method === 'POST') { const id = z.next++; return res(201, { id, number: String(31000 + id) }); }
-      if (/\/api\/v1\/tickets\/\d+$/.test(url) && opt.method === 'PUT') return res(200, { id: +url.split('/').pop() });
-      if (url.endsWith('/api/v1/ticket_articles') && opt.method === 'POST') return res(201, { id: 99 });
-      if (url.endsWith('/api/v1/tags/add') && opt.method === 'POST') return res(201, true);
-    }
-    throw new Error('unexpected ' + url);
-  };
-  const ndrOf = subject => ({ subject, bodyPreview: 'Delivery has failed', singleValueExtendedProperties: [{ id: 'String 0x1a', value: 'REPORT.IPM.Note.NDR' }] });
-  const tgz = () => zc.filter(c => c.url.startsWith('https://api.telegram.org/'));
-  const ZE = { ...MS, MAIL_FROM: 'noreply@letitflow.tech', REPLY_TO: 'support@letitflow.tech', ZAMMAD_URL: ' https://lif.zammad.test/ ', ZAMMAD_TOKEN: ' ZT\n' };
-  const st = makeStore(), zctx = (o = {}) => ({ env: ZE, fetch: f3, dns, store: st, ip: '203.0.113.20', now: T0, ...o });
 
-  // the summary with a ticket: Zammad's hook in the subject, the number in words, in every language
-  const rt = recap('fr', 'Bonjour', '31007', 'Ticket#'); eq(rt.subject, 'Votre demande à Let It Flow [Ticket#31007]');
-  ok(rt.body.includes('nous vous répondrons prochainement. Votre demande porte le numéro 31007.\n\n> Bonjour'), rt.body);
-  for (const L of ['en', 'fr', 'de', 'es', 'it', 'ro']) { const x = recap(L, 'x', '31007', 'Ticket#');
-    ok(x.subject.endsWith(' [Ticket#31007]') && x.body.includes(' 31007.\n\n> x') && !/[;{}]/.test(x.body + x.subject), L + ': ' + x.subject); }
-  eq(recap('fr', 'x', 'K7Q2ZP').subject, 'Votre message à Let It Flow (réf. K7Q2ZP)', 'without Zammad: as before');
-
-  // a message: the ticket first (customer guessed from the address, type web, no agent notification yet), then the summary
-  eq(await handleContact({ email: 'Anne@Lab.fr', message: '\nBonjour, une question sur les dies.\nMerci', lang: 'fr', page: '/fr/' }, zctx()), [200, { ok: true, recap: true }]);
-  const create = zc.find(c => c.url === 'https://lif.zammad.test/api/v1/tickets');
-  eq([create.method, create.headers.authorization, create.headers['x-zammad-suppress-notifications']], ['POST', 'Token token=ZT', 'true']);
-  eq([create.body.customer_id, create.body.group, create.body.title], ['guess:Anne@Lab.fr', 'Users', 'Bonjour, une question sur les dies.']);
-  eq(create.body.article, { subject: 'Bonjour, une question sur les dies.', body: 'Bonjour, une question sur les dies.\nMerci\n\n(letitflow.tech, fr, /fr/)',
-    type: 'web', sender: 'Customer', internal: false, content_type: 'text/plain' });
-  ok(zc.indexOf(create) < zc.findIndex(c => c.url.endsWith('/sendMail')), 'the ticket first, then the summary');
-  const sm = zc.find(c => c.url.endsWith('/sendMail')).body.message;
-  eq(sm.subject, 'Votre demande à Let It Flow [Ticket#31007]'); ok(sm.body.content.includes('Votre demande porte le numéro 31007.'));
-  eq(sm.replyTo, [{ emailAddress: { address: 'support@letitflow.tech' } }]);
-  const pv = JSON.parse([...st.m.entries()].find(([k]) => k.startsWith('pending/'))[1]);
-  eq([pv.ref, pv.ticket, pv.hook], ['31007', { id: 7, number: '31007' }, 'Ticket#']); eq(tgz().length, 0);
-
-  // the address answers: a note in the ticket, Telegram with the ticket and its link, the ticket stays open
-  zc.length = 0; let dz = await processPending({ env: ZE, fetch: f3, store: st, now: T0 + WAIT_MS + 60000 }); eq(dz.sent, 1);
-  const note = zc.find(c => c.url.endsWith('/api/v1/ticket_articles')).body;
-  eq([note.ticket_id, note.type, note.internal, note.body], [7, 'note', true, 'Address checked: the summary sent to it was not returned after 11 min.']);
-  const tz = tgz()[0].body.text;
-  ok(tz.startsWith('Message from letitflow.tech (fr, /fr/, ticket 31007)\nReply to: Anne@Lab.fr\nAddress checked') && tz.endsWith('\nhttps://lif.zammad.test/#ticket/zoom/7\n\nBonjour, une question sur les dies.\nMerci'), tz);
-  ok(!zc.some(c => c.method === 'PUT'), 'a checked ticket stays open');
-
-  // the bounce is found by [Ticket#number], closing bracket included: 31008 is not 310080
-  zc.length = 0; eq((await handleContact({ email: 'nobody@lab.fr', message: 'Bonjour' }, zctx({ now: T0 + 1000 })))[0], 200);
-  z.ndr = [ndrOf('Undeliverable: Votre demande à Let It Flow [Ticket#310080]')];
-  dz = await processPending({ env: ZE, fetch: f3, store: st, now: T0 + WAIT_MS + 2000 }); eq([dz.bounced, dz.sent], [0, 1], '31008 is not 310080');
-  zc.length = 0; eq((await handleContact({ email: 'nobody@lab.fr', message: 'Bonjour' }, zctx({ now: T0 + 3000 })))[0], 200);
-  z.ndr = [ndrOf('Undeliverable: Votre demande à Let It Flow [Ticket#31009]')];
-  dz = await processPending({ env: ZE, fetch: f3, store: st, now: T0 + WAIT_MS + 4000 }); eq([dz.bounced, dz.sent], [1, 0]); z.ndr = [];
-  const put = zc.find(c => c.method === 'PUT'); eq([put.url, put.body.state, put.body.article.internal], ['https://lif.zammad.test/api/v1/tickets/9', 'closed', true]);
-  ok(put.body.article.body.startsWith('The summary sent to nobody@lab.fr came back undeliverable'), put.body.article.body);
-  eq(zc.find(c => c.url.endsWith('/api/v1/tags/add')).body, { item: 'not-verified', object: 'Ticket', o_id: 9 });
-  eq(tgz().length, 0, 'no Telegram for an address that bounced');
-
-  // Microsoft refuses the address: no summary, the visitor is told, the ticket is closed
-  zc.length = 0; z.send = 400; z.sendCode = 'ErrorInvalidRecipients';
-  eq(await handleContact({ email: 'c@lab.fr', message: 'Bonjour' }, zctx()), [400, { ok: false, error: 'email' }]);
-  const put2 = zc.find(c => c.method === 'PUT'); ok(put2 && put2.url.endsWith('/tickets/10') && put2.body.article.body.startsWith('Microsoft refused this address'));
-  z.send = 202; z.sendCode = '';
-
-  // Zammad down when the message comes: random reference in the summary, the ticket is made at the check
-  zc.length = 0; logged.length = 0; z.down = true;
-  eq((await handleContact({ email: 'd@lab.fr', message: 'Zammad en panne', lang: 'fr' }, zctx({ now: T0 + 5000 })))[0], 200);
-  ok(/\(réf\. [A-HJ-NP-Z2-9]{6}\)$/.test(zc.find(c => c.url.endsWith('/sendMail')).body.message.subject), 'Zammad down: a random reference');
-  ok(logged.some(l => l === 'zammad unreachable POST /api/v1/tickets ECONNREFUSED'), logged.join('|')); ok(!logged.join('').includes('ZT'), 'no token in the log');
-  z.down = false; dz = await processPending({ env: ZE, fetch: f3, store: st, now: T0 + WAIT_MS + 6000 }); eq(dz.sent, 1);
-  const tz3 = tgz().at(-1).body.text; ok(/\(fr, \/, ticket 31011, summary ref\. [A-HJ-NP-Z2-9]{6}\)/.test(tz3) && tz3.includes('\nhttps://lif.zammad.test/#ticket/zoom/11\n'), tz3);
-
-  // Telegram down: the ticket and its note are kept for the next run, the note is not written twice
-  zc.length = 0; eq((await handleContact({ email: 'f@lab.fr', message: 'Bonjour' }, zctx({ now: T0 + 7000 })))[0], 200);
-  const f4 = async (url, opt) => String(url).startsWith('https://api.telegram.org/') ? res(502, {}) : f3(url, opt);
-  dz = await processPending({ env: ZE, fetch: f4, store: st, now: T0 + WAIT_MS + 8000 }); eq(dz.failed, 1);
-  dz = await processPending({ env: ZE, fetch: f3, store: st, now: T0 + WAIT_MS + 308000 }); eq(dz.sent, 1);
-  eq(zc.filter(c => c.url.endsWith('/api/v1/ticket_articles')).length, 1, 'one note only');
-
-  // without Microsoft: the ticket, then Telegram; Zammad alone is enough, nothing working is an error
-  zc.length = 0; const ZO = { ZAMMAD_URL: 'https://lif.zammad.test', ZAMMAD_TOKEN: 'ZT' };
-  eq(await handleContact({ email: 'e@lab.fr', message: 'Sans Microsoft' }, { env: { ...TG, ...ZO }, fetch: f3, dns, store: makeStore() }), [200, { ok: true }]);
-  eq(tgz()[0].body.text, 'Message from letitflow.tech (en, /, ticket 31013)\nReply to: e@lab.fr\nhttps://lif.zammad.test/#ticket/zoom/13\n\nSans Microsoft');
-  eq(await handleContact({ email: 'e@lab.fr', message: 'Zammad seul' }, { env: ZO, fetch: f3, dns, store: makeStore() }), [200, { ok: true }]);
-  z.down = true; eq(await handleContact({ email: 'e@lab.fr', message: 'Bonjour' }, { env: ZO, fetch: f3, dns, store: makeStore() }), [502, { ok: false, error: 'send' }]);
-  z.down = false;
-  zc.length = 0; await core.createTicket(ZE, f3, { email: 'g@lab.fr', message: 'x'.repeat(100), lang: 'en', page: '' });
-  eq(zc[0].body.title, 'x'.repeat(79) + '…', 'long first line: the title is cut'); }
+// the copy in support@: after the check, under the summary's subject, with the visitor as reply address
+{ const E = { ...MS, MAIL_FROM: 'noreply@letitflow.tech', REPLY_TO: 'support@letitflow.tech' };
+  const copies = () => mails().filter(c => JSON.parse(c.opt.body).message.toRecipients[0].emailAddress.address === 'support@letitflow.tech');
+  const pending = st => [...st.m.entries()].filter(([k]) => k.startsWith('pending/')).map(([, v]) => JSON.parse(v));
+  let st = makeStore(); calls.length = 0; logged.length = 0;
+  const cx = (o = {}) => ({ env: E, fetch, dns, store: st, ip: '203.0.113.9', now: T0, ...o });
+  eq((await handleContact({ email: 'Anne@Lab.fr', message: 'Bonjour,\nune question.', lang: 'de', page: '/de/' }, cx()))[0], 200);
+  eq(copies().length, 0, 'no copy before the address is checked');
+  const rf = pending(st)[0].ref, summary = JSON.parse(mails()[0].opt.body).message;
+  let dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 60000 }); eq([dd.sent, dd.failed], [1, 0]);
+  eq(copies().length, 1); const cp = JSON.parse(copies()[0].opt.body);
+  ok(copies()[0].url === 'https://graph.microsoft.com/v1.0/users/noreply%40letitflow.tech/sendMail', copies()[0].url);
+  eq(cp.message.subject, summary.subject, 'same subject as the summary: one conversation in Outlook');
+  eq(cp.message.subject, `Ihre Nachricht an Let It Flow (Ref. ${rf})`);
+  eq(cp.message.replyTo, [{ emailAddress: { address: 'Anne@Lab.fr' } }], 'Reply writes to the visitor'); eq(cp.saveToSentItems, false);
+  const cb = cp.message.body.content;
+  ok(cb.includes('De : Anne@Lab.fr\nRéf. ' + rf) && cb.includes('Langue : de, page /de/') && cb.includes('n’est pas revenu après 11 min'), cb);
+  ok(cb.endsWith('----\n\nBonjour,\nune question.'), cb); ok(!cb.includes(';'), 'no semicolon in the copy');
+  ok(JSON.parse(tg().at(-1).opt.body).text.includes('Copied to support@, reply from there'));
+  eq(pending(st).length, 0);
+  // Microsoft refuses the copy: Telegram is told once, the copy is tried again at the next run
+  calls.length = 0; eq((await handleContact({ email: 'b@lab.fr', message: 'Bonjour' }, cx()))[0], 200); net.send = 500;
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS }); eq([dd.sent, dd.failed], [0, 1]);
+  eq(tg().length, 1); ok(!JSON.parse(tg()[0].opt.body).text.includes('Copied'), 'not said to be copied');
+  eq([pending(st)[0].told, pending(st)[0].copied], [true, undefined]); ok(logged.some(l => l.startsWith('microsoft refused the copy 500')), logged.join('|'));
+  net.send = 202; dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 300000 }); eq(dd.sent, 1);
+  eq(copies().length, 2, 'refused once, then sent'); eq(tg().length, 1, 'Telegram not told twice'); eq(pending(st).length, 0);
+  // Telegram refuses: the copy is not sent twice
+  calls.length = 0; eq((await handleContact({ email: 'c@lab.fr', message: 'Bonjour' }, cx()))[0], 200); net.telegram = false;
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS }); eq([dd.sent, dd.failed, copies().length], [0, 1, 1]);
+  net.telegram = true; dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS + 300000 }); eq([dd.sent, copies().length, tg().length], [1, 1, 2], 'Telegram refused once, then told');
+  // without Telegram the copy is enough
+  const E2 = { ...E, TELEGRAM_BOT_TOKEN: '', TELEGRAM_CHAT_ID: '' }; calls.length = 0;
+  eq((await handleContact({ email: 'd@lab.fr', message: 'Bonjour' }, cx({ env: E2 })))[0], 200);
+  dd = await processPending({ env: E2, fetch, store: st, now: T0 + WAIT_MS }); eq([dd.sent, copies().length, tg().length], [1, 1, 0]);
+  // with neither support@ nor Telegram the message waits, then is dropped after two days
+  const E3 = { ...E2, REPLY_TO: '' }; calls.length = 0;
+  eq((await handleContact({ email: 'e@lab.fr', message: 'Bonjour' }, cx({ env: E3 })))[0], 200);
+  dd = await processPending({ env: E3, fetch, store: st, now: T0 + WAIT_MS }); eq([dd.sent, dd.failed], [0, 1]); eq(pending(st).length, 1);
+  dd = await processPending({ env: E3, fetch, store: st, now: T0 + DROP_MS + 1 }); eq(dd.dropped, 1); eq(copies().length, 0);
+  // a bounce: no copy; an inbox unreadable for 30 min: the copy says the address is not checked
+  calls.length = 0; eq((await handleContact({ email: 'nobody@lab.fr', message: 'Bonjour' }, cx()))[0], 200);
+  net.ndr = [{ subject: 'Undeliverable: Your message to Let It Flow (ref. ' + pending(st)[0].ref + ')', bodyPreview: '',
+    singleValueExtendedProperties: [{ id: 'String 0x1a', value: 'REPORT.IPM.Note.NDR' }] }];
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + WAIT_MS }); eq([dd.bounced, copies().length, tg().length], [1, 0, 0]); net.ndr = [];
+  eq((await handleContact({ email: 'f@lab.fr', message: 'Bonjour' }, cx()))[0], 200); net.inbox = 500;
+  dd = await processPending({ env: E, fetch, store: st, now: T0 + core.BLIND_MS }); eq(dd.sent, 1); net.inbox = 200;
+  ok(JSON.parse(copies()[0].opt.body).message.body.content.includes('Adresse NON vérifiée : notre boîte d’envoi n’a pas pu être lue pendant 30 min'));
+  eq(copyMail({ lang: 'xx', message: 'Hi', ref: 'R', email: 'a@b.c' }, true, 10).subject, 'Your message to Let It Flow (ref. R)');
+}
 console.info(`contact form: ${n} checks ok`);

@@ -1,6 +1,6 @@
 // POST /api/contact: the contact form of letitflow.tech. The path of a message is described in netlify/lib/contact-core.mjs.
 // Environment variables in Netlify: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, and for the summary mail MS_TENANT_ID, MS_CLIENT_ID,
-// MS_CLIENT_SECRET, MAIL_FROM (noreply@letitflow.tech), REPLY_TO (support@letitflow.tech), and for the tickets ZAMMAD_URL, ZAMMAD_TOKEN.
+// MS_CLIENT_SECRET, MAIL_FROM (noreply@letitflow.tech), REPLY_TO (support@letitflow.tech: replies go there, and checked messages are copied there).
 import { Resolver } from 'node:dns/promises';
 import { handleContact } from '../lib/contact-core.mjs';
 import { contactStore } from '../lib/store.mjs';

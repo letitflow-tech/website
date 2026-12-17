@@ -28,7 +28,9 @@ Contact on the site: support@letitflow.tech only (never a personal phone number)
 
 ## Contact form
 
-The form posts to `/api/contact` ([netlify/functions/contact.mjs](netlify/functions/contact.mjs), logic in [netlify/lib/contact-core.mjs](netlify/lib/contact-core.mjs)). The address is checked (format, then the domain's mail servers). With Zammad set up, the message becomes a ticket at once. A summary is mailed to the visitor from noreply@letitflow.tech through Microsoft Graph, with the ticket number in words and Zammad's hook in the subject (`[Ticket#31007]`), so the visitor's reply to support@ joins the same ticket. The message waits in Netlify Blobs. Every 5 minutes on the live site, [contact-check.mjs](netlify/functions/contact-check.mjs) looks for a non-delivery report in the noreply@ inbox: none after 10 minutes and the message goes to Telegram, with the ticket link, and a note in the ticket says the address was checked. A bounce drops it and closes its ticket (tag `not-verified`). If the inbox cannot be read for 30 minutes, the message goes to Telegram marked as not checked. On a deploy preview, where scheduled functions do not run, `POST /api/contact-check` runs the same check by hand. Tests: `npm test`.
+The form posts to `/api/contact` ([netlify/functions/contact.mjs](netlify/functions/contact.mjs), logic in [netlify/lib/contact-core.mjs](netlify/lib/contact-core.mjs)). The address is checked (format, then the domain's mail servers), a summary is mailed to the visitor from noreply@letitflow.tech through Microsoft Graph (replies go to support@), and the message waits in Netlify Blobs. Every 5 minutes on the live site, [contact-check.mjs](netlify/functions/contact-check.mjs) looks for a non-delivery report in the noreply@ inbox: none after 10 minutes and the message is copied to support@ and told on Telegram, a bounce drops it. If the inbox cannot be read for 30 minutes, the message is passed on marked as not checked.
+
+Each request is numbered by the reference in the summary's subject (`ref. K7Q2MX`, 6 characters). The copy in support@ has the same subject, so Outlook keeps it in one conversation with the visitor's replies, and its reply address is the visitor's: answering the copy writes to the visitor, reference included. Flag the conversation to follow it, and clear the flag once it is answered. Mails sent straight to support@ get no reference. On a deploy preview, where scheduled functions do not run, `POST /api/contact-check` runs the same check by hand. Tests: `npm test`.
 
 Environment variables (Netlify → Site configuration → Environment variables, scope Functions), never in this repository:
 
@@ -38,12 +40,9 @@ Environment variables (Netlify → Site configuration → Environment variables,
 | `MS_TENANT_ID`, `MS_CLIENT_ID` | the Directory (tenant) ID and the Application (client) ID of the app registration below |
 | `MS_CLIENT_SECRET` | its client secret (it expires: note the date) |
 | `MAIL_FROM` | `noreply@letitflow.tech`, a shared mailbox (no licence, no sign-in) that sends the summaries and receives their bounces |
-| `REPLY_TO` | `support@letitflow.tech`, where the visitor's reply to the summary goes |
-| `ZAMMAD_URL` | the Zammad instance, e.g. `https://letitflow.zammad.com` |
-| `ZAMMAD_TOKEN` | a token of an agent account (Profile → Token Access, permission `ticket.agent` only) |
-| `ZAMMAD_GROUP`, `ZAMMAD_HOOK` | optional, only if changed in Zammad: the group of new tickets (default `Users`) and the ticket hook (default `Ticket#`) |
+| `REPLY_TO` | `support@letitflow.tech`, where the visitor's reply to the summary goes, and where each checked message is copied |
 
-Without the four `MS_*`/`MAIL_FROM` values the address is still checked (format, then the domain's mail servers), then the message goes straight to Telegram. Only the summary e-mail can show that the mailbox itself exists. If Zammad does not answer when a message comes, the summary keeps a random reference and the ticket is made at the check; without the `ZAMMAD_*` values nothing changes.
+Without the four `MS_*`/`MAIL_FROM` values the address is still checked (format, then the domain's mail servers), then the message goes straight to Telegram. Only the summary e-mail can show that the mailbox itself exists.
 
 Microsoft setup, by the tenant admin:
 
@@ -59,9 +58,3 @@ Test-ServicePrincipalAuthorization -Identity <enterprise app object id> -Resourc
 ```
 
 The rights take 30 minutes to 2 hours to apply. The app can then send and read in noreply@ only: support@ and every other mailbox stay out of its reach.
-
-Zammad setup (hosted, data centre in Germany):
-
-1. support@ is connected in Zammad under Channels → Microsoft 365 Graph Email, with its own app registration (delegated permissions `offline_access`, `openid`, `profile`, `Mail.ReadWrite`, `Mail.Send`, redirect URI given by Zammad). Keep the messages on the server, so Outlook still has them.
-2. Manage → Trigger: the auto reply trigger must not fire for tickets of type `web`, which the form creates: the form's summary already gives the number. Mails sent straight to support@ still get Zammad's auto reply.
-3. The token in `ZAMMAD_TOKEN` belongs to an agent and has `ticket.agent` only: it can create, update and close tickets, not delete them or change settings.
