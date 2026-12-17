@@ -61,7 +61,7 @@ RO = {
     'hiw-l-axis':          'Axa de inserție',
     'hiw-l-under':         'Retenție',
     'hiw-l-debris':        'Sânge, salivă sau gingie',
-    'hiw-l-gumline':       'Gingie peste limită',
+    'hiw-l-gumline':       'Gingie peste\nlimită',
     'hiw-l-block':         'Retenție umplută',
     'team-title':          'Creat de un medic dentist și un inginer specializat în IA',
     'team-sub':            'Experiența clinică în stomatologie decide ce automatizăm. Cercetarea noastră în viziune computerizată 3D și învățare profundă geometrică face ca totul să funcționeze.',

@@ -328,12 +328,15 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .hiw .section-title { max-width: 16em; }
 .wf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 32px; }
 .wf-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: 3px; padding: 12px 12px 18px; }
-.wf-fig { position: relative; aspect-ratio: 600 / 371; background: var(--mist); border-radius: 2px; overflow: hidden; }
+.wf-fig { position: relative; aspect-ratio: 600 / 371; background: var(--mist); border-radius: 2px; overflow: hidden; container-type: inline-size; }
 .wf-txt { padding: 14px 4px 0; }
 .wf-tag { display: inline-block; margin-bottom: 6px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 2px; font-size: 13px; font-weight: 700; color: var(--blue); }
 .wf-txt h3 { font-size: 20px; line-height: 1.15; font-weight: 800; font-stretch: 75%; color: var(--navy); }
 .wf-txt p:not(.wf-tag) { margin-top: 6px; font-size: 16px; line-height: 1.45; max-width: 52ch; }
-.sec-lbl { position: absolute; transform: translateY(-50%); padding: 1px 5px; background: var(--white); border-radius: 2px; font-size: 14px; font-weight: 700; line-height: 1.2; color: var(--navy); max-width: 40%; hyphens: auto; }
+/* labels scale with the drawing and never break by themselves: the white box is the text and its padding, nothing more */
+.sec-lbl { position: absolute; transform: translateY(-50%); padding: 0.07em 0.36em; background: var(--white); border-radius: 2px; font-size: 14px; font-size: clamp(9px, 2.84cqi, 14px); font-weight: 700; line-height: 1.2; color: var(--navy); white-space: nowrap; }
+.sec-lbl[data-i18n="hiw-l-gumline"] { white-space: pre; }
+@container (max-width: 320px) { .sec-lbl { white-space: pre; } }   /* line breaks written in the text (\n) apply here only */
 .sec-lbl--rm { color: #c81e1b; } .sec-lbl--add { color: #13864a; } .sec-lbl--gap { color: var(--blue); }
 .sec-art { width: 100%; height: auto; display: block; overflow: hidden; }
 .sec-art path { stroke-linecap: round; stroke-linejoin: round; }
@@ -378,7 +381,6 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
   .wf { display: flex; gap: 12px; margin: 20px -20px 0; padding: 0 20px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .wf::-webkit-scrollbar { display: none; }
   .wf-card { flex: 0 0 84%; scroll-snap-align: start; padding: 10px 10px 16px; }
-  .sec-lbl { font-size: 10px; padding: 0 3px; }
   .wf-tag { font-size: 12px; }
   .wf-txt h3 { font-size: 18px; }
   .wf-txt p { font-size: 15px; }
