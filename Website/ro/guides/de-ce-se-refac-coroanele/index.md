@@ -2,7 +2,7 @@
 title: "De ce se refac coroanele? | Let It Flow"
 description: "Aproximativ una din zece coroane se întoarce în laborator, de cele mai multe ori pentru că marginea ei nu se închide pe dinte. Ce arată studiile, de unde vine eroarea și cât costă."
 url: https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/
-language: en
+language: ro
 ---
 
 [Let It Flow](https://letitflow.tech/ro/) / [Ghiduri](https://letitflow.tech/ro/guides/) / De ce se refac coroanele?

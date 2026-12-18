@@ -2,7 +2,7 @@
 title: "Perché le corone vengono rifatte? | Let It Flow"
 description: "Circa una corona su dieci torna al laboratorio, il più delle volte perché il suo margine non chiude sul dente. Cosa mostrano gli studi, da dove viene l’errore e quanto costa."
 url: https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/
-language: en
+language: it
 ---
 
 [Let It Flow](https://letitflow.tech/it/) / [Guide](https://letitflow.tech/it/guides/) / Perché le corone vengono rifatte?

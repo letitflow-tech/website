@@ -2,7 +2,7 @@
 title: "¿Por qué se rehacen las coronas? | Let It Flow"
 description: "Alrededor de una de cada diez coronas vuelve al laboratorio, casi siempre porque su borde no cierra sobre el diente. Lo que muestran los estudios, de dónde viene el error y lo que cuesta."
 url: https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/
-language: en
+language: es
 ---
 
 [Let It Flow](https://letitflow.tech/es/) / [Guías](https://letitflow.tech/es/guides/) / ¿Por qué se rehacen las coronas?

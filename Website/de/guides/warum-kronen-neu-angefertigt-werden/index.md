@@ -2,7 +2,7 @@
 title: "Warum werden Kronen neu angefertigt? | Let It Flow"
 description: "Etwa jede zehnte Krone geht zurück ins Labor, meist weil ihr Rand nicht auf dem Zahn schließt. Was die Studien zeigen, woher der Fehler kommt und was er kostet."
 url: https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/
-language: en
+language: de
 ---
 
 [Let It Flow](https://letitflow.tech/de/) / [Leitfäden](https://letitflow.tech/de/guides/) / Warum werden Kronen neu angefertigt?

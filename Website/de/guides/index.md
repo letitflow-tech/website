@@ -2,7 +2,7 @@
 title: "Leitfäden für Dentallabore, mit den Studien | Let It Flow"
 description: "Leitfäden für Dentallabore, jeder auf veröffentlichte Studien gestützt."
 url: https://letitflow.tech/de/guides/
-language: en
+language: de
 ---
 
 [Let It Flow](https://letitflow.tech/de/) / Leitfäden

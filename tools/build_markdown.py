@@ -172,7 +172,8 @@ def build():
     import build_guides   # guide pages: their head already links the Markdown version
     for path in build_guides.paths():
         page = SITE / path.strip("/") / "index.html"
-        lang = "fr" if path.startswith("/fr/") else "en"
+        first = path.strip("/").split("/")[0]
+        lang = first if first in LANGS else "en"   # the language is the first segment of the path, English has none
         page.with_suffix(".md").write_text(to_markdown(page.read_text(encoding="utf8"), lang, BASE + path.lstrip("/")),
                                            encoding="utf8", newline="\n")
         done.append(path.lstrip("/") + "index.md")

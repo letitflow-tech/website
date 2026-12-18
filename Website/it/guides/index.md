@@ -2,7 +2,7 @@
 title: "Guide per laboratori odontotecnici, con gli studi | Let It Flow"
 description: "Guide per laboratori odontotecnici, ognuna basata su studi pubblicati."
 url: https://letitflow.tech/it/guides/
-language: en
+language: it
 ---
 
 [Let It Flow](https://letitflow.tech/it/) / Guide

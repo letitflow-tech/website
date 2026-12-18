@@ -2,7 +2,7 @@
 title: "Guías para laboratorios dentales, con los estudios | Let It Flow"
 description: "Guías para laboratorios dentales, cada una basada en estudios publicados."
 url: https://letitflow.tech/es/guides/
-language: en
+language: es
 ---
 
 [Let It Flow](https://letitflow.tech/es/) / Guías

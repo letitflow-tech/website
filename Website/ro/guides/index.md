@@ -2,7 +2,7 @@
 title: "Ghiduri pentru laboratoarele de tehnică dentară, cu studiile | Let It Flow"
 description: "Ghiduri pentru laboratoarele de tehnică dentară, fiecare bazat pe studii publicate."
 url: https://letitflow.tech/ro/guides/
-language: en
+language: ro
 ---
 
 [Let It Flow](https://letitflow.tech/ro/) / Ghiduri
