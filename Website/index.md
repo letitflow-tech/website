@@ -141,6 +141,10 @@ Cologne, March 16 to 20, **hall 2.2, stand C078**
 
 If you would like to talk before the fair, [write to us](mailto:support@letitflow.tech).
 
+## Read our publications
+
+[Why are crowns remade? One crown in twenty goes back to the lab, most often because its margin does not close on the tooth. What the studies show, and what it costs. Read more](https://letitflow.tech/guides/crown-remakes-margin/)
+
 ## Become a development partner lab
 
 Test Let It Flow on your own scans before the launch and take part in its development. Built with you, it will match the way your lab works, and you will receive preferential terms at release.

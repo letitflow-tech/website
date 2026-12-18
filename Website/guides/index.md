@@ -19,9 +19,9 @@ How accurate is automatic margin line detection? What published studies measured
 
 We cross-checked 28 studies on intraoral scanners and subgingival margins. What is established, how large the error gets, and what is still unmeasured.
 
-## [Why crowns are remade, and the part the margin plays](https://letitflow.tech/guides/crown-remakes-margin/)
+## [Why are crowns remade?](https://letitflow.tech/guides/crown-remakes-margin/)
 
-How often crowns are remade and why, according to published studies, what labs are told about the margin, and where Let It Flow fits in.
+About one crown in ten goes back to the lab, most often because its margin does not close on the tooth. What the studies show, where the error comes from, and what it costs.
 
 ## [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
 

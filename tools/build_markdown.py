@@ -43,7 +43,9 @@ def inl(c, base, in_link=False):
     if c.name == "br":
         return "\n"
     if c.name == "img":
-        return c.get("alt", "") if in_link else ""
+        if in_link:
+            return c.get("alt", "")
+        return figure_img(c, base)
     if c.name == "a" and c.get("href"):
         text = squash(inline(c, base, True)).replace("\n", " ")
         href = c["href"] if c["href"].startswith(("http", "mailto:")) else urljoin(base, c["href"])
@@ -53,6 +55,12 @@ def inl(c, base, in_link=False):
     if c.name in ("em", "i"):
         t = squash(inline(c, base, in_link)); return f"*{t}*" if t else ""
     return inline(c, base, in_link)
+
+
+def figure_img(img, base):
+    """A guide figure (its alt text describes it for readers who cannot see it) as a Markdown image, other images dropped."""
+    src, alt = img.get("src", ""), squash(img.get("alt", "")).replace("\n", " ")
+    return f"![{alt}]({urljoin(base, src)})" if alt and src.startswith("/img/guides/") else ""
 
 
 def inline(el, base, in_link=False):
@@ -72,8 +80,13 @@ def blocks(el, base, top=False):
     if skipped(el, top):
         return []
     n = el.name
-    if n in ("img", "picture"):
+    if n == "img":
+        t = figure_img(el, base); return [t] if t else []
+    if n == "picture":
         return []
+    if "gbar" in (el.get("class") or []):   # one bar of a chart: its label, then its value
+        lab, val = el.find(class_="gbar-label"), el.find(class_="gbar-val")
+        return [f"{squash(inline(lab, base))}: {squash(inline(val, base))}"] if lab and val else []
     if "footer-map" in (el.get("class") or []):   # the address is a link to the map: the address, then the link
         cta = el.find(class_="footer-map-cta"); label = squash(cta.get_text()) if cta else "Map"
         if cta: cta.extract()

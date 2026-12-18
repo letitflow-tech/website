@@ -9,17 +9,28 @@ Returns the list of (url, alternates) for sitemap.xml and the paths for the Mark
 Files are written with LF line endings, also on Windows.
 """
 import json
+import re
 from datetime import date
 from html import escape as _esc
 from pathlib import Path
 
-from guide_figures import figure, hero, strings
+from guide_figures import compare, figure, hero, strings
 from guides_content import GUIDES, INDEX, UI
 
 SITE = Path(__file__).resolve().parent.parent / "Website"
 BASE = "https://letitflow.tech"
-LANGS = ["en", "fr"]
-LOCALES = {"en": "en_GB", "fr": "fr_FR"}
+LANGS = ["en", "fr", "de", "es", "it", "ro"]
+LOCALES = {"en": "en_GB", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT", "ro": "ro_RO"}
+
+
+def glangs(g):
+    """The languages a guide is written in."""
+    return [l for l in LANGS if l in g]
+
+
+def ilangs():
+    """The languages with at least one guide, each with its own index."""
+    return [l for l in LANGS if any(l in g for g in GUIDES)]
 
 
 def esc(t):
@@ -38,8 +49,16 @@ def guide_path(g, lang):
     return f"{index_path(lang)}{g[lang]['slug']}/"
 
 
+CITE = {}   # url -> reference number, set while a page with numbered references is built
+
+
 def para(t):
-    """A paragraph. Text in [label](url) form becomes a link; everything else is escaped."""
+    """A paragraph. Text in [label](url) form becomes a link; everything else is escaped.
+    On a page whose studies are listed only at the end, a bracket of study links is left out of the text."""
+    if CITE:
+        t = re.sub(r"\s?\(((?:\[[^\]]*\]\(https?://[^)\s]*\)(?:,\s*)?)+)\)",
+                   lambda m: "\x00" + "|".join(re.findall(r"\]\((https?://[^)\s]*)\)", m.group(1))) + "\x01", t)
+        t = claim_links(t)
     out, rest = [], t
     while "](" in rest and "[" in rest:
         a = rest.index("[")
@@ -51,6 +70,30 @@ def para(t):
         out.append(f'<a href="{esc(href)}"' + (' rel="noopener"' if ext else "") + f">{esc(rest[a + 1:b])}</a>")
         rest = rest[c + 1:]
     out.append(esc(rest))
+    html = "".join(out).replace("<a href=\"\x02", "<a class=\"cite-link\" rel=\"noopener\" href=\"")
+    if CITE:
+        html = re.sub("\x00[^\x01]*\x01", "", html)   # the studies are listed at the end of the page only
+    return html
+
+
+def claim_links(t):
+    """The claim a study supports becomes a link to that study: the words from the start of the sentence
+    (or the end of the previous cited claim) up to its citation, which itself is dropped from the text.
+    The link keeps the look of the text around it (class cite-link)."""
+    out, start = [], 0
+    for m in re.finditer("\x00([^\x01]*)\x01", t):
+        seg = t[start:m.start()]
+        cut = max(seg.rfind(". "), seg.rfind("? "), seg.rfind("! "), seg.rfind(": "))
+        head, claim = (seg[:cut + 2], seg[cut + 2:]) if cut >= 0 else ("", seg)
+        lead = len(claim) - len(claim.lstrip(" ,"))
+        head, claim = head + claim[:lead], claim[lead:]
+        url = m.group(1).split("|")[0]
+        if claim and not re.search(r"[\[\]]", claim):
+            out.append(f"{head}[{claim}](\x02{url})")
+        else:
+            out.append(seg)
+        start = m.end()
+    out.append(t[start:])
     return "".join(out)
 
 
@@ -59,6 +102,8 @@ def texts(ps):
     for p in ps:
         if isinstance(p, dict) and "figure" in p:
             yield from strings(p["figure"])
+        elif isinstance(p, dict) and "buttons" in p:
+            continue
         elif isinstance(p, dict):
             tb = p["table"]
             yield tb["caption"]
@@ -75,6 +120,8 @@ def block(p):
         return f"  <p>{para(p)}</p>"
     if "figure" in p:
         return figure(p["figure"], para)
+    if "buttons" in p:   # the call to action: one link styled as the site's buttons each
+        return '  <p class="guide-buttons">' + "".join(f'<a class="btn btn-{k} btn-lg" href="{esc(h)}">{esc(l)}</a>' for l, h, k in p["buttons"]) + "</p>"
     tb = p["table"]
     rows = "".join("<tr>" + "".join(f"<td>{para(c)}</td>" for c in r) + "</tr>" for r in tb["rows"])
     head = "".join(f'<th scope="col">{para(c)}</th>' for c in tb["head"])
@@ -191,7 +238,7 @@ def crumbs(lang, items):
 def guide_page(g, lang, updated):
     t, u = g[lang], UI[lang]
     path = guide_path(g, lang)
-    alternates = [(l, guide_path(g, l)) for l in LANGS]
+    alternates = [(l, guide_path(g, l)) for l in glangs(g)]
     crumb_data, crumb_nav = crumbs(lang, [(u["home-name"], home(lang)), (u["guides"], index_path(lang)), (t["h1"], path)])
     article = {"@context": "https://schema.org", "@type": "Article", "@id": BASE + path + "#article",
                "headline": t["h1"], "description": t["description"], "inLanguage": lang, "url": BASE + path,
@@ -203,9 +250,15 @@ def guide_page(g, lang, updated):
            "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q,
                                                "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in t["faq"]]}
     h = head(lang, t["title"], t["description"], path, alternates, [article, faq, crumb_data])
-    body = [f'<main class="legal-page guide-page" id="main">', f"  {crumb_nav}", f'  <h1>{esc(t["h1"])}</h1>',
-            f'  <p class="legal-updated">{esc(u["updated"])} {esc(u["date"](updated))}</p>']
-    if t.get("hero"):
+    wide = " guide-wide" if t.get("hero", {}).get("compare") else ""   # a big title over a wide render
+    stack = bool(wide)   # pages that slide over each other as the reader scrolls
+    if stack:   # the studies quoted, listed only at the end
+        CITE.update({x["url"]: i + 1 for i, x in enumerate(links(t))})
+    body = [f'<main class="legal-page guide-page{" guide-stack" if stack else ""}" id="main">', f"  {crumb_nav}", f'  <h1 class="guide-title{wide}">{esc(t["h1"])}</h1>',
+            f'  <p class="legal-updated{wide}">{esc(u["updated"])} {esc(u["date"](updated))}</p>']
+    if t.get("hero", {}).get("compare"):   # a render the reader drags, wider than the text
+        body.append(compare(dict(t["hero"]["compare"], caption=t["hero"]["caption"]), para, "guide-hero guide-wide"))
+    elif t.get("hero"):
         body.append(hero(t["hero"]["svg"], t["hero"]["caption"], para))
     if t.get("answer"):   # the short answer, first thing after the drawing
         body.append(f'  <p class="guide-answer">{para(t["answer"])}</p>')
@@ -217,39 +270,55 @@ def guide_page(g, lang, updated):
             body += [block(p) for p in paras]
             body.append("  </details>")
             continue
+        if len(s) > 2 and s[2] == "lead":   # no heading: the title opens the first paragraph, in bold, as its first sentence
+            first, more = paras[0], paras[1:]
+            body.append(f'  <p><strong class="glead">{esc(h2)}</strong> {para(first)}</p>')
+            body += [block(p) for p in more]
+            continue
         body.append(f"  <h2>{esc(h2)}</h2>")
         body += [block(p) for p in paras]
+    if stack:   # questions, studies and the other guides make one last page
+        body.append('  <div class="gend">')
     body.append(f'  <h2 id="faq">{esc(u["faq"])}</h2>')
     for q, a in t["faq"]:
         body.append(f'  <details class="faq-item"><summary>{esc(q)}</summary><p>{para(a)}</p></details>')
     body.append(f'  <h2 id="sources">{esc(u["sources"])}</h2>')
     body.append('  <ol class="guide-sources">')
-    body += [f'    <li><a href="{esc(s["url"])}" rel="noopener">{esc(s["name"])}</a></li>' for s in links(t)]
+    body += [f'    <li{f" id=\"ref-{i + 1}\"" if stack else ""}><a href="{esc(s["url"])}" rel="noopener">{esc(s["name"])}</a></li>' for i, s in enumerate(links(t))]
     body.append("  </ol>")
-    body.append(f'  <p class="guide-cta">{para(u["cta"])}</p>')
+    if not stack:
+        body.append(f'  <p class="guide-cta">{para(u["cta"])}</p>')
     others = [o for o in GUIDES if o is not g]
     body.append(f'  <nav class="guide-more" aria-labelledby="more-{g["id"]}"><h2 id="more-{g["id"]}">{esc(u["more"])}</h2><ul>')
-    body += [f'    <li><a href="{guide_path(o, lang)}">{esc(o[lang]["h1"])}</a></li>' for o in others]
+    body += [f'    <li><a href="{guide_path(o, ol)}"' + ("" if ol == lang else f' hreflang="{ol}"') + f'>{esc(o[ol]["h1"])}</a></li>'
+             for o in others for ol in [lang if lang in o else "en"]]   # a guide not yet in this language: its English page
     body.append("  </ul></nav>")
+    if stack:
+        body.append("  </div>")
+        CITE.clear()
     body.append("</main>")
+    if any('class="gcmp"' in b for b in body):
+        body.append("<script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})})</script>")
     return h + "\n".join(body) + "\n" + footer(lang)
 
 
 def index_page(lang, updated):
     t, u = INDEX[lang], UI[lang]
     path = index_path(lang)
-    alternates = [(l, index_path(l)) for l in LANGS]
+    alternates = [(l, index_path(l)) for l in ilangs()]
     crumb_data, crumb_nav = crumbs(lang, [(u["home-name"], home(lang)), (u["guides"], path)])
     coll = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": BASE + path, "url": BASE + path,
             "name": t["h1"], "inLanguage": lang, "dateModified": updated, "publisher": {"@id": BASE + "/#organization"},
-            "hasPart": [{"@id": BASE + guide_path(g, lang) + "#article"} for g in GUIDES]}
+            "hasPart": [{"@id": BASE + guide_path(g, lang) + "#article"} for g in GUIDES if lang in g]}
     h = head(lang, t["title"], t["description"], path, alternates, [coll, crumb_data])
     body = ['<main class="legal-page guide-page" id="main">', f"  {crumb_nav}", f'  <h1>{esc(t["h1"])}</h1>']
     body += [f"  <p>{para(p)}</p>" for p in t["intro"]]
-    for g in GUIDES:
+    for g in [g for g in GUIDES if lang in g]:
         body.append(f'  <h2><a href="{guide_path(g, lang)}">{esc(g[lang]["h1"])}</a></h2>')
         body.append(f'  <p>{esc(g[lang]["description"])}</p>')
     body.append("</main>")
+    if any('class="gcmp"' in b for b in body):
+        body.append("<script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})})</script>")
     return h + "\n".join(body) + "\n" + footer(lang)
 
 
@@ -263,13 +332,14 @@ def build(updated=None):
     """Writes every guide page and index. Returns [(path, [(lang, path), ...]), ...] for the sitemap."""
     updated = updated or date.today().isoformat()
     pages = []
-    for lang in LANGS:
+    for lang in ilangs():
         write(index_path(lang), index_page(lang, updated))
         for g in GUIDES:
-            write(guide_path(g, lang), guide_page(g, lang, updated))
+            if lang in g:
+                write(guide_path(g, lang), guide_page(g, lang, updated))
     update_llms()
-    pages.append((None, [(l, index_path(l)) for l in LANGS]))
-    pages += [(g["id"], [(l, guide_path(g, l)) for l in LANGS]) for g in GUIDES]
+    pages.append((None, [(l, index_path(l)) for l in ilangs()]))
+    pages += [(g["id"], [(l, guide_path(g, l)) for l in glangs(g)]) for g in GUIDES]
     return pages
 
 
@@ -278,9 +348,9 @@ def update_llms():
     f = SITE / "llms.txt"
     s = f.read_text(encoding="utf8")
     lines = ["## Guides", "", "Each guide answers one question from dental labs with published studies and their DOI. "
-             "English pages first, French pages after. Index: " + BASE + index_path("en") + " and " + BASE + index_path("fr"), ""]
-    for lang in LANGS:
-        lines += [f"- [{g[lang]['h1']}]({BASE}{guide_path(g, lang)}): {g[lang]['description']}" for g in GUIDES]
+             "English pages first, then the other languages. Indexes: " + ", ".join(BASE + index_path(l) for l in ilangs()), ""]
+    for lang in ilangs():
+        lines += [f"- [{g[lang]['h1']}]({BASE}{guide_path(g, lang)}): {g[lang]['description']}" for g in GUIDES if lang in g]
     block = "\n".join(lines) + "\n\n"
     if "## Guides\n" in s:
         a = s.index("## Guides\n"); b = s.index("\n## ", a) + 1
@@ -293,7 +363,7 @@ def update_llms():
 
 def paths():
     """Every guide page path (indexes included), for the Markdown versions and the edge function."""
-    return [index_path(l) for l in LANGS] + [guide_path(g, l) for g in GUIDES for l in LANGS]
+    return [index_path(l) for l in ilangs()] + [guide_path(g, l) for g in GUIDES for l in glangs(g)]
 
 
 if __name__ == "__main__":

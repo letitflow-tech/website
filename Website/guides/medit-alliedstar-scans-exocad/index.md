@@ -61,7 +61,7 @@ Let It Flow will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078
 
 - [Automatic margin line detection on intraoral scans](https://letitflow.tech/guides/margin-line-detection/)
 - [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
-- [Why crowns are remade, and the part the margin plays](https://letitflow.tech/guides/crown-remakes-margin/)
+- [Why are crowns remade?](https://letitflow.tech/guides/crown-remakes-margin/)
 - [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
 - [Die spacer and cement gap in CAD/CAM crowns](https://letitflow.tech/guides/die-spacer-cement-gap/)
 

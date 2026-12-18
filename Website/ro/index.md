@@ -141,6 +141,10 @@ Köln, între 16 și 20 martie, **hala 2.2, standul C078**
 
 Dacă doriți să discutăm înainte de târg, [scrieți-ne](mailto:support@letitflow.tech).
 
+## Citiți publicațiile noastre
+
+[De ce se refac coroanele? Una din douăzeci de coroane se întoarce în laborator, de cele mai multe ori pentru că marginea ei nu se închide pe dinte. Ce arată studiile și cât costă. Citiți mai mult](https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/)
+
 ## Deveniți laborator partener de dezvoltare
 
 Testați Let It Flow pe propriile scanări înainte de lansare și contribuiți la dezvoltarea lui. Dezvoltat împreună cu dumneavoastră, se va potrivi modului în care lucrează laboratorul, iar la lansare veți beneficia de condiții preferențiale.
@@ -163,7 +167,7 @@ SIRET 107 342 354 00019
 - [Dovada](https://letitflow.tech/ro/#demo)
 - [Programați o demonstrație](https://letitflow.tech/ro/#rdv)
 - [Întrebări](https://letitflow.tech/ro/#faq)
-- [Ghiduri (în engleză)](https://letitflow.tech/guides/)
+- [Ghiduri (în engleză)](https://letitflow.tech/ro/guides/)
 - [Acces API](mailto:support@letitflow.tech)
 
 ### Contact

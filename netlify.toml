@@ -130,6 +130,30 @@
     Access-Control-Allow-Origin = "*"
 
 [[headers]]
+  for = "/de/guides/:slug/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/es/guides/:slug/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/it/guides/:slug/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/ro/guides/:slug/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
   for = "/guides/index.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
@@ -142,12 +166,56 @@
     Access-Control-Allow-Origin = "*"
 
 [[headers]]
+  for = "/de/guides/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/es/guides/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/it/guides/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/ro/guides/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
   for = "/guides/*"
   [headers.values]
     Vary = "Accept"
 
 [[headers]]
   for = "/fr/guides/*"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/de/guides/*"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/es/guides/*"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/it/guides/*"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/ro/guides/*"
   [headers.values]
     Vary = "Accept"
 

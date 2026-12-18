@@ -76,6 +76,10 @@
     <loc>https://letitflow.tech/guides/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
@@ -84,6 +88,58 @@
     <loc>https://letitflow.tech/fr/guides/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/de/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/es/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/it/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/ro/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
@@ -124,6 +180,10 @@
     <loc>https://letitflow.tech/guides/crown-remakes-margin/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/couronnes-refaites-limite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
@@ -132,6 +192,58 @@
     <loc>https://letitflow.tech/fr/guides/couronnes-refaites-limite/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/couronnes-refaites-limite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/couronnes-refaites-limite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/couronnes-refaites-limite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/couronnes-refaites-limite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/couronnes-refaites-limite/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>

@@ -184,9 +184,12 @@ def build():
     en_path.write_text(en, encoding="utf8", newline="\n")
     for lang in LANGS[1:]:
         page = localize_paths(set_common(en, lang), lang)
-        if lang not in build_guides.LANGS:   # guides exist in English and French: other languages link to the English ones
+        if lang not in build_guides.ilangs():   # a language without guides links to the English ones
             assert page.count('href="guides/"') == 1
             page = page.replace('href="guides/"', 'href="/guides/"')
+        for g in build_guides.GUIDES:   # the publication cards open the guide in the page's language when it exists
+            if lang in g:
+                page = page.replace(f'href="{build_guides.guide_path(g, "en")}"', f'href="{build_guides.guide_path(g, lang)}"')
         if lang == "ro":  # its hero title has an ă: fetch the latin-ext font early on that page only
             lat = '<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin/>'
             assert page.count(lat) == 1

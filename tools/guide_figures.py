@@ -6,17 +6,20 @@ numbers as the eye. Shapes alone are aria-hidden. Values and labels come written
 formatted here, so French and English keep their own number style.
 
 kinds:
-- bars:   title, rows [[label, value, shown]], max, hi (indexes to colour), note, source
+- bars:   title, rows [[label, value, shown]], max, hi (indexes to colour), alt (the chart told in words, read by
+          screen readers and agents, not shown), note, source
 - waffle: title, items [[label, value per 100, shown]], source
 - dots:   title, total, on, on_label, off_label, source
 - svg:    svg (the drawing, aria-hidden), caption
+- compare: two renders of the same view, a cursor between them. a, b: {src, alt, label, bad}, w, h, pos (cursor
+          start, % from the left), tag: {text, x, y, on} (on = "a" or "b", the image the word points into), caption
 """
 from math import floor
 
 
 def strings(f):
     """The texts of a figure, for the list of studies quoted (links) and checks."""
-    for k in ("title", "note", "source", "caption", "on_label", "off_label"):
+    for k in ("title", "alt", "note", "source", "caption", "on_label", "off_label", "slider"):
         if f.get(k):
             yield f[k]
     for r in f.get("rows", []) + f.get("items", []):
@@ -59,14 +62,36 @@ def _dots(f, para):
             f'<p class="gkey"><span class="gkey-off" aria-hidden="true"></span>{para(f["off_label"])}</p>')
 
 
+def compare(f, para, cls="gfig gfig-cmp"):
+    """Two renders of one view, the second shown right of a cursor the reader drags."""
+    def lab(x, side):
+        return f'<span aria-hidden="true" class="gcmp-lab gcmp-{side}{" gcmp-bad" if x.get("bad") else ""}">{para(x["label"])}</span>'
+    tags = f.get("tags") or ([f["tag"]] if f.get("tag") else [])
+    tag = lambda on: "".join(f'<span aria-hidden="true" class="gcmp-tag{" gcmp-ok" if t.get("ok") else ""}" style="left:{t['x']}%;top:{t['y']}%">{para(t['text'])}</span>'
+                             for t in tags if (t.get("on") == "a") == (on == "a"))
+    a, b = f["a"], f["b"]
+    img = lambda x: (f'<img src="{x["src"]}" alt="{x["alt"]}" width="{f["w"]}" height="{f["h"]}" loading="lazy" decoding="async"/>'
+                     + (f'<img class="gcmp-gum" src="{x["gum"]}" alt="" aria-hidden="true" width="{f["w"]}" height="{f["h"]}" loading="lazy" decoding="async"/>' if x.get("gum") else ""))
+    return (f'  <figure class="{cls}"><div class="gcmp" style="--pos:{f["pos"]}%">'
+            f'<div class="gcmp-a">{img(a)}{tag("a")}</div>'
+            f'<div class="gcmp-b">{img(b)}{tag("b")}</div>'
+            f'{lab(a, "l")}{lab(b, "r")}<span class="gcmp-line" aria-hidden="true"></span>'
+            f'<input type="range" min="0" max="100" value="{f["pos"]}" aria-label="{f["slider"]}"/></div>'
+            f'<figcaption class="gfig-src">{para(f["caption"])}</figcaption></figure>')
+
+
 def figure(f, para):
     """The HTML of one figure. para renders a text with its [label](url) links."""
     k = f["kind"]
+    if k == "compare":
+        return compare(f, para)
     if k == "svg":
         return (f'  <figure class="gfig gfig-art"><div aria-hidden="true">{f["svg"]}</div>'
                 f'<figcaption class="gfig-src">{para(f["caption"])}</figcaption></figure>')
     body = {"bars": _bars, "waffle": _waffle, "dots": _dots}[k](f, para)
     out = f'  <figure class="gfig"><figcaption class="gfig-title">{para(f["title"])}</figcaption>{body}'
+    if f.get("alt"):   # the figure told in words, for screen readers and AI agents
+        out += f'<p class="gfig-alt">{para(f["alt"])}</p>'
     if f.get("note"):
         out += f'<p class="gfig-note">{para(f["note"])}</p>'
     if f.get("source"):
