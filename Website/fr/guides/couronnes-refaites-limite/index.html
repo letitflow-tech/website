@@ -86,7 +86,25 @@
   <p><a class="cite-link" rel="noopener" href="https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs">Par ailleurs, en France, une couronne en zircone du panier 100 % Santé est facturée 453,20 euros au maximum</a>, sans supplément quand il faut la refaire. La perte pèse donc encore davantage.</p>
   <p><strong class="glead">Let It Flow rend visible la limite cachée.</strong> Tout se joue donc sur cette ligne. C’est pourquoi nous la mettons en évidence et la traçons sur chaque cas, avant que le prothésiste conçoive la couronne dans exocad, tout en laissant le scan d’origine disponible pour vérifier. Nous mesurerons l’effet avec nos partenaires avant de publier un chiffre.</p>
   <p>Les couronnes refaites pèsent sur votre cabinet ou votre laboratoire ? Parlons-en.</p>
-  <p class="guide-buttons"><a class="btn btn-primary btn-lg" href="/fr/#rdv">Prendre rendez-vous</a><a class="btn btn-ghost btn-lg" href="mailto:support@letitflow.tech">Nous contacter</a></p>
+  <p class="guide-buttons"><a class="btn btn-primary btn-lg" href="/fr/#rdv">Prendre rendez-vous</a><a class="btn btn-ghost btn-lg" href="mailto:support@letitflow.tech" data-contact-open aria-controls="guide-contact" aria-expanded="false">Nous contacter</a></p>
+  <div class="guide-contact" id="guide-contact" role="region" aria-labelledby="contact-title" tabindex="-1" hidden>
+    <h2 class="guide-contact-title" id="contact-title">Écrivez-nous</h2>
+    <form class="contact-form" id="contact-form" action="/api/contact" method="post" data-sending="Envoi en cours…" data-sent="Message envoyé. Nous vous répondrons à l’adresse indiquée." data-sent-recap="Message envoyé. Un récapitulatif vient de vous être envoyé par e-mail et nous vous répondrons prochainement à cette adresse." data-bad-address="Cette adresse e-mail ne peut pas recevoir de messages. Vérifiez-la et envoyez à nouveau." data-limit="Trop de messages ont été envoyés depuis cette adresse aujourd’hui. Écrivez-nous directement à support@letitflow.tech." data-error="Le message n’a pas pu être envoyé. Écrivez-nous directement à support@letitflow.tech." data-copy="Copier l’adresse" data-copied="Adresse copiée" toolname="send_message" tooldescription="Send a written message to the Let It Flow team. The team replies by email to the address given.">
+      <div class="bform-field">
+        <label for="cf-email">Votre adresse e-mail</label>
+        <input type="email" id="cf-email" name="email" required maxlength="254" autocomplete="email" placeholder="contact@lab.fr" toolparamdescription="Email address where the Let It Flow team should send its reply."/>
+      </div>
+      <div class="bform-field">
+        <label for="cf-msg">Votre message</label>
+        <textarea id="cf-msg" name="message" required minlength="2" maxlength="3500" rows="4" toolparamdescription="The message for the Let It Flow team, in any language, up to 3500 characters."></textarea>
+      </div>
+      <p class="contact-note">Votre adresse sert uniquement à vous envoyer un récapitulatif de votre message et à vous répondre.</p>
+      <div class="dock-actions"><button type="submit" class="btn btn-primary" id="cf-send">Envoyer le message</button></div>
+      <p class="contact-status" id="cf-status" role="status" hidden></p>
+    </form>
+    <div class="cf-hp" aria-hidden="true"><label for="cf-web">Website</label><input type="text" id="cf-web" name="website" tabindex="-1" autocomplete="off"/></div>
+    <p class="contact-alt"><span>Vous pouvez aussi nous écrire à <a href="mailto:support@letitflow.tech">support@letitflow.tech</a>.</span> <button type="button" class="contact-copy" id="cf-copy">Copier l’adresse</button></p>
+  </div>
   <div class="gend">
   <h2 id="faq">Questions</h2>
   <details class="faq-item"><summary>Une couronne bien fermée peut-elle être refusée ?</summary><p>Lorsque la limite a été placée trop haut sur le scan, la pièce s’ajuste parfaitement sur cette ligne, mais une bande de dent reste découverte en dessous. Le dentiste le constate à l’essayage et renvoie la couronne. C’est même le cas le plus trompeur.</p></details>
@@ -117,6 +135,7 @@
   </ol>
   </div>
 </main>
+<script src="/js/contact-form.js" defer></script>
 <script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})});if(matchMedia('(max-width: 760px)').matches)document.querySelectorAll('.gfig-cmp .gcmp input').forEach(function(i){i.value=60;i.parentNode.style.setProperty('--pos','60%')})</script>
 
 <footer class="guide-footer">
