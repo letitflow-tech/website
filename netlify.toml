@@ -229,3 +229,104 @@
   from = "/.well-known/ai-catalog.json"
   to = "/.well-known/ard.json"
   status = 200
+
+# Guides taken offline on 18.12.2026 (drafts again): their old addresses lead to the guide index
+[[redirects]]
+  from = "/guides/die-spacer-cement-gap"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/die-spacer-cement-gap/*"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/margin-line-detection"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/margin-line-detection/*"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/medit-alliedstar-scans-exocad"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/medit-alliedstar-scans-exocad/*"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/removable-die-undercuts"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/removable-die-undercuts/*"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/subgingival-margin-intraoral-scan"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/subgingival-margin-intraoral-scan/*"
+  to = "/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/detection-limite-de-preparation"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/detection-limite-de-preparation/*"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/espace-ciment-die-spacer"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/espace-ciment-die-spacer/*"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/limite-sous-gingivale-scan-intra-oral"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/limite-sous-gingivale-scan-intra-oral/*"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/moignon-amovible-contre-depouilles"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/moignon-amovible-contre-depouilles/*"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/scans-medit-alliedstar-exocad"
+  to = "/fr/guides/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/guides/scans-medit-alliedstar-exocad/*"
+  to = "/fr/guides/"
+  status = 301

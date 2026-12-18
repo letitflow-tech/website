@@ -228,7 +228,7 @@ def head(lang, title, desc, path, alternates, jsonld):
     </a>
     <div class="nav-right">
     {lang_picker(lang, alternates)}
-    <a class="btn btn-ghost btn-nav back-link" href="{home(lang)}#rdv"><span class="cta-long">{esc(u['meet'])}</span><span class="cta-short">IDS 2027</span></a>
+    <a class="btn btn-ghost btn-nav back-link" href="{home(lang)}#rdv" aria-label="{esc(u['meet'])}"><span class="cta-long">{esc(u['meet'])}</span><span class="cta-short">IDS 2027</span></a>
     </div>
   </div>
 </header>
