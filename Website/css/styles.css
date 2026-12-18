@@ -964,7 +964,8 @@ a.cite-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px;
   .guide-hero .gcmp-r { right: calc(10% + 10px); }
   /* the close-up keeps its rounded card in the column and shows one tooth, the premolar,
      which spans 29 to 94 percent of the render's width: the slider is widened by 100/65 and clipped to that band */
-  .guide-stack .gfig:has(.gcmp) { max-width: none; padding: 0; background: none; overflow: hidden; }
+  .guide-stack .gfig:has(.gcmp) { max-width: none; }
+  .guide-stack .gfig-cmp { padding: 0; background: none; border-radius: 0; overflow: hidden; }
   .guide-stack .gfig-cmp .gcmp { width: 153.846%; margin-left: -44.615%; border-radius: 0; clip-path: inset(0 6% 0 29% round 16px); }
   .guide-stack .gfig-cmp .gcmp-l { left: calc(29% + 10px); }
   .guide-stack .gfig-cmp .gcmp-r { right: calc(6% + 10px); }
