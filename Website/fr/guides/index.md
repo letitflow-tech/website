@@ -17,7 +17,7 @@ La détection automatique de la limite est-elle fiable ? Ce que mesurent les ét
 
 ## [La limite sous-gingivale sur scan intra-oral : ce que montrent 28 études](https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/)
 
-Nous avons croisé 28 études sur les scanners intra-oraux et la limite sous-gingivale : ce qui est certain, l’ampleur de l’erreur, ce qui reste à mesurer.
+Nous avons croisé 28 études sur les scanners intra-oraux et la limite sous-gingivale : ce qui est établi, l’ampleur de l’erreur, ce qui reste à mesurer.
 
 ## [Pourquoi des couronnes sont refaites, et le rôle de la limite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
 

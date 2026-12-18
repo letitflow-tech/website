@@ -17,7 +17,7 @@ How accurate is automatic margin line detection? What published studies measured
 
 ## [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
 
-We cross-checked 28 studies on intraoral scanners and subgingival margins. What is certain, how much larger the error gets, and what is still unmeasured.
+We cross-checked 28 studies on intraoral scanners and subgingival margins. What is established, how large the error gets, and what is still unmeasured.
 
 ## [Why crowns are remade, and the part the margin plays](https://letitflow.tech/guides/crown-remakes-margin/)
 
