@@ -326,7 +326,9 @@ def guide_page(g, lang, updated):
         CITE.clear()
     body.append("</main>")
     if any('class="gcmp"' in b for b in body):
-        body.append("<script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})})</script>")
+        # on phones the close-up shows only the premolar, so its divider starts in the middle of that tooth
+        body.append("<script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})});"
+                    "if(matchMedia('(max-width: 760px)').matches)document.querySelectorAll('.gfig-cmp .gcmp input').forEach(function(i){i.value=60;i.parentNode.style.setProperty('--pos','60%')})</script>")
     return h + "\n".join(body) + "\n" + footer(lang)
 
 

@@ -953,22 +953,23 @@ a.cite-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px;
 .guide-stack.guide-stack > p:not(.guide-answer):not(.guide-buttons):has(> strong.glead) { margin-top: 40px; }
 .guide-stack > .gfig, .guide-stack > figure { margin-top: 28px; margin-bottom: 28px; }
 
-/* Phones: the comparison images take the full screen width, with no cap from the screen height,
-   and the hero zooms in on the two teeth (the render leaves a tenth of empty background on each side) */
+/* Phones: the hero takes the full screen width, with no cap from the screen height,
+   and zooms in on the two teeth (the render leaves a tenth of empty background on each side) */
 @media (max-width: 760px) {
-  .guide-stack .guide-hero.guide-wide, .guide-stack .gfig:has(.gcmp) { width: 100vw; max-width: none; position: relative; left: 50%; transform: translateX(-50%); margin-left: 0; margin-right: 0; }
-  .guide-stack .gfig-cmp { padding: 0 0 18px; border-radius: 0; }
-  .guide-stack .gfig-cmp .gcmp, .guide-hero .gcmp { border-radius: 0; }
+  .guide-stack .guide-hero.guide-wide { width: 100vw; max-width: none; position: relative; left: 50%; transform: translateX(-50%); margin-left: 0; margin-right: 0; }
+  .guide-hero .gcmp { border-radius: 0; }
   .guide-hero { overflow: hidden; }
   .guide-hero .gcmp { width: 125%; margin-left: -12.5%; }
   .guide-hero .gcmp-l { left: calc(10% + 10px); }
   .guide-hero .gcmp-r { right: calc(10% + 10px); }
-  /* the close-up: 1.3 times, centred on the premolar on the right, both tags stay in view */
-  .guide-stack .gfig-cmp { overflow: hidden; }
-  .guide-stack .gfig-cmp .gcmp { width: 130%; margin-left: -24%; }
-  .guide-stack .gfig-cmp .gcmp-l { left: calc(18.5% + 10px); }
-  .guide-stack .gfig-cmp .gcmp-r { right: calc(4.6% + 10px); }
-  .guide-stack .guide-hero .gfig-src, .guide-stack .gfig-cmp .gfig-src { padding: 0 16px; }
+  /* the close-up keeps its rounded card in the column and shows one tooth, the premolar,
+     which spans 29 to 94 percent of the render's width: the slider is widened by 100/65 and clipped to that band */
+  .guide-stack .gfig:has(.gcmp) { max-width: none; }
+  .guide-stack .gfig-cmp { padding: 0; background: none; border-radius: 0; overflow: hidden; }
+  .guide-stack .gfig-cmp .gcmp { width: 153.846%; margin-left: -44.615%; border-radius: 0; clip-path: inset(0 6% 0 29% round 16px); }
+  .guide-stack .gfig-cmp .gcmp-l { left: calc(29% + 10px); }
+  .guide-stack .gfig-cmp .gcmp-r { right: calc(6% + 10px); }
+  .guide-stack .guide-hero .gfig-src { padding: 0 16px; }
 }
 
 /* Guide pages: the language picker is a <details>, one flag that opens the list */
