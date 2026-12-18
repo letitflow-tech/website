@@ -14,11 +14,14 @@
     panel.hidden = !on;
     openers.forEach(o => o.setAttribute('aria-expanded', String(on)));
     if (on) {
-      panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      panel.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
       setTimeout(() => document.getElementById('cf-email').focus({ preventScroll: true }), 60);
     }
   };
-  openers.forEach(o => o.addEventListener('click', e => { e.preventDefault(); show(panel.hidden); }));
+  openers.forEach(o => o.addEventListener('click', e => {
+    if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;   // a modified click still opens the mail app
+    e.preventDefault(); show(panel.hidden);
+  }));
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape' || panel.hidden || !panel.contains(document.activeElement)) return;
     show(false); if (openers[0]) openers[0].focus();
