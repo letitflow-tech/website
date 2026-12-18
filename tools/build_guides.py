@@ -13,6 +13,7 @@ from datetime import date
 from html import escape as _esc
 from pathlib import Path
 
+from guide_figures import figure, hero, strings
 from guides_content import GUIDES, INDEX, UI
 
 SITE = Path(__file__).resolve().parent.parent / "Website"
@@ -56,7 +57,9 @@ def para(t):
 def texts(ps):
     """The strings of a section: its paragraphs, and the caption and cells of a table ({"table": ...})."""
     for p in ps:
-        if isinstance(p, dict):
+        if isinstance(p, dict) and "figure" in p:
+            yield from strings(p["figure"])
+        elif isinstance(p, dict):
             tb = p["table"]
             yield tb["caption"]
             yield from tb["head"]
@@ -70,6 +73,8 @@ def block(p):
     """The HTML of one section item: a paragraph, or a table of the studies compared."""
     if not isinstance(p, dict):
         return f"  <p>{para(p)}</p>"
+    if "figure" in p:
+        return figure(p["figure"], para)
     tb = p["table"]
     rows = "".join("<tr>" + "".join(f"<td>{para(c)}</td>" for c in r) + "</tr>" for r in tb["rows"])
     head = "".join(f'<th scope="col">{para(c)}</th>' for c in tb["head"])
@@ -80,7 +85,7 @@ def block(p):
 def links(t):
     """The external links of a guide's text, in order, once each: the studies it quotes."""
     found, seen = [], {}
-    for p in list(t["intro"]) + [x for _, ps in t["sections"] for x in texts(ps)]:
+    for p in list(t["intro"]) + [x for s in t["sections"] for x in texts(s[1])] + ([t["hero"]["caption"]] if t.get("hero") else []):
         rest = p
         while "](" in rest and "[" in rest:
             a = rest.index("["); b = rest.index("](", a); c = rest.index(")", b)
@@ -200,8 +205,16 @@ def guide_page(g, lang, updated):
     h = head(lang, t["title"], t["description"], path, alternates, [article, faq, crumb_data])
     body = [f'<main class="legal-page guide-page" id="main">', f"  {crumb_nav}", f'  <h1>{esc(t["h1"])}</h1>',
             f'  <p class="legal-updated">{esc(u["updated"])} {esc(u["date"](updated))}</p>']
+    if t.get("hero"):
+        body.append(hero(t["hero"]["svg"], t["hero"]["caption"], para))
     body += [f"  <p>{para(p)}</p>" for p in t["intro"]]
-    for h2, paras in t["sections"]:
+    for s in t["sections"]:
+        h2, paras = s[0], s[1]
+        if len(s) > 2 and s[2] == "fold":   # the method: folded, read by search engines, opened by the curious
+            body.append(f'  <details class="guide-method"><summary>{esc(h2)}</summary>')
+            body += [block(p) for p in paras]
+            body.append("  </details>")
+            continue
         body.append(f"  <h2>{esc(h2)}</h2>")
         body += [block(p) for p in paras]
     body.append(f'  <h2 id="faq">{esc(u["faq"])}</h2>')

@@ -19,9 +19,9 @@ La détection automatique de la limite est-elle fiable ? Ce que mesurent les ét
 
 Nous avons croisé 28 études sur les scanners intra-oraux et la limite sous-gingivale : ce qui est établi, l’ampleur de l’erreur, ce qui reste à mesurer.
 
-## [Pourquoi des couronnes sont refaites, et le rôle de la limite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
+## [Pourquoi les couronnes sont-elles refaites ?](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
 
-À quelle fréquence et pourquoi des couronnes sont refaites selon les études, ce que le laboratoire sait de la limite, et la place de Let It Flow.
+Entre 4 et 7 couronnes sur 100 sont refaites. Les grandes études, en graphiques, montrent pourquoi, d’abord au bord de la couronne, et où cela commence.
 
 ## [Moignons amovibles et contre-dépouilles sur modèles issus de scans intra-oraux](https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/)
 

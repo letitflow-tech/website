@@ -640,6 +640,43 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .guide-table th, .guide-table td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .guide-table th { font-weight: 700; color: var(--ink); }
 .guide-table td:first-child { min-width: 9em; }
+/* Guide figures (tools/guide_figures.py): one idea per figure, numbers written beside each shape */
+.guide-hero { margin: 8px 0 28px; }
+.guide-hero svg { display: block; width: 100%; height: auto; }
+.guide-hero figcaption { margin-top: 8px; font-size: 15px; color: var(--ink-3); }
+.gfig { margin: 28px 0; padding: 22px 22px 18px; background: var(--mist); border-radius: 14px; }
+.gfig-title { margin-bottom: 16px; font-size: 19px; font-weight: 700; line-height: 1.3; color: var(--ink); }
+.gfig-note { margin: 14px 0 0; font-size: 15px; color: var(--ink-2); }
+.gfig-src { margin: 10px 0 0; font-size: 14px; color: var(--ink-3); }
+.gfig-art { background: none; padding: 0; }
+.gfig-art svg { display: block; width: 100%; height: auto; }
+.gbars { display: grid; gap: 12px; }
+.gbar { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr) 4.5em; gap: 12px; align-items: center; font-size: 15px; color: var(--ink-2); }
+.gbar-track { height: 22px; background: var(--white); border-radius: 0 6px 6px 0; }
+.gbar-fill { display: block; height: 100%; background: var(--on-navy-2); border-radius: 0 6px 6px 0; }
+.gbar-hi .gbar-fill { background: var(--blue); }
+.gbar-hi .gbar-label, .gbar-hi .gbar-val { color: var(--ink); font-weight: 700; }
+.gbar-val { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) {
+  .gbar { grid-template-columns: minmax(0, 1fr) 4.5em; row-gap: 4px; }
+  .gbar-label { grid-column: 1 / -1; }
+}
+.gwafs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+.gwaf-grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; max-width: 240px; }
+.gwaf-grid i { aspect-ratio: 1; background: var(--white); border-radius: 3px; }
+.gwaf-grid i.on { background: var(--blue); }
+.gwaf-grid i.part { background: linear-gradient(to right, var(--blue) var(--p), var(--white) var(--p)); }
+.gwaf-val { margin: 12px 0 0; font-size: 26px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+.gwaf-label { margin: 2px 0 0; font-size: 15px; color: var(--ink-2); }
+.gdots { display: grid; grid-template-columns: repeat(auto-fill, minmax(14px, 1fr)); gap: 4px; }
+.gdots i { aspect-ratio: 1; border-radius: 50%; background: var(--on-navy-2); }
+.gdots i.on { background: var(--blue); }
+.gkey { margin: 10px 0 0; font-size: 15px; color: var(--ink-2); display: flex; align-items: center; gap: 8px; }
+.gkey-on, .gkey-off { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--blue); }
+.gkey-off { background: var(--on-navy-2); }
+.guide-method { margin-top: 36px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; }
+.guide-method summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+.guide-method p { font-size: 15px; }
 .guide-more ul { padding-left: 0; list-style: none; }
 .guide-footer { max-width: 760px; margin: 0 auto; padding: 24px 24px 48px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-3); }
 .guide-footer a { margin-right: 16px; color: var(--ink-2); }

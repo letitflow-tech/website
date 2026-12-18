@@ -61,7 +61,7 @@ Let It Flow sera à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C
 
 - [Détection automatique de la limite de préparation sur scan intra-oral](https://letitflow.tech/fr/guides/detection-limite-de-preparation/)
 - [La limite sous-gingivale sur scan intra-oral : ce que montrent 28 études](https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/)
-- [Pourquoi des couronnes sont refaites, et le rôle de la limite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
+- [Pourquoi les couronnes sont-elles refaites ?](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
 - [Moignons amovibles et contre-dépouilles sur modèles issus de scans intra-oraux](https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/)
 - [L’espace ciment des couronnes en CFAO](https://letitflow.tech/fr/guides/espace-ciment-die-spacer/)
 

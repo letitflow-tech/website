@@ -119,7 +119,7 @@ Let It Flow sera à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C
 ## Les autres guides
 
 - [Détection automatique de la limite de préparation sur scan intra-oral](https://letitflow.tech/fr/guides/detection-limite-de-preparation/)
-- [Pourquoi des couronnes sont refaites, et le rôle de la limite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
+- [Pourquoi les couronnes sont-elles refaites ?](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
 - [Moignons amovibles et contre-dépouilles sur modèles issus de scans intra-oraux](https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/)
 - [L’espace ciment des couronnes en CFAO](https://letitflow.tech/fr/guides/espace-ciment-die-spacer/)
 - [Scans Medit et Alliedstar pour exocad : ce que disent les études de précision](https://letitflow.tech/fr/guides/scans-medit-alliedstar-exocad/)
