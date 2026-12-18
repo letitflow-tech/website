@@ -173,7 +173,7 @@ CHANGE_LANG = {"en": "Change language", "fr": "Changer de langue", "de": "Sprach
 
 
 def lang_picker(lang, alternates):
-    """One flag in the header; a click opens the page's other languages. A <details> needs no script."""
+    """One flag in the header; a click opens the page's other languages. A <details>, with a few lines to close it from outside."""
     if len(alternates) < 2:
         return ""
     items = "".join(
@@ -183,7 +183,11 @@ def lang_picker(lang, alternates):
         f'<span class="lang-code">{LANG_NAMES[l]}</span></a></li>' for l, p in alternates)
     return (f'<details class="lang-dropdown glang"><summary class="lang-selected" aria-label="{CHANGE_LANG[lang]}">'
             f'<img src="/assets/flag-{FLAGS[lang]}.svg" alt="{LANG_NAMES[lang]}" class="lang-flag-img" width="30" height="20"/>'
-            f'</summary><ul class="lang-list">{items}</ul></details>')
+            f'</summary><ul class="lang-list">{items}</ul></details>'
+            # the list closes on a tap elsewhere or on Escape
+            "<script>(function(){var d=document.querySelector('details.glang');if(!d)return;"
+            "document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});"
+            "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})()</script>")
 
 
 def head(lang, title, desc, path, alternates, jsonld):
