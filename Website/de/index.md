@@ -141,6 +141,10 @@ Köln, 16. bis 20. März, **Halle 2.2, Stand C078**
 
 Wenn Sie schon vor der Messe mit uns sprechen möchten, [schreiben Sie uns](mailto:support@letitflow.tech).
 
+## Lesen Sie unsere Beiträge
+
+[Warum werden Kronen neu angefertigt? Jede zwanzigste Krone geht zurück ins Labor, meist weil ihr Rand nicht auf dem Zahn schließt. Was die Studien zeigen und was es kostet. Weiterlesen](https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/)
+
 ## Werden Sie Partnerlabor in der Entwicklung
 
 Testen Sie Let It Flow vor dem Start mit Ihren eigenen Scans und wirken Sie an der Entwicklung mit. Gemeinsam mit Ihnen entwickelt, entspricht es der Arbeitsweise Ihres Labors, und Sie erhalten zum Marktstart Vorzugskonditionen.
@@ -163,6 +167,7 @@ SIRET 107 342 354 00019
 - [Der Beweis](https://letitflow.tech/de/#demo)
 - [Demo buchen](https://letitflow.tech/de/#rdv)
 - [FAQ](https://letitflow.tech/de/#faq)
+- [Ratgeber (auf Englisch)](https://letitflow.tech/de/guides/)
 - [API-Zugang](mailto:support@letitflow.tech)
 
 ### Kontakt

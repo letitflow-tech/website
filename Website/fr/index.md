@@ -141,6 +141,10 @@ Cologne, du 16 au 20 mars, **hall 2.2, stand C078**
 
 Si vous souhaitez en parler avant le salon, [écrivez-nous](mailto:support@letitflow.tech).
 
+## Lisez nos publications
+
+[Pourquoi les couronnes sont-elles refaites ? Une couronne sur vingt revient au laboratoire, le plus souvent parce que son bord ne ferme pas sur la dent. Ce que disent les études, et ce que cela coûte. Lire la suite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
+
 ## Devenez laboratoire partenaire de développement
 
 Testez Let It Flow sur vos propres scans avant le lancement et contribuez à son développement. Conçu avec vous, il correspondra à la façon dont votre laboratoire travaille, et vous bénéficierez de conditions préférentielles à sa sortie.
@@ -163,6 +167,7 @@ SIRET 107 342 354 00019
 - [La preuve](https://letitflow.tech/fr/#demo)
 - [Réserver une démo](https://letitflow.tech/fr/#rdv)
 - [FAQ](https://letitflow.tech/fr/#faq)
+- [Guides](https://letitflow.tech/fr/guides/)
 - [Accès API](mailto:support@letitflow.tech)
 
 ### Contact

@@ -141,6 +141,10 @@ Colonia, del 16 al 20 de marzo, **pabellón 2.2, stand C078**
 
 Si desea hablar con nosotros antes de la feria, [escríbanos](mailto:support@letitflow.tech).
 
+## Lea nuestras publicaciones
+
+[¿Por qué se rehacen las coronas? Una de cada veinte coronas vuelve al laboratorio, casi siempre porque su borde no cierra sobre el diente. Lo que muestran los estudios y lo que cuesta. Leer más](https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/)
+
 ## Sea laboratorio colaborador en el desarrollo
 
 Pruebe Let It Flow con sus propios escaneos antes del lanzamiento y participe en su desarrollo. Diseñado con usted, se adaptará a la forma de trabajar de su laboratorio, y disfrutará de condiciones preferentes en el lanzamiento.
@@ -163,6 +167,7 @@ SIRET 107 342 354 00019
 - [La prueba](https://letitflow.tech/es/#demo)
 - [Reservar una demo](https://letitflow.tech/es/#rdv)
 - [Preguntas](https://letitflow.tech/es/#faq)
+- [Guías (en inglés)](https://letitflow.tech/es/guides/)
 - [Acceso a la API](mailto:support@letitflow.tech)
 
 ### Contacto

@@ -141,6 +141,10 @@ Colonia, dal 16 al 20 marzo, **padiglione 2.2, stand C078**
 
 Se desiderate parlarne prima della fiera, [scriveteci](mailto:support@letitflow.tech).
 
+## Leggete le nostre pubblicazioni
+
+[Perché le corone vengono rifatte? Una corona su venti torna al laboratorio, il più delle volte perché il suo margine non chiude sul dente. Cosa mostrano gli studi e quanto costa. Continua a leggere](https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/)
+
 ## Diventate laboratorio partner nello sviluppo
 
 Provate Let It Flow sulle vostre scansioni prima del lancio e contribuite al suo sviluppo. Sviluppato con voi, si adatterà al modo di lavorare del vostro laboratorio, e al lancio avrete condizioni agevolate.
@@ -163,6 +167,7 @@ SIRET 107 342 354 00019
 - [La prova](https://letitflow.tech/it/#demo)
 - [Prenota una demo](https://letitflow.tech/it/#rdv)
 - [FAQ](https://letitflow.tech/it/#faq)
+- [Guide (in inglese)](https://letitflow.tech/it/guides/)
 - [Accesso API](mailto:support@letitflow.tech)
 
 ### Contatti
