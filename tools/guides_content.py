@@ -355,7 +355,7 @@ GUIDES = [
             },
             "intro": [
                 "Une couronne refaite, c’est un patient qui revient au cabinet, une nouvelle empreinte et une nouvelle fabrication au laboratoire. Le cabinet et le laboratoire font le même travail deux fois, et le patient attend.",
-                "Combien de couronnes sont concernées, pourquoi, et où le problème commence-t-il ? Nous avons repris les chiffres des grandes études publiées et nous les montrons en images. Chaque chiffre renvoie à sa source.",
+                "Combien de couronnes sont concernées, pourquoi, et les empreintes sont-elles en cause ? Nous avons repris les chiffres des grandes études publiées et nous les montrons en images. Chaque chiffre renvoie à sa source.",
             ],
             "sections": [
                 ("Combien de couronnes sont refaites ?", [
