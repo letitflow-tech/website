@@ -330,3 +330,14 @@
   from = "/fr/guides/scans-medit-alliedstar-exocad/*"
   to = "/fr/guides/"
   status = 301
+
+# English lives at the root: an /en/ address (as typed in a LinkedIn post) goes to the same page without /en
+[[redirects]]
+  from = "/en"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/en/*"
+  to = "/:splat"
+  status = 301
