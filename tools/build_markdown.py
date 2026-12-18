@@ -1,4 +1,4 @@
-"""Markdown version of each language page, for agents (run by build_site.py after the pages are built).
+"""Markdown version of each language page and each guide page, for agents (run by build_site.py after the pages are built).
 
 Writes Website/index.md and Website/<lang>/index.md from the built HTML, so the text is always the page's own text,
 and puts <link rel="alternate" type="text/markdown"> in each page's head. The edge function
@@ -113,9 +113,9 @@ def blocks(el, base, top=False):
     return [t] if t else []
 
 
-def to_markdown(html, lang):
+def to_markdown(html, lang, url=None):
     soup = BeautifulSoup(html, "lxml")
-    url = page_url(lang)
+    url = url or page_url(lang)
     title = soup.title.get_text(strip=True) if soup.title else ""
     desc = soup.find("meta", attrs={"name": "description"})
     q = lambda v: json.dumps(v, ensure_ascii=False)   # a JSON string is a valid YAML string
@@ -144,7 +144,15 @@ def build():
         html = add_link(page.read_text(encoding="utf8"), lang)
         page.write_text(html, encoding="utf8", newline="\n")
         page.with_suffix(".md").write_text(to_markdown(html, lang), encoding="utf8", newline="\n")
-    return [("index.md" if l == "en" else f"{l}/index.md") for l in LANGS]
+    done = [("index.md" if l == "en" else f"{l}/index.md") for l in LANGS]
+    import build_guides   # guide pages: their head already links the Markdown version
+    for path in build_guides.paths():
+        page = SITE / path.strip("/") / "index.html"
+        lang = "fr" if path.startswith("/fr/") else "en"
+        page.with_suffix(".md").write_text(to_markdown(page.read_text(encoding="utf8"), lang, BASE + path.lstrip("/")),
+                                           encoding="utf8", newline="\n")
+        done.append(path.lstrip("/") + "index.md")
+    return done
 
 
 if __name__ == "__main__":

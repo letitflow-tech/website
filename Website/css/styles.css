@@ -626,6 +626,18 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .legal-page hr { margin: 56px 0; border: none; border-top: 1px solid var(--line); }
 .legal-updated { font-size: 15px !important; color: var(--ink-3) !important; }
 
+/* ── Guide pages (tools/build_guides.py) ─────────── */
+.crumbs { margin-bottom: 24px; font-size: 15px; color: var(--ink-3); }
+.crumbs a { color: var(--ink-2); }
+.guide-page .faq-item summary { font-size: 18px; }
+.guide-page .faq-item p { margin-top: 0; }
+.guide-sources { padding-left: 22px; }
+.guide-sources li { font-size: 15px; }
+.guide-cta { margin-top: 40px !important; padding: 20px 24px; border-left: 4px solid var(--blue); background: var(--mist); }
+.guide-more ul { padding-left: 0; list-style: none; }
+.guide-footer { max-width: 760px; margin: 0 auto; padding: 24px 24px 48px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-3); }
+.guide-footer a { margin-right: 16px; color: var(--ink-2); }
+
 /* ── Narrow screens ──────────────────────────────── */
 @media (max-width: 900px) { .nav-links { display: none; } }
 @media (max-width: 520px) {

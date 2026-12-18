@@ -163,6 +163,7 @@ SIRET 107 342 354 00019
 - [Dovada](https://letitflow.tech/ro/#demo)
 - [Programați o demonstrație](https://letitflow.tech/ro/#rdv)
 - [Întrebări](https://letitflow.tech/ro/#faq)
+- [Ghiduri (în engleză)](https://letitflow.tech/guides/)
 - [Acces API](mailto:support@letitflow.tech)
 
 ### Contact

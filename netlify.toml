@@ -116,6 +116,41 @@
   [headers.values]
     Vary = "Accept"
 
+# Guide pages (tools/build_guides.py): the Markdown file next to each page, and the page that answers HTML or Markdown.
+[[headers]]
+  for = "/guides/:slug/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/fr/guides/:slug/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/guides/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/fr/guides/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/guides/*"
+  [headers.values]
+    Vary = "Accept"
+
+[[headers]]
+  for = "/fr/guides/*"
+  [headers.values]
+    Vary = "Accept"
+
 [[headers]]
   for = "/skills/*"
   [headers.values]

@@ -4,6 +4,7 @@ Run:  python build_site.py
 - writes all texts (i18n_strings.py + i18n_more.py) into js/main.js
 - refreshes the EN texts, language switcher, hreflang and FAQ JSON-LD in index.html
 - generates one indexable page per other language: fr/, de/, es/, it/, ro/
+- writes the guide pages (build_guides.py, English and French)
 - writes sitemap.xml
 Edit texts in the i18n_*.py files, never directly in the generated xx/index.html pages.
 Files are written with LF line endings, also on Windows.
@@ -16,6 +17,7 @@ from pathlib import Path
 from i18n_strings import EN, FR, META
 from i18n_more import DE, ES, IT, META_MORE
 from i18n_ro import RO, META_RO
+import build_guides
 
 SITE = Path(__file__).resolve().parent.parent / "Website"
 BASE = "https://letitflow.tech/"
@@ -182,6 +184,9 @@ def build():
     en_path.write_text(en, encoding="utf8", newline="\n")
     for lang in LANGS[1:]:
         page = localize_paths(set_common(en, lang), lang)
+        if lang not in build_guides.LANGS:   # guides exist in English and French: other languages link to the English ones
+            assert page.count('href="guides/"') == 1
+            page = page.replace('href="guides/"', 'href="/guides/"')
         if lang == "ro":  # its hero title has an ă: fetch the latin-ext font early on that page only
             lat = '<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin/>'
             assert page.count(lat) == 1
@@ -195,6 +200,10 @@ def write_sitemap():
     alt = "".join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l)}"/>\n' for l in LANGS)
     alt += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE}"/>\n'
     urls = [(url(l), alt, "1.0") for l in LANGS]
+    for _, alts in build_guides.build(today):
+        alt = "".join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{p.lstrip("/")}"/>\n' for l, p in alts)
+        alt += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{alts[0][1].lstrip("/")}"/>\n'
+        urls += [(BASE + p.lstrip("/"), alt, "0.8") for _, p in alts]
     urls += [(BASE + "mentions-legales.html", "", "0.2"), (BASE + "confidentialite.html", "", "0.2")]
     body = "".join(f"  <url>\n    <loc>{u}</loc>\n{a}    <lastmod>{today}</lastmod>\n    <priority>{p}</priority>\n  </url>\n" for u, a, p in urls)
     (SITE / "sitemap.xml").write_text(
@@ -208,5 +217,6 @@ if __name__ == "__main__":
     build()
     write_sitemap()
     print("built:", ", ".join(["index.html"] + [f"{l}/index.html" for l in LANGS[1:]] + ["js/main.js", "sitemap.xml"]))
+    print("guides:", ", ".join(build_guides.paths()))
     import build_markdown   # the Markdown version of each page, for agents
     print("markdown:", ", ".join(build_markdown.build()))

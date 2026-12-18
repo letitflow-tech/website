@@ -109,6 +109,7 @@ RO = {
     'footer-before-after': 'Dovada',
     'footer-demo':         'Programați o demonstrație',
     'footer-faq':          'Întrebări',
+    'footer-guides':       'Ghiduri (în engleză)',
     'footer-api':          'Acces API',
     'footer-map-cta':      'Deschideți în Google Maps',
     'footer-copy':         '© 2026 Let It Flow Dental Tech SAS. Toate drepturile rezervate.',

@@ -163,6 +163,7 @@ SIRET 107 342 354 00019
 - [La preuve](https://letitflow.tech/fr/#demo)
 - [Réserver une démo](https://letitflow.tech/fr/#rdv)
 - [FAQ](https://letitflow.tech/fr/#faq)
+- [Guides](https://letitflow.tech/fr/guides/)
 - [Accès API](mailto:support@letitflow.tech)
 
 ### Contact

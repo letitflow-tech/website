@@ -35,4 +35,7 @@ export default async (request, context) => {
   });
 };
 
-export const config = { path: [...PAGES, ...PAGES.map(p => p + 'index.html')] };
+// guide pages (tools/build_guides.py): a guide without a Markdown file falls back to its HTML page
+const GUIDES = ['/guides/*', '/fr/guides/*'];
+
+export const config = { path: [...PAGES, ...PAGES.map(p => p + 'index.html'), ...GUIDES] };

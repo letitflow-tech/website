@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Automatic margin line detection on intraoral scans | Let It Flow</title>
+  <meta name="description" content="What published studies say about automatic detection of the preparation margin, where it still fails, and how Let It Flow traces the subgingival margin for exocad."/>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"/>
+  <meta name="theme-color" content="#00195b"/>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"/>
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
+  <link rel="canonical" href="https://letitflow.tech/guides/margin-line-detection/"/>
+  <link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/margin-line-detection/"/>
+  <link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/detection-limite-de-preparation/"/>
+  <link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/margin-line-detection/"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:site_name" content="Let It Flow Dental Tech"/>
+  <meta property="og:title" content="Automatic margin line detection on intraoral scans | Let It Flow"/>
+  <meta property="og:description" content="What published studies say about automatic detection of the preparation margin, where it still fails, and how Let It Flow traces the subgingival margin for exocad."/>
+  <meta property="og:image" content="https://letitflow.tech/assets/og-image.jpg"/>
+  <meta property="og:url" content="https://letitflow.tech/guides/margin-line-detection/"/>
+  <meta property="og:locale" content="en_GB"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="/css/styles.css"/>
+  <link rel="alternate" type="text/markdown" href="/guides/margin-line-detection/index.md"/>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://letitflow.tech/guides/margin-line-detection/#article", "headline": "Automatic margin line detection on intraoral scans", "description": "What published studies say about automatic detection of the preparation margin, where it still fails, and how Let It Flow traces the subgingival margin for exocad.", "inLanguage": "en", "url": "https://letitflow.tech/guides/margin-line-detection/", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@id": "https://letitflow.tech/#organization"}, "publisher": {"@id": "https://letitflow.tech/#organization"}, "about": [{"@type": "Thing", "name": "Preparation margin"}, {"@type": "Thing", "name": "Finish line"}, {"@type": "Thing", "name": "Margin line detection"}, {"@type": "Thing", "name": "Intraoral scan"}, {"@type": "Thing", "name": "exocad"}], "mentions": {"@id": "https://letitflow.tech/#software"}, "citation": [{"@type": "ScholarlyArticle", "name": "Alsheghri et al., Computers in Biology and Medicine, 2025", "url": "https://doi.org/10.1016/j.compbiomed.2025.110960"}, {"@type": "ScholarlyArticle", "name": "Zhang et al., International Journal for Numerical Methods in Biomedical Engineering, 2019", "url": "https://doi.org/10.1002/cnm.3241"}, {"@type": "ScholarlyArticle", "name": "Mai et al., Journal of Prosthodontic Research, 2023", "url": "https://doi.org/10.2186/jpr.JPR_D_21_00344"}, {"@type": "ScholarlyArticle", "name": "Park and Lee, International Journal of Computerized Dentistry, 2023", "url": "https://doi.org/10.3290/j.ijcd.b3840393"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://letitflow.tech/guides/margin-line-detection/#faq", "url": "https://letitflow.tech/guides/margin-line-detection/", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can AI detect the margin line on an intraoral scan?", "acceptedAnswer": {"@type": "Answer", "text": "In published studies, yes. A 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases (Alsheghri et al., 2025). Rounded or interrupted edges remain harder, which is why the technician still checks each line."}}, {"@type": "Question", "name": "Is the automatic margin tool of CAD software as accurate as tracing by hand?", "acceptedAnswer": {"@type": "Answer", "text": "Not on every preparation. On rounded or obtuse edges, automatic registration in exocad and R2CAD made larger errors than manual tracing (Mai et al., 2023)."}}, {"@type": "Question", "name": "Does Let It Flow work on subgingival margins?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Let It Flow moves aside the gingiva that covers the line, highlights the subgingival margin and traces it to the lab’s settings, with the original scan supplied for checking."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Let It Flow", "item": "https://letitflow.tech/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://letitflow.tech/guides/"}, {"@type": "ListItem", "position": 3, "name": "Automatic margin line detection on intraoral scans", "item": "https://letitflow.tech/guides/margin-line-detection/"}]}</script>
+</head>
+<body>
+
+<header class="nav scrolled">
+  <div class="nav-inner">
+    <a href="/" class="logo" aria-label="Let It Flow Dental Tech — homepage">
+      <svg class="lif-logo" viewBox="0 0 208 60" aria-hidden="true" focusable="false">
+        <g class="lif-mark">
+          <path class="logo-wave-1" d="M5 18 C 16 10 25 10 34 16 C 44 23 55 24 67 15 L67 20 C 55 29 44 28 34 21 C 25 15 16 15 5 23 Z"/>
+          <path class="logo-wave-2" d="M5 30 C 16 22 25 22 34 28 C 44 35 55 36 67 27 L67 32 C 55 41 44 40 34 33 C 25 27 16 27 5 35 Z"/>
+          <path class="logo-wave-3" d="M5 42 C 16 34 25 34 34 40 C 44 47 55 48 67 39 L67 44 C 55 53 44 52 34 45 C 25 39 16 39 5 47 Z"/>
+        </g>
+        <text class="lif-name" x="84" y="35">Let It Flow</text>
+        <text class="lif-sub" x="85" y="49" textLength="107" lengthAdjust="spacing">DENTAL TECH</text>
+      </svg>
+    </a>
+    <a class="btn btn-ghost btn-nav back-link" href="/#rdv">Meet us at IDS 2027</a>
+  </div>
+</header>
+<main class="legal-page guide-page" id="main">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Let It Flow</a> / <a href="/guides/">Guides</a> / <span aria-current="page">Automatic margin line detection on intraoral scans</span></nav>
+  <h1>Automatic margin line detection on intraoral scans</h1>
+  <p class="legal-updated">Updated 18 December 2026</p>
+  <p>The preparation margin, also called the finish line or margin line, is where the crown will end on the tooth. On an intraoral scan the technician usually traces it by hand in the CAD software, one prepared tooth after another. Automatic detection has been studied for several years. The results are good enough to take seriously, and uneven enough that a technician still checks every line.</p>
+  <h2>What the studies measured</h2>
+  <p>The largest recent study trained a 3D deep learning model on 1,113 scans of prepared teeth, with margins drawn by dental technicians as the reference. On 78 test cases, the predicted line stayed within 200 µm of the technician’s line in 70 cases, and within 100 µm in 62 (<a href="https://doi.org/10.1016/j.compbiomed.2025.110960" rel="noopener">Alsheghri et al., Computers in Biology and Medicine, 2025</a>).</p>
+  <p>An earlier network labelled the points around the margin with an average accuracy of 97.43%. Its authors describe manual tracing as complicated and inefficient (<a href="https://doi.org/10.1002/cnm.3241" rel="noopener">Zhang et al., International Journal for Numerical Methods in Biomedical Engineering, 2019</a>).</p>
+  <h2>Where automatic detection still fails</h2>
+  <p>The automatic tools built into CAD software do less well on difficult edges. Over 150 registrations in exocad and R2CAD, the automatic method made larger errors than manual tracing when the edge of the preparation was rounded or obtuse (<a href="https://doi.org/10.2186/jpr.JPR_D_21_00344" rel="noopener">Mai et al., Journal of Prosthodontic Research, 2023</a>). Another study found that accuracy changes when the finish line is interrupted by a defect of 0.5 to 1.5 mm (<a href="https://doi.org/10.3290/j.ijcd.b3840393" rel="noopener">Park and Lee, International Journal of Computerized Dentistry, 2023</a>).</p>
+  <p>These are the cases every lab knows. The margin is rounded, interrupted, or hidden under gingiva, blood or saliva.</p>
+  <h2>What Let It Flow does</h2>
+  <p>Let It Flow finds the margin on every prepared tooth of the intraoral scan, also when it lies under the gingiva. It moves aside the gingiva that covers the line, highlights the subgingival margin and traces it, with the insertion axis, to the settings of your lab. The case opens in exocad DentalCAD with the untouched original scan next to it, so the technician checks the line instead of drawing it.</p>
+  <p>This page quotes published studies only. Let It Flow’s own figures will be added once they are measured against margins traced by technicians.</p>
+  <h2 id="faq">Questions</h2>
+  <details class="faq-item"><summary>Can AI detect the margin line on an intraoral scan?</summary><p>In published studies, yes. A 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases (Alsheghri et al., 2025). Rounded or interrupted edges remain harder, which is why the technician still checks each line.</p></details>
+  <details class="faq-item"><summary>Is the automatic margin tool of CAD software as accurate as tracing by hand?</summary><p>Not on every preparation. On rounded or obtuse edges, automatic registration in exocad and R2CAD made larger errors than manual tracing (Mai et al., 2023).</p></details>
+  <details class="faq-item"><summary>Does Let It Flow work on subgingival margins?</summary><p>Yes. Let It Flow moves aside the gingiva that covers the line, highlights the subgingival margin and traces it to the lab’s settings, with the original scan supplied for checking.</p></details>
+  <h2 id="sources">Studies quoted</h2>
+  <ol class="guide-sources">
+    <li><a href="https://doi.org/10.1016/j.compbiomed.2025.110960" rel="noopener">Alsheghri et al., Computers in Biology and Medicine, 2025</a></li>
+    <li><a href="https://doi.org/10.1002/cnm.3241" rel="noopener">Zhang et al., International Journal for Numerical Methods in Biomedical Engineering, 2019</a></li>
+    <li><a href="https://doi.org/10.2186/jpr.JPR_D_21_00344" rel="noopener">Mai et al., Journal of Prosthodontic Research, 2023</a></li>
+    <li><a href="https://doi.org/10.3290/j.ijcd.b3840393" rel="noopener">Park and Lee, International Journal of Computerized Dentistry, 2023</a></li>
+  </ol>
+  <p class="guide-cta">Let It Flow will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078. <a href="/#rdv">Book a half-hour meeting</a> or write to support@letitflow.tech to test it on your own scans.</p>
+  <nav class="guide-more" aria-labelledby="more-margin-line"><h2 id="more-margin-line">Other guides</h2><ul>
+    <li><a href="/guides/subgingival-margin-intraoral-scan/">The subgingival margin on an intraoral scan</a></li>
+    <li><a href="/guides/crown-remakes-margin/">Why crowns are remade, and the part the margin plays</a></li>
+    <li><a href="/guides/removable-die-undercuts/">Removable dies and undercuts on models from intraoral scans</a></li>
+    <li><a href="/guides/die-spacer-cement-gap/">Die spacer and cement gap in CAD/CAM crowns</a></li>
+    <li><a href="/guides/medit-alliedstar-scans-exocad/">Medit and Alliedstar scans for exocad: what the accuracy studies say</a></li>
+  </ul></nav>
+</main>
+
+<footer class="guide-footer">
+  <p>Let It Flow Dental Tech SAS, Pamiers, France. <a href="mailto:support@letitflow.tech">support@letitflow.tech</a></p>
+  <p><a href="/confidentialite.html">Privacy policy</a> <a href="/mentions-legales.html">Legal notice</a></p>
+</footer>
+
+</body>
+</html>
