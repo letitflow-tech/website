@@ -107,7 +107,7 @@ Cuando la línea se colocó demasiado alta en el escaneo, la restauración encaj
 
 ### ¿Por qué la línea se coloca a veces demasiado alta?
 
-Cuando discurre bajo la encía, esta la oculta en parte en el escaneo, y el protésico tiene que deducir su trazado. Nuestra guía en inglés sobre el [margen subgingival](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/) reúne lo que muestran los estudios.
+Cuando discurre bajo la encía, esta la oculta en parte en el escaneo, y el protésico tiene que deducir su trazado.
 
 ### ¿Qué proporción de coronas se rehace?
 
@@ -136,14 +136,6 @@ Nuestro servicio resalta y traza el margen subgingival en cada caso y proporcion
 - [Winter, Spear Education, 2020](https://www.speareducation.com/2020/11/the-cost-of-laboratory-remakes)
 - [Blatchford, Dental Economics, 2005](https://dentaleconomics.com/practice/practice-management-software/article/16395046/what-does-a-crown-cost)
 - [Glidewell, condiciones de garantía](https://glidewelldental.com/policies-and-warranties)
-
-## Otras guías
-
-- [Automatic margin line detection on intraoral scans](https://letitflow.tech/guides/margin-line-detection/)
-- [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
-- [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
-- [Die spacer and cement gap in CAD/CAM crowns](https://letitflow.tech/guides/die-spacer-cement-gap/)
-- [Medit and Alliedstar scans for exocad: what the accuracy studies say](https://letitflow.tech/guides/medit-alliedstar-scans-exocad/)
 
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 

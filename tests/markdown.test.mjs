@@ -12,8 +12,8 @@ assert.equal(r.headers.get('link'), '<https://letitflow.tech/fr/>; rel="canonica
 r = await run('/', 'text/markdown, text/html;q=0.9'); assert.ok(r); assert.equal(served.pop(), 'https://letitflow.tech/index.md');
 assert.equal(await run('/', 'text/html, text/markdown;q=0.5'), undefined, 'HTML preferred');
 r = await run('/de/index.html', 'text/markdown;q=1, */*;q=0.1'); assert.ok(r); assert.equal(served.pop(), 'https://letitflow.tech/de/index.md');
-r = await run('/fr/guides/limite-sous-gingivale-scan-intra-oral/', 'text/markdown'); assert.ok(r); assert.equal(served.pop(), 'https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/index.md');
-assert.equal(r.headers.get('link'), '<https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/>; rel="canonical"');
+r = await run('/fr/guides/couronnes-refaites-limite/', 'text/markdown'); assert.ok(r); assert.equal(served.pop(), 'https://letitflow.tech/fr/guides/couronnes-refaites-limite/index.md');
+assert.equal(r.headers.get('link'), '<https://letitflow.tech/fr/guides/couronnes-refaites-limite/>; rel="canonical"');
 assert.deepEqual(mod.config.path.length, 18);   // 12 pages (with and without index.html) and the guides of six languages
 console.log('edge function: 12 checks ok');
 

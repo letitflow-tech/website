@@ -13,7 +13,7 @@ for (const dir of ['guides/', 'fr/guides/', 'de/guides/', 'es/guides/', 'it/guid
   pages.push(dir);
   for (const slug of readdirSync(new URL(dir, site))) if (existsSync(new URL(`${dir}${slug}/index.html`, site))) pages.push(`${dir}${slug}/`);
 }
-assert.ok(pages.filter(p => /^(fr\/)?guides\/$/.test(p) || /^(fr\/)?guides\/[^/]+\/$/.test(p)).length === 14, 'two indexes and six guides in English and French');
+assert.equal(pages.length, 12, 'one index and one published guide in each of six languages, the drafts stay off the site');
 
 const text = (html) => html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<head>[\s\S]*?<\/head>/, '')
   .replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ');

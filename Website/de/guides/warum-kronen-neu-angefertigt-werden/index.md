@@ -107,7 +107,7 @@ Wurde die Grenze auf dem Scan zu hoch gesetzt, passt die Versorgung perfekt auf 
 
 ### Warum wird die Grenze manchmal zu hoch gesetzt?
 
-Verläuft die Linie unter dem Zahnfleisch, verdeckt es sie auf dem Scan teilweise, und das Labor muss ihre Lage ableiten. Unser englischsprachiger Leitfaden zur [subgingivalen Grenze](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/) fasst die Studien dazu zusammen.
+Verläuft die Linie unter dem Zahnfleisch, verdeckt es sie auf dem Scan teilweise, und das Labor muss ihre Lage ableiten.
 
 ### Welcher Anteil der Kronen wird neu angefertigt?
 
@@ -138,14 +138,6 @@ Wir heben die subgingivale Grenze auf jedem Fall hervor, zeichnen sie nach und s
 - [Winter, Spear Education, 2020](https://www.speareducation.com/2020/11/the-cost-of-laboratory-remakes)
 - [Blatchford, Dental Economics, 2005](https://dentaleconomics.com/practice/practice-management-software/article/16395046/what-does-a-crown-cost)
 - [Glidewell, Garantiebedingungen](https://glidewelldental.com/policies-and-warranties)
-
-## Weitere Leitfäden
-
-- [Automatic margin line detection on intraoral scans](https://letitflow.tech/guides/margin-line-detection/)
-- [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
-- [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
-- [Die spacer and cement gap in CAD/CAM crowns](https://letitflow.tech/guides/die-spacer-cement-gap/)
-- [Medit and Alliedstar scans for exocad: what the accuracy studies say](https://letitflow.tech/guides/medit-alliedstar-scans-exocad/)
 
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 

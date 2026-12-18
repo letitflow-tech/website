@@ -1585,3 +1585,19 @@ function setLang(lang) {
   open();
   window.addEventListener('hashchange', open);
 })();
+
+/* Publication cards open the guide in the language of the reader's device when the guide exists in it;
+   the flag at the top of the guide lets the reader change it */
+(function cardsInDeviceLang() {
+  const prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''])
+    .map(l => String(l).slice(0, 2).toLowerCase());
+  document.querySelectorAll('.pub-card[data-langs]').forEach(a => {
+    let map;
+    try { map = JSON.parse(a.dataset.langs); } catch (e) { return; }
+    /* a reader who chose this page's language and also reads it keeps it */
+    const page = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+    if (prefs.includes(page) && map[page]) { a.href = map[page]; return; }
+    const lang = prefs.find(p => map[p]);
+    if (lang) a.href = map[lang];
+  });
+})();

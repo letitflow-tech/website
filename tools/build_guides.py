@@ -166,6 +166,30 @@ LOGO = """<svg class="lif-logo" viewBox="0 0 208 60" aria-hidden="true" focusabl
       </svg>"""
 
 
+FLAGS = {"en": "gb", "fr": "fr", "de": "de", "es": "es", "it": "it", "ro": "ro"}
+LANG_NAMES = {"en": "English", "fr": "Français", "de": "Deutsch", "es": "Español", "it": "Italiano", "ro": "Română"}
+CHANGE_LANG = {"en": "Change language", "fr": "Changer de langue", "de": "Sprache ändern", "es": "Cambiar idioma",
+               "it": "Cambia lingua", "ro": "Schimbați limba"}
+
+
+def lang_picker(lang, alternates):
+    """One flag in the header; a click opens the page's other languages. A <details>, with a few lines to close it from outside."""
+    if len(alternates) < 2:
+        return ""
+    items = "".join(
+        f'<li><a class="lang-btn{" active" if l == lang else ""}" href="{p}" hreflang="{l}" lang="{l}"'
+        + (' aria-current="page"' if l == lang else "")
+        + f'><img src="/assets/flag-{FLAGS[l]}.svg" alt="" class="lang-flag-img" width="30" height="20"/>'
+        f'<span class="lang-code">{LANG_NAMES[l]}</span></a></li>' for l, p in alternates)
+    return (f'<details class="lang-dropdown glang"><summary class="lang-selected" aria-label="{CHANGE_LANG[lang]}">'
+            f'<img src="/assets/flag-{FLAGS[lang]}.svg" alt="{LANG_NAMES[lang]}" class="lang-flag-img" width="30" height="20"/>'
+            f'</summary><ul class="lang-list">{items}</ul></details>'
+            # the list closes on a tap elsewhere or on Escape
+            "<script>(function(){var d=document.querySelector('details.glang');if(!d)return;"
+            "document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});"
+            "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})()</script>")
+
+
 def head(lang, title, desc, path, alternates, jsonld):
     u = UI[lang]
     alt = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in alternates)
@@ -206,7 +230,10 @@ def head(lang, title, desc, path, alternates, jsonld):
     <a href="{home(lang)}" class="logo" aria-label="Let It Flow Dental Tech — {esc(u['home'])}">
       {LOGO}
     </a>
-    <a class="btn btn-ghost btn-nav back-link" href="{home(lang)}#rdv">{esc(u['meet'])}</a>
+    <div class="nav-right">
+    {lang_picker(lang, alternates)}
+    <a class="btn btn-ghost btn-nav back-link" href="{home(lang)}#rdv" aria-label="{esc(u['meet'])}"><span class="cta-long">{esc(u['meet'])}</span><span class="cta-short">IDS 2027</span></a>
+    </div>
   </div>
 </header>
 """
@@ -289,10 +316,11 @@ def guide_page(g, lang, updated):
     if not stack:
         body.append(f'  <p class="guide-cta">{para(u["cta"])}</p>')
     others = [o for o in GUIDES if o is not g]
-    body.append(f'  <nav class="guide-more" aria-labelledby="more-{g["id"]}"><h2 id="more-{g["id"]}">{esc(u["more"])}</h2><ul>')
-    body += [f'    <li><a href="{guide_path(o, ol)}"' + ("" if ol == lang else f' hreflang="{ol}"') + f'>{esc(o[ol]["h1"])}</a></li>'
-             for o in others for ol in [lang if lang in o else "en"]]   # a guide not yet in this language: its English page
-    body.append("  </ul></nav>")
+    if others:
+        body.append(f'  <nav class="guide-more" aria-labelledby="more-{g["id"]}"><h2 id="more-{g["id"]}">{esc(u["more"])}</h2><ul>')
+        body += [f'    <li><a href="{guide_path(o, ol)}"' + ("" if ol == lang else f' hreflang="{ol}"') + f'>{esc(o[ol]["h1"])}</a></li>'
+                 for o in others for ol in [lang if lang in o else "en"]]   # a guide not yet in this language: its English page
+        body.append("  </ul></nav>")
     if stack:
         body.append("  </div>")
         CITE.clear()

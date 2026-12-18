@@ -107,7 +107,7 @@ Quando il margine è stato posto troppo in alto sulla scansione, il manufatto co
 
 ### Perché il margine viene a volte posto troppo in alto?
 
-Quando scende sotto la gengiva, questa lo nasconde in parte sulla scansione, e l’odontotecnico deve dedurne il tracciato. La nostra guida in inglese su [questo tema](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/) raccoglie i risultati degli studi.
+Quando scende sotto la gengiva, questa lo nasconde in parte sulla scansione, e l’odontotecnico deve dedurne il tracciato.
 
 ### Quale quota di corone viene rifatta?
 
@@ -136,14 +136,6 @@ Evidenziamo e tracciamo il margine sottogengivale su ogni caso e forniamo la sca
 - [Winter, Spear Education, 2020](https://www.speareducation.com/2020/11/the-cost-of-laboratory-remakes)
 - [Blatchford, Dental Economics, 2005](https://dentaleconomics.com/practice/practice-management-software/article/16395046/what-does-a-crown-cost)
 - [Glidewell, condizioni di garanzia](https://glidewelldental.com/policies-and-warranties)
-
-## Altre guide
-
-- [Automatic margin line detection on intraoral scans](https://letitflow.tech/guides/margin-line-detection/)
-- [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
-- [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
-- [Die spacer and cement gap in CAD/CAM crowns](https://letitflow.tech/guides/die-spacer-cement-gap/)
-- [Medit and Alliedstar scans for exocad: what the accuracy studies say](https://letitflow.tech/guides/medit-alliedstar-scans-exocad/)
 
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 

@@ -119,7 +119,7 @@ Lorsque la limite a été placée trop haut sur le scan, la pièce s’ajuste pa
 
 ### Pourquoi la limite est-elle parfois placée trop haut ?
 
-Quand elle passe sous la gencive, celle-ci la masque en partie sur le scan, et le prothésiste doit en déduire le tracé. Notre guide sur la [limite sous-gingivale](https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/) réunit les résultats des études sur ce point.
+Quand elle passe sous la gencive, celle-ci la masque en partie sur le scan, et le prothésiste doit en déduire le tracé.
 
 ### Quelle est la proportion de couronnes refaites ?
 
@@ -150,14 +150,6 @@ Il met en évidence et trace la limite sous-gingivale sur chaque cas et fournit 
 - [Pigliacelli, Dental Economics, 2015](https://www.dentaleconomics.com/science-tech/article/16391638/the-true-cost-of-doing-it-for-yourself)
 - [Glidewell, conditions de garantie](https://glidewelldental.com/policies-and-warranties)
 - [Assurance Maladie, tarifs 2026](https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs)
-
-## Les autres guides
-
-- [Détection automatique de la limite de préparation sur scan intra-oral](https://letitflow.tech/fr/guides/detection-limite-de-preparation/)
-- [La limite sous-gingivale sur scan intra-oral : ce que montrent 28 études](https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/)
-- [Moignons amovibles et contre-dépouilles sur modèles issus de scans intra-oraux](https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/)
-- [L’espace ciment des couronnes en CFAO](https://letitflow.tech/fr/guides/espace-ciment-die-spacer/)
-- [Scans Medit et Alliedstar pour exocad : ce que disent les études de précision](https://letitflow.tech/fr/guides/scans-medit-alliedstar-exocad/)
 
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
