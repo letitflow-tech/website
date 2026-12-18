@@ -59,7 +59,7 @@ Let It Flow will be at IDS 2027 in Cologne, March 16 to 20, hall 2.2, stand C078
 ## Other guides
 
 - [Automatic margin line detection on intraoral scans](https://letitflow.tech/guides/margin-line-detection/)
-- [The subgingival margin on an intraoral scan](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
+- [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
 - [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
 - [Die spacer and cement gap in CAD/CAM crowns](https://letitflow.tech/guides/die-spacer-cement-gap/)
 - [Medit and Alliedstar scans for exocad: what the accuracy studies say](https://letitflow.tech/guides/medit-alliedstar-scans-exocad/)

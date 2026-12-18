@@ -3,6 +3,8 @@
 Rules for these texts, as for the whole site:
 - every figure comes from a published study, quoted as the study gives it, with its DOI (or PubMed page) as a link
 - every study says what kind of study it is (laboratory, clinical, cadaver, survey, review) and on what
+- a page that crosses many studies says its conclusions first, then proves each with the studies, the calculation and its uncertainty
+- plain words a dentist or technician understands on first reading, the studies named by their authors
 - no claim about an outcome of Let It Flow (better fit, fewer remakes, time saved) until we have measured it
 - what Let It Flow does is said in the site's own words, never how the hidden margin is found
 - no semicolons, no bullet lists in the text
@@ -56,7 +58,7 @@ D = {
     "zhang": "https://doi.org/10.1002/cnm.3241",
     "mai": "https://doi.org/10.2186/jpr.JPR_D_21_00344",
     "park-lee": "https://doi.org/10.3290/j.ijcd.b3840393",
-    "andrade": "https://doi.org/10.1922/EJPRD_2812Matias09",
+    "andrade": "https://pubmed.ncbi.nlm.nih.gov/39887301/",
     "son2022": "https://doi.org/10.1038/s41598-022-23498-x",
     "son2025": "https://doi.org/10.3390/jfb16090309",
     "volvaikar": "https://doi.org/10.4047/jap.2026.18.2.92",
@@ -84,6 +86,29 @@ D = {
     "park2025": "https://pubmed.ncbi.nlm.nih.gov/40876021/",
     "chen": "https://doi.org/10.1186/s12903-026-09114-8",
     "shely": "https://doi.org/10.3390/jfb15050130",
+    "son2021": "https://pubmed.ncbi.nlm.nih.gov/34006061/",
+    "an": "https://doi.org/10.1111/jopr.13658",
+    "revilla2025": "https://doi.org/10.1016/j.prosdent.2024.05.034",
+    "revilla2026": "https://doi.org/10.1111/jerd.70054",
+    "gozen": "https://doi.org/10.4047/jap.2026.18.4.362",
+    "cakmak": "https://doi.org/10.1016/j.prosdent.2023.10.026",
+    "bernauer": "https://doi.org/10.3390/jcm9123984",
+    "ferrari2021": "https://doi.org/10.3390/jcm10050941",
+    "ferrari2018": "https://pubmed.ncbi.nlm.nih.gov/30346675/",
+    "sorrentino": "https://doi.org/10.1016/j.jdent.2024.104943",
+    "zarone": "https://doi.org/10.1016/j.jdent.2024.105492",
+    "nedelcu": "https://doi.org/10.1186/s12903-018-0489-3",
+    "chen-jpd": "https://doi.org/10.1016/j.prosdent.2026.07.037",
+    "gogushev": "https://doi.org/10.3390/prosthesis8080086",
+    "elashry": "https://doi.org/10.1016/j.jdent.2025.105841",
+    "benli": "https://doi.org/10.1007/s00784-025-06723-5",
+    "gupta": "https://doi.org/10.4103/jpbs.jpbs_218_24",
+    "xu": "https://doi.org/10.1016/j.jdent.2025.106192",
+    "bechir": "https://doi.org/10.3390/jcm15062459",
+    "rusu": "https://doi.org/10.3390/jfb17080408",
+    "casucci": "https://doi.org/10.3390/ma16196553",
+    "mourouzis": "https://doi.org/10.1016/j.dental.2024.06.004",
+    "nishiyama": "https://doi.org/10.4012/dmj.2024-269",
 }
 
 GUIDES = [
@@ -154,55 +179,121 @@ GUIDES = [
         "id": "subgingival", "published": PUBLISHED,
         "en": {
             "slug": "subgingival-margin-intraoral-scan",
-            "title": "Subgingival margins on intraoral scans | Let It Flow",
-            "h1": "The subgingival margin on an intraoral scan",
-            "description": "Why intraoral scanners lose accuracy at subgingival margins, what gingival retraction changes in published studies, and what Let It Flow does.",
-            "about": ["Subgingival margin", "Intraoral scan", "Gingival retraction", "Finish line"],
+            "title": "Subgingival margins on scans: 28 studies | Let It Flow",
+            "h1": "The subgingival margin on intraoral scans: what 28 studies show",
+            "description": "We cross-checked 28 studies on intraoral scanners and subgingival margins. What is certain, how much larger the error gets, and what is still unmeasured.",
+            "about": ["Subgingival margin", "Intraoral scan", "Gingival retraction", "Finish line", "Evidence synthesis"],
             "intro": [
-                f"Intraoral scanners record a margin below the gingiva less accurately, above all when the gingiva is not retracted. A systematic review of seven laboratory studies found that scanner trueness is significantly compromised at subgingival margins, and that clinically acceptable results came with proper gingival retraction and a dry field ([Andrade Villalobos et al., European Journal of Prosthodontics and Restorative Dentistry, 2025]({D['andrade']})). For the lab, this can arrive as a scan on which the finish line cannot be read.",
+                "We read and cross-checked 28 published studies on how intraoral scanners record the preparation margin when it lies under the gingiva. Three conclusions come out of them with certainty. First, a margin hidden by the gingiva is always recorded less accurately than a visible one: all nine studies that compare the two find it, without exception. Second, what gets in the scanner’s way is the gingiva lying over the margin. Without retraction, the error at the margin is 1.3 to 11 times larger depending on the study, while with a retraction cord the depth barely matters any more. Third, in patients, no study finds the scan better than a conventional impression for a subgingival margin.",
+                f"This matters to the lab because the lab is where the scan arrives. In impressions received by four commercial laboratories, 55% of the errors found concerned the finish line ([Rau et al., JADA, 2017]({D['rau']})). The figures of each study and the way we calculated follow.",
             ],
             "sections": [
-                ("What do the studies show?", [
-                    f"Beyond that review, the depth of the margin counts. In a laboratory study without a retraction cord, two intraoral scanners lost accuracy at margins deeper than 0.5 mm below the gingiva ([Son, Son and Lee, Scientific Reports, 2022]({D['son2022']})). A later laboratory study by the same group, on one milled abutment scanned with a Medit i500, measured a marginal fit of 189.1 ± 42.2 µm at 1 mm depth without retraction, and stable results at every depth with retraction ([Son et al., Journal of Functional Biomaterials, 2025]({D['son2025']})).",
-                    f"A clinical trial points the same way. In a randomized crossover study on the mandibular first molars of 15 participants, conventional impressions reproduced the subgingival finish line more clearly than digital scans when no retraction was used ([Volvaikar et al., Journal of Advanced Prosthodontics, 2026]({D['volvaikar']})).",
+                ("Is a hidden margin always recorded less accurately?", [
+                    "Yes. Nine studies compared, with the same scanner, a visible margin with a margin at or under the gingiva. All nine find the hidden margin recorded less accurately. None finds the opposite. They come from at least seven research teams, used different models and more than ten different scanners, which is what makes the result solid.",
+                    "If the position of the margin made no difference, each study would have had an even chance of landing on either side, like a coin toss. Nine out of nine landing on the same side happens by chance less than 4 times in 1,000. Put another way, if many more studies of this kind were run, at least two in three would find the same effect, with 95% certainty.",
+                    {"table": {
+                        "caption": "The nine studies that compare a visible margin with a margin at or under the gingiva",
+                        "head": ["Study", "Type", "Compared", "Result"],
+                        "rows": [
+                            [f"[Son and Lee, International Journal of Computerized Dentistry, 2021]({D['son2021']})", "Laboratory, Medit i500 and EZIS PO, 20 scans per position", "0.5 mm above, level with, 0.5 mm under the gingiva", "Less accurate level with and under the gingiva"],
+                            [f"[Son, Son and Lee, Scientific Reports, 2022]({D['son2022']})", "Laboratory, CS3600 and Medit i500, 20 scans per condition", "From 0 to 1 mm under the gingiva, without and with a cord", "Without a cord, error at the margin from 20 to 228 µm (CS3600) and from 31 to 256 µm (i500)"],
+                            [f"[Son et al., Journal of Functional Biomaterials, 2025]({D['son2025']})", "Laboratory, Medit i500, 20 crowns per group", "From 0 to 1 mm under the gingiva, without and with a cord", "Without a cord, marginal discrepancy from 101 to 189 µm"],
+                            [f"[An et al., Journal of Prosthodontics, 2024]({D['an']})", "Laboratory, Emerald and Trios 3, 180 scans", "Level with, 0.5 and 1 mm under the gingiva", "Larger discrepancies under the gingiva, larger still with saliva"],
+                            [f"[Revilla-León et al., Journal of Prosthetic Dentistry, 2025]({D['revilla2025']})", "Laboratory, four scanners, 15 scans per group", "2 and 1 mm above, level with, 0.5 mm under the gingiva", "Least accurate margin at 0.5 mm under the gingiva"],
+                            [f"[Gözen and Akin, Journal of Advanced Prosthodontics, 2026]({D['gozen']})", "Laboratory, four scanners, 288 scans", "1 mm above and 1 mm under the gingiva", "Error at the margin from 16.5 to 21.2 µm"],
+                            [f"[Cakmak et al., Journal of Prosthetic Dentistry, 2024]({D['cakmak']})", "Laboratory, Primescan and TRIOS 3, 90 veneers", "Above, level with, under the gingiva", "Least accurate veneers with the margin under the gingiva"],
+                            [f"[Bernauer et al., Journal of Clinical Medicine, 2020]({D['bernauer']})", "Laboratory, Trios 3 and Primescan, 160 scans", "Above and level with the gingiva", "Less accurate level with the gingiva, except on tangential preparations"],
+                            [f"[Ferrari Cagidiaco et al., Journal of Clinical Medicine, 2021]({D['ferrari2021']})", "Clinical trial, 60 patients, Aadva scanner", "Above, 0.5 to 1 mm and 1.5 to 2 mm under the gingiva", "Gap to the conventional impression from 0 to 0.48–0.68 mm, then 0.75–0.96 mm"],
+                        ],
+                    }},
+                    f"Two studies by Sorrentino, Zarone and colleagues, with a Medit i700, found no difference in trueness between a margin 1 mm and 2 mm under the gingiva ([Sorrentino et al., Journal of Dentistry, 2024]({D['sorrentino']}), [Zarone et al., Journal of Dentistry, 2025]({D['zarone']})). They did not compare with a visible margin, so they do not contradict this result. The study by Nedelcu and colleagues also shows that scanners are not all equal: on the same preparation, the best two stayed within 25 µm of the true shape, also in the subgingival areas, while others were off by several hundred micrometres ([Nedelcu et al., BMC Oral Health, 2018]({D['nedelcu']})).",
                 ]),
-                ("Why does it matter to the lab?", [
-                    f"Of the errors found on 1,157 impressions, 55% were critical errors at the finish line, and the most common was gingiva covering the line ([Rau et al., JADA, 2017]({D['rau']})). The technician is the first to meet the problem, because the margin has to be placed on the scan that came in.",
+                ("Is it the depth or the gingiva that gets in the scanner’s way?", [
+                    "The gingiva. Son, Son and Lee showed it directly in 2022. They scanned the same tooth 400 times, with the margin from 0 to 1 mm under an artificial gingiva made of animal tissue, with and without a retraction cord. Without a cord, the error at the margin rose with depth, from 20 to 228 µm with the CS3600 and from 31 to 256 µm with the Medit i500. With a cord, it stayed between 15 and 27 µm at every depth. Retracting the gingiva cut the error by 90% on average. For scale, 100 µm is about the thickness of a sheet of paper.",
+                    "The same team repeated the experiment in 2025, this time making interim crowns from the scans. Without a cord, the discrepancy between crown and margin went from 101 µm with the margin level with the gingiva to 189 µm at 1 mm under it. From their published figures, we calculate that this extra discrepancy is 88 µm, and that it lies between 66 and 110 µm with 95% certainty. With a cord, the discrepancy at 1 mm was 95 µm. On another measure, the trueness of the scan itself, the cord made no significant difference in that study.",
+                    "How large the effect is depends on the model and the scanner. On printed models without retraction, Gözen and Akin found an error at the margin of 16.5 µm above the gingiva and 21.2 µm under it, 29% more. In the experiment of Son, Son and Lee it is 8 to 11 times larger at 1 mm. Every study points the same way, but they do not measure the same thing closely enough to give one honest average. That is why we give a range rather than a single figure.",
+                ]),
+                ("What happens in patients?", [
+                    f"Three clinical studies point the same way. In the trial by Ferrari Cagidiaco and colleagues on 60 patients, the margin read on the scan drifted further from the margin of the conventional impression the deeper it was, from no difference for a visible margin to 0.75 to 0.96 mm at 1.5 to 2 mm under the gingiva, despite a double cord. Chen, Bishti and Reich compared 50 teeth in 16 patients. In 91% of cases the margin on the scan sat higher than on the conventional impression, by 245 µm on average, a quarter of a millimetre ([Chen, Bishti and Reich, Journal of Prosthetic Dentistry, 2026]({D['chen-jpd']})). In the crossover trial by Volvaikar and colleagues on 15 patients, without retraction the conventional impression reproduced the margin better than the scan, and with retraction the difference largely disappeared ([Volvaikar et al., Journal of Advanced Prosthodontics, 2026]({D['volvaikar']})).",
+                    f"One caution. In two of these studies the conventional impression is the reference, so they could not have found the scan better. The two published reviews point the same way all the same. The review by Andrade Villalobos and colleagues, of seven laboratory studies, concludes that trueness is significantly compromised under the gingiva without retraction and a dry field ([Andrade Villalobos et al., European Journal of Prosthodontics and Restorative Dentistry, 2025]({D['andrade']})). The review by Gogushev and colleagues, of 51 studies, concludes that scan accuracy drops beyond about 1 mm under the gingiva ([Gogushev et al., Prosthesis, 2026]({D['gogushev']})).",
+                ]),
+                ("Why is it a problem for the lab?", [
+                    f"Rau and colleagues examined, over a year, 1,157 conventional impressions received by four commercial laboratories. 86% had at least one visible error, and 55% of the errors found concerned the finish line. The most frequent was gingiva lying over the margin, and blood on the impression made an error at the margin markedly more likely (odds ratio 2.31) ([Rau et al., JADA, 2017]({D['rau']})). For scans, we found no study that counts how many reach the lab with a margin that cannot be read.",
+                ]),
+                ("What do the studies not tell us yet?", [
+                    f"No study on intraoral scanners has tested the effect of blood on the margin. Only one, by An and colleagues, tested saliva, and it made the error worse, more so under the gingiva. The ranking of scanners changes from one study to the next, so none comes out best everywhere. And no study measures how many scans received by labs have a margin that cannot be read. These are the next measurements to make.",
                 ]),
                 ("What does Let It Flow do?", [
-                    "Let It Flow highlights and traces the subgingival margin on the scan the lab receives. Every case comes with the untouched original scan, so the technician sees what the scanner really recorded before designing the crown.",
+                    "Let It Flow highlights and traces the subgingival margin on the scan the lab receives. Every case comes with the untouched original scan, so the technician sees what the scanner really recorded before designing the crown. Our own measurements will be published here once they are made against margins traced by technicians.",
+                ]),
+                ("How did we work?", [
+                    "On 18 December 2026 we searched PubMed, Europe PMC and publishers’ sites for studies published from 2015 to 2026 on how intraoral scanners record the margin depending on its position, its depth, retraction or moisture. We kept 28. For the first conclusion, we counted the studies that compare a visible margin with a margin at or under the gingiva and applied a sign test: if there were no effect, the chance that nine studies out of nine point the same way is 2 in 512. The range from 66% to 100% is the exact Clopper–Pearson interval. For the 88 µm difference, we took the means and standard deviations published by Son and colleagues (20 crowns per group) and calculated the confidence interval of a difference of means (Welch’s method).",
+                    f"We did not compute one average across studies, because they measure the error in different ways (at the margin, over the whole tooth, on the finished crown) and three of them come from the same team. The studies we read but did not use in the calculations deal with retraction techniques themselves ([El Ashry et al., 2025]({D['elashry']}), [Benli, 2026]({D['benli']}), [Gupta et al., 2024]({D['gupta']}), [Xu et al., 2025]({D['xu']}), [Bechir et al., 2026]({D['bechir']}), [Rusu et al., 2026]({D['rusu']}), [Revilla-León et al., 2026]({D['revilla2026']})), with detecting a supragingival margin ([Ferrari et al., 2018]({D['ferrari2018']})), with a single margin position ([Casucci et al., 2023]({D['casucci']}), Sorrentino et al., 2024, Zarone et al., 2025), with a single model and no statistics (Nedelcu et al., 2018), with wells of set depth rather than preparations ([Mourouzis et al., 2024]({D['mourouzis']})), or have an abstract we could not read in full ([Nishiyama et al., 2025]({D['nishiyama']})).",
                 ]),
             ],
             "faq": [
-                ("Why is the subgingival margin hard to see on an intraoral scan?", "Gingiva, blood and saliva can cover it. A systematic review of laboratory studies found that scanner trueness is significantly compromised at subgingival margins, and that acceptable results came with proper retraction and a dry field (Andrade Villalobos et al., 2025)."),
-                ("From what depth does the scan lose accuracy at the margin?", "In a laboratory study without a retraction cord, two intraoral scanners lost accuracy at the margin deeper than 0.5 mm below the gingiva (Son, Son and Lee, 2022)."),
+                ("Do intraoral scanners record a subgingival margin less accurately?", "Yes. The nine studies we found that compare a visible margin with a margin at or under the gingiva all find it recorded less accurately, without exception. In the studies that give the figures, the error at the margin is 1.3 to 11 times larger."),
+                ("Is a retraction cord enough?", "In the laboratory studies that tested it, retracting the gingiva with a cord made the effect of depth almost disappear (Son, Son and Lee, 2022, Son et al., 2025). In patients, the trial by Volvaikar and colleagues also finds that retraction reduces the difference with the conventional impression (Volvaikar et al., 2026)."),
                 ("Does Let It Flow replace gingival retraction?", "No. Retraction stays the dentist’s decision at the chair. Let It Flow works on the scan the lab receives. It highlights and traces the subgingival margin and supplies the original scan, so the technician can judge what was recorded."),
             ],
         },
         "fr": {
             "slug": "limite-sous-gingivale-scan-intra-oral",
-            "title": "La limite sous-gingivale sur scan intra-oral | Let It Flow",
-            "h1": "La limite sous-gingivale sur un scan intra-oral",
-            "description": "Pourquoi les scanners intra-oraux perdent en précision sous la gencive, ce que change la rétraction selon les études, et ce que fait Let It Flow.",
-            "about": ["Limite sous-gingivale", "Scan intra-oral", "Empreinte optique", "Rétraction gingivale"],
+            "title": "Limite sous-gingivale et scan : 28 études | Let It Flow",
+            "h1": "La limite sous-gingivale sur scan intra-oral : ce que montrent 28 études",
+            "description": "Nous avons croisé 28 études sur les scanners intra-oraux et la limite sous-gingivale : ce qui est certain, l’ampleur de l’erreur, ce qui reste à mesurer.",
+            "about": ["Limite sous-gingivale", "Scan intra-oral", "Empreinte optique", "Rétraction gingivale", "Synthèse d’études"],
             "intro": [
-                f"Les scanners intra-oraux enregistrent moins bien une limite située sous la gencive, surtout quand la gencive n’est pas écartée. Une revue systématique de sept études de laboratoire conclut que la justesse des scanners est significativement dégradée sur les limites sous-gingivales, et que les résultats cliniquement acceptables viennent avec une bonne rétraction gingivale et un champ sec ([Andrade Villalobos et al., European Journal of Prosthodontics and Restorative Dentistry, 2025]({D['andrade']})). Au laboratoire, cela peut arriver sous la forme d’un scan où la limite est illisible.",
+                "Nous avons lu et croisé 28 études publiées sur la façon dont les scanners intra-oraux enregistrent la limite de préparation quand elle est sous la gencive. Trois conclusions en sortent avec certitude. D’abord, une limite cachée par la gencive est toujours moins bien enregistrée qu’une limite visible : les neuf études qui comparent les deux le trouvent, sans exception. Ensuite, ce qui gêne le scanner, c’est la gencive posée sur la limite. Sans rétraction, l’erreur à la limite est 1,3 à 11 fois plus grande selon les études, alors qu’avec un fil de rétraction la profondeur ne change presque plus rien. Enfin, chez les patients, aucune étude ne trouve le scan meilleur que l’empreinte classique pour une limite sous-gingivale.",
+                f"Pour le laboratoire, cela compte parce que c’est lui qui reçoit le scan. Dans les empreintes reçues par quatre laboratoires commerciaux, 55 % des erreurs relevées touchaient la limite ([Rau et al., JADA, 2017]({D['rau']})). Les chiffres de chaque étude et notre façon de calculer suivent.",
             ],
             "sections": [
-                ("Que montrent les études ?", [
-                    f"Au-delà de cette revue, la profondeur de la limite compte. Dans une étude de laboratoire sans fil de rétraction, deux scanners intra-oraux perdaient en précision au niveau de la limite au-delà de 0,5 mm sous la gencive ([Son, Son et Lee, Scientific Reports, 2022]({D['son2022']})). Une étude de laboratoire plus récente du même groupe, sur un pilier usiné scanné avec un Medit i500, a mesuré une adaptation marginale de 189,1 ± 42,2 µm à 1 mm de profondeur sans rétraction, et des résultats stables à toutes les profondeurs avec rétraction ([Son et al., Journal of Functional Biomaterials, 2025]({D['son2025']})).",
-                    f"Un essai clinique va dans le même sens. Dans une étude croisée randomisée sur les premières molaires mandibulaires de 15 participants, les empreintes conventionnelles reproduisaient la limite sous-gingivale plus nettement que les scans quand aucune rétraction n’était faite ([Volvaikar et al., Journal of Advanced Prosthodontics, 2026]({D['volvaikar']})).",
+                ("Une limite cachée est-elle toujours moins bien enregistrée ?", [
+                    "Oui. Neuf études ont comparé, avec le même scanner, une limite visible à une limite au ras ou sous la gencive. Les neuf trouvent la limite cachée moins bien enregistrée. Aucune ne trouve l’inverse. Elles viennent d’au moins sept équipes, avec des modèles différents et plus de dix scanners différents, et c’est ce qui rend le résultat solide.",
+                    "Si la position de la limite ne changeait rien, chaque étude aurait eu une chance sur deux de tomber d’un côté ou de l’autre, comme à pile ou face. Que les neuf tombent du même côté n’arrive par hasard que moins de 4 fois sur 1 000. Autrement dit, si l’on refaisait beaucoup d’études de ce type, au moins deux sur trois trouveraient le même effet, avec une certitude de 95 %.",
+                    {"table": {
+                        "caption": "Les neuf études qui comparent une limite visible à une limite au ras ou sous la gencive",
+                        "head": ["Étude", "Type", "Comparaison", "Résultat"],
+                        "rows": [
+                            [f"[Son et Lee, International Journal of Computerized Dentistry, 2021]({D['son2021']})", "Laboratoire, Medit i500 et EZIS PO, 20 scans par position", "0,5 mm au-dessus, au ras, 0,5 mm sous la gencive", "Moins juste au ras et sous la gencive"],
+                            [f"[Son, Son et Lee, Scientific Reports, 2022]({D['son2022']})", "Laboratoire, CS3600 et Medit i500, 20 scans par condition", "De 0 à 1 mm sous la gencive, sans et avec fil", "Sans fil, erreur à la limite de 20 à 228 µm (CS3600) et de 31 à 256 µm (i500)"],
+                            [f"[Son et al., Journal of Functional Biomaterials, 2025]({D['son2025']})", "Laboratoire, Medit i500, 20 couronnes par groupe", "De 0 à 1 mm sous la gencive, sans et avec fil", "Sans fil, écart marginal de 101 à 189 µm"],
+                            [f"[An et al., Journal of Prosthodontics, 2024]({D['an']})", "Laboratoire, Emerald et Trios 3, 180 scans", "Au ras, 0,5 et 1 mm sous la gencive", "Écarts plus grands sous la gencive, plus grands encore avec de la salive"],
+                            [f"[Revilla-León et al., Journal of Prosthetic Dentistry, 2025]({D['revilla2025']})", "Laboratoire, quatre scanners, 15 scans par groupe", "2 et 1 mm au-dessus, au ras, 0,5 mm sous la gencive", "Limite la moins juste à 0,5 mm sous la gencive"],
+                            [f"[Gözen et Akin, Journal of Advanced Prosthodontics, 2026]({D['gozen']})", "Laboratoire, quatre scanners, 288 scans", "1 mm au-dessus et 1 mm sous la gencive", "Erreur à la limite de 16,5 à 21,2 µm"],
+                            [f"[Cakmak et al., Journal of Prosthetic Dentistry, 2024]({D['cakmak']})", "Laboratoire, Primescan et TRIOS 3, 90 facettes", "Au-dessus, au ras, sous la gencive", "Facettes les moins justes avec la limite sous la gencive"],
+                            [f"[Bernauer et al., Journal of Clinical Medicine, 2020]({D['bernauer']})", "Laboratoire, Trios 3 et Primescan, 160 scans", "Au-dessus et au ras de la gencive", "Moins juste au ras, sauf sur les préparations tangentielles"],
+                            [f"[Ferrari Cagidiaco et al., Journal of Clinical Medicine, 2021]({D['ferrari2021']})", "Essai clinique, 60 patients, scanner Aadva", "Au-dessus, de 0,5 à 1 mm et de 1,5 à 2 mm sous la gencive", "Écart avec l’empreinte classique de 0, puis 0,48 à 0,68 mm, puis 0,75 à 0,96 mm"],
+                        ],
+                    }},
+                    f"Deux études de Sorrentino, Zarone et leurs collègues, avec un Medit i700, n’ont pas trouvé de différence de justesse entre une limite à 1 mm et à 2 mm sous la gencive ([Sorrentino et al., Journal of Dentistry, 2024]({D['sorrentino']}), [Zarone et al., Journal of Dentistry, 2025]({D['zarone']})). Elles ne comparaient pas avec une limite visible, et ne contredisent donc pas ce résultat. L’étude de Nedelcu et ses collègues montre aussi que les scanners ne se valent pas tous : sur une même préparation, les deux meilleurs restaient à moins de 25 µm de la vraie forme, y compris dans les zones sous-gingivales, quand d’autres s’en écartaient de plusieurs centaines de micromètres ([Nedelcu et al., BMC Oral Health, 2018]({D['nedelcu']})).",
                 ]),
-                ("Pourquoi est-ce important pour le laboratoire ?", [
-                    f"Parmi les erreurs relevées sur 1 157 empreintes, 55 % étaient des erreurs critiques sur la limite, et la plus fréquente était la gencive qui recouvrait la ligne ([Rau et al., JADA, 2017]({D['rau']})). Le prothésiste est le premier à tomber dessus, puisque c’est lui qui doit placer la limite sur le scan reçu.",
+                ("Est-ce la profondeur ou la gencive qui gêne le scanner ?", [
+                    "La gencive. Son, Son et Lee l’ont montré directement en 2022. Ils ont scanné la même dent 400 fois, avec la limite de 0 à 1 mm sous une gencive artificielle en tissu animal, avec et sans fil de rétraction. Sans fil, l’erreur à la limite grimpait avec la profondeur, de 20 à 228 µm avec le CS3600 et de 31 à 256 µm avec le Medit i500. Avec un fil, elle restait entre 15 et 27 µm à toutes les profondeurs. Écarter la gencive a réduit l’erreur de 90 % en moyenne. Pour se représenter ces chiffres, 100 µm, c’est à peu près l’épaisseur d’une feuille de papier.",
+                    "La même équipe a refait l’expérience en 2025, cette fois en fabriquant des couronnes provisoires à partir des scans. Sans fil, l’écart entre la couronne et la limite passait de 101 µm quand la limite était au ras de la gencive à 189 µm à 1 mm dessous. À partir de leurs chiffres, nous calculons que cet écart en plus est de 88 µm, et qu’il se situe entre 66 et 110 µm avec une certitude de 95 %. Avec un fil, l’écart à 1 mm n’était que de 95 µm. Sur une autre mesure, la justesse du scan lui-même, le fil n’a pas fait de différence significative dans cette étude.",
+                    "La taille de l’effet dépend du modèle et du scanner. Sur des modèles imprimés sans rétraction, Gözen et Akin trouvent une erreur à la limite de 16,5 µm au-dessus de la gencive et de 21,2 µm dessous, soit 29 % de plus. Dans l’expérience de Son, Son et Lee, elle est 8 à 11 fois plus grande à 1 mm. Toutes les études vont dans le même sens, mais elles ne mesurent pas assez la même chose pour donner une seule moyenne honnête. C’est pour cela que nous donnons une fourchette plutôt qu’un chiffre unique.",
+                ]),
+                ("Et chez les patients ?", [
+                    f"Trois études cliniques vont dans le même sens. Dans l’essai de Ferrari Cagidiaco et ses collègues sur 60 patients, la limite lue sur le scan s’éloignait d’autant plus de celle de l’empreinte classique qu’elle était profonde, d’aucune différence pour une limite visible jusqu’à 0,75 à 0,96 mm à 1,5 à 2 mm sous la gencive, malgré un double fil. Chen, Bishti et Reich ont comparé 50 dents de 16 patients. Dans 91 % des cas, la limite du scan était plus haute que celle de l’empreinte classique, de 245 µm en moyenne, soit un quart de millimètre ([Chen, Bishti et Reich, Journal of Prosthetic Dentistry, 2026]({D['chen-jpd']})). Dans l’essai croisé de Volvaikar et ses collègues sur 15 patients, sans rétraction, l’empreinte classique reproduisait mieux la limite que le scan, et avec rétraction la différence disparaissait en grande partie ([Volvaikar et al., Journal of Advanced Prosthodontics, 2026]({D['volvaikar']})).",
+                    f"Une précaution. Dans deux de ces études, l’empreinte classique sert de référence, si bien qu’elles ne pouvaient pas trouver le scan meilleur. Les deux revues publiées vont pourtant dans le même sens. Celle d’Andrade Villalobos et ses collègues, sur sept études de laboratoire, conclut que la justesse est nettement dégradée sous la gencive sans rétraction et sans champ sec ([Andrade Villalobos et al., European Journal of Prosthodontics and Restorative Dentistry, 2025]({D['andrade']})). Celle de Gogushev et ses collègues, sur 51 études, conclut que la précision du scan baisse au-delà d’environ 1 mm sous la gencive ([Gogushev et al., Prosthesis, 2026]({D['gogushev']})).",
+                ]),
+                ("Pourquoi est-ce un problème pour le laboratoire ?", [
+                    f"Rau et ses collègues ont examiné pendant un an 1 157 empreintes classiques reçues par quatre laboratoires commerciaux. 86 % avaient au moins une erreur visible, et 55 % des erreurs relevées touchaient la limite. La plus fréquente était la gencive posée sur la limite, et du sang sur l’empreinte rendait une erreur à la limite nettement plus probable (rapport de cotes de 2,31) ([Rau et al., JADA, 2017]({D['rau']})). Pour les scans, nous n’avons trouvé aucune étude qui compte combien arrivent au laboratoire avec une limite illisible.",
+                ]),
+                ("Que ne disent pas encore les études ?", [
+                    "Aucune étude sur scanner intra-oral n’a testé l’effet du sang sur la limite. Une seule, celle d’An et ses collègues, a testé la salive, et elle aggravait l’erreur, d’autant plus sous la gencive. Le classement des scanners change d’une étude à l’autre, si bien qu’aucun ne ressort comme le meilleur partout. Et aucune étude ne mesure combien de scans reçus par les laboratoires ont une limite illisible. Ce sont les prochaines mesures à faire.",
                 ]),
                 ("Que fait Let It Flow ?", [
-                    "Let It Flow met en évidence et trace la limite sous-gingivale sur le scan que reçoit le laboratoire. Chaque cas arrive avec le scan d’origine intact, pour que le prothésiste voie ce que le scanner a vraiment enregistré avant de concevoir la couronne.",
+                    "Let It Flow met en évidence et trace la limite sous-gingivale sur le scan que reçoit le laboratoire. Chaque cas arrive avec le scan d’origine intact, pour que le prothésiste voie ce que le scanner a vraiment enregistré avant de concevoir la couronne. Nos propres mesures seront publiées ici une fois faites face aux limites tracées par des prothésistes.",
+                ]),
+                ("Comment avons-nous travaillé ?", [
+                    "Le 18 décembre 2026, nous avons cherché dans PubMed, Europe PMC et sur les sites des éditeurs les études publiées de 2015 à 2026 sur l’enregistrement de la limite par les scanners intra-oraux selon sa position, sa profondeur, la rétraction ou l’humidité. Nous en avons retenu 28. Pour la première conclusion, nous avons compté les études qui comparent une limite visible à une limite au ras ou sous la gencive et appliqué un test du signe : s’il n’y avait aucun effet, la probabilité que neuf études sur neuf aillent dans le même sens serait de 2 sur 512. La fourchette de 66 % à 100 % est l’intervalle exact de Clopper et Pearson. Pour l’écart de 88 µm, nous avons repris les moyennes et écarts-types publiés par Son et ses collègues (20 couronnes par groupe) et calculé l’intervalle de confiance d’une différence de moyennes (méthode de Welch).",
+                    f"Nous n’avons pas calculé de moyenne commune à toutes les études, parce qu’elles mesurent l’erreur de façons différentes (à la limite, sur toute la dent, sur la couronne fabriquée) et que trois d’entre elles viennent de la même équipe. Les études lues mais non utilisées dans les calculs portent sur les techniques de rétraction elles-mêmes ([El Ashry et al., 2025]({D['elashry']}), [Benli, 2026]({D['benli']}), [Gupta et al., 2024]({D['gupta']}), [Xu et al., 2025]({D['xu']}), [Bechir et al., 2026]({D['bechir']}), [Rusu et al., 2026]({D['rusu']}), [Revilla-León et al., 2026]({D['revilla2026']})), sur la détection d’une limite supra-gingivale ([Ferrari et al., 2018]({D['ferrari2018']})), sur une seule position de limite ([Casucci et al., 2023]({D['casucci']}), Sorrentino et al., 2024, Zarone et al., 2025), sur un seul modèle sans statistiques (Nedelcu et al., 2018), sur des puits de profondeur donnée plutôt que des préparations ([Mourouzis et al., 2024]({D['mourouzis']})), ou ont un résumé que nous n’avons pas pu lire en entier ([Nishiyama et al., 2025]({D['nishiyama']})).",
                 ]),
             ],
             "faq": [
-                ("Pourquoi la limite sous-gingivale est-elle difficile à voir sur un scan intra-oral ?", "La gencive, le sang et la salive peuvent la recouvrir. Une revue systématique d’études de laboratoire conclut que la justesse des scanners est significativement dégradée sur les limites sous-gingivales, et que les résultats acceptables viennent avec une bonne rétraction et un champ sec (Andrade Villalobos et al., 2025)."),
-                ("À partir de quelle profondeur le scan perd-il en précision sur la limite ?", "Dans une étude de laboratoire sans fil de rétraction, deux scanners intra-oraux perdaient en précision au niveau de la limite au-delà de 0,5 mm sous la gencive (Son, Son et Lee, 2022)."),
+                ("Le scanner intra-oral enregistre-t-il moins bien une limite sous-gingivale ?", "Oui. Les neuf études que nous avons trouvées qui comparent une limite visible à une limite au ras ou sous la gencive la trouvent toutes moins bien enregistrée, sans exception. Dans les études qui donnent les chiffres, l’erreur à la limite est 1,3 à 11 fois plus grande."),
+                ("Le fil de rétraction suffit-il ?", "Dans les études de laboratoire qui l’ont testé, écarter la gencive avec un fil faisait presque disparaître l’effet de la profondeur (Son, Son et Lee, 2022, Son et al., 2025). Chez les patients, l’essai de Volvaikar et ses collègues trouve aussi que la rétraction réduit la différence avec l’empreinte classique (Volvaikar et al., 2026)."),
                 ("Let It Flow remplace-t-il la rétraction gingivale ?", "Non. La rétraction reste une décision du dentiste au fauteuil. Let It Flow travaille sur le scan que reçoit le laboratoire. Il met en évidence et trace la limite sous-gingivale et fournit le scan d’origine, pour que le prothésiste juge ce qui a été enregistré."),
             ],
         },

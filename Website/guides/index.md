@@ -15,9 +15,9 @@ Each guide answers a question labs ask us, with the published study behind every
 
 How accurate is automatic margin line detection? What published studies measured, where it still fails, and how Let It Flow traces the margin.
 
-## [The subgingival margin on an intraoral scan](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
+## [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
 
-Why intraoral scanners lose accuracy at subgingival margins, what gingival retraction changes in published studies, and what Let It Flow does.
+We cross-checked 28 studies on intraoral scanners and subgingival margins. What is certain, how much larger the error gets, and what is still unmeasured.
 
 ## [Why crowns are remade, and the part the margin plays](https://letitflow.tech/guides/crown-remakes-margin/)
 

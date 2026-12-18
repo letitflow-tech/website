@@ -19,7 +19,7 @@ SKIP_TAGS = {"script", "style", "svg", "template", "noscript", "input", "textare
 SKIP_CLASSES = {"cmp", "cases", "cmp-legend", "quip", "sr-only", "wf-fig", "countdown-blocks", "countdown-label", "booking-head",
                 "booking-body", "booking-done", "dock-close"}
 BLOCK = {"p", "h1", "h2", "h3", "h4", "ul", "ol", "li", "details", "summary", "blockquote", "div", "section", "article",
-         "header", "footer", "main", "nav", "aside", "picture", "figure", "figcaption", "address"}
+         "header", "footer", "main", "nav", "aside", "picture", "figure", "figcaption", "address", "table"}
 
 
 def page_url(lang):
@@ -94,6 +94,17 @@ def blocks(el, base, top=False):
             lines = [squash(inline(li, base)).replace("\n", " ") for li in items]
             return ["\n".join(f"- {t}" for t in lines if t)]
         return [b for li in items for b in blocks(li, base)]
+    if n == "table":   # a pipe table, caption first
+        out = []
+        cap = el.find("caption")
+        if cap: out.append(squash(inline(cap, base)).replace("\n", " "))
+        rows = [[squash(inline(c, base)).replace("\n", " ").replace("|", "/") for c in tr.find_all(["th", "td"])]
+                for tr in el.find_all("tr")]
+        if rows:
+            lines = ["| " + " | ".join(rows[0]) + " |", "|" + "---|" * len(rows[0])]
+            lines += ["| " + " | ".join(r) + " |" for r in rows[1:]]
+            out.append("\n".join(lines))
+        return out
     if n == "details":
         out = []
         s = el.find("summary")

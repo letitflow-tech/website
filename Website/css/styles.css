@@ -634,6 +634,12 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .guide-sources { padding-left: 22px; }
 .guide-sources li { font-size: 15px; }
 .guide-cta { margin-top: 40px !important; padding: 20px 24px; border-left: 4px solid var(--blue); background: var(--mist); }
+.guide-table { margin-top: 20px; overflow-x: auto; }
+.guide-table table { width: 100%; border-collapse: collapse; font-size: 15px; color: var(--ink-2); }
+.guide-table caption { margin-bottom: 8px; text-align: left; font-size: 15px; color: var(--ink-3); }
+.guide-table th, .guide-table td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.guide-table th { font-weight: 700; color: var(--ink); }
+.guide-table td:first-child { min-width: 9em; }
 .guide-more ul { padding-left: 0; list-style: none; }
 .guide-footer { max-width: 760px; margin: 0 auto; padding: 24px 24px 48px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-3); }
 .guide-footer a { margin-right: 16px; color: var(--ink-2); }

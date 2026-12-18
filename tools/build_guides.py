@@ -53,10 +53,34 @@ def para(t):
     return "".join(out)
 
 
+def texts(ps):
+    """The strings of a section: its paragraphs, and the caption and cells of a table ({"table": ...})."""
+    for p in ps:
+        if isinstance(p, dict):
+            tb = p["table"]
+            yield tb["caption"]
+            yield from tb["head"]
+            for r in tb["rows"]:
+                yield from r
+        else:
+            yield p
+
+
+def block(p):
+    """The HTML of one section item: a paragraph, or a table of the studies compared."""
+    if not isinstance(p, dict):
+        return f"  <p>{para(p)}</p>"
+    tb = p["table"]
+    rows = "".join("<tr>" + "".join(f"<td>{para(c)}</td>" for c in r) + "</tr>" for r in tb["rows"])
+    head = "".join(f'<th scope="col">{para(c)}</th>' for c in tb["head"])
+    return (f'  <div class="guide-table"><table><caption>{para(tb["caption"])}</caption>'
+            f"<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>")
+
+
 def links(t):
     """The external links of a guide's text, in order, once each: the studies it quotes."""
     found, seen = [], {}
-    for p in t["intro"] + [x for _, ps in t["sections"] for x in ps]:
+    for p in list(t["intro"]) + [x for _, ps in t["sections"] for x in texts(ps)]:
         rest = p
         while "](" in rest and "[" in rest:
             a = rest.index("["); b = rest.index("](", a); c = rest.index(")", b)
@@ -179,7 +203,7 @@ def guide_page(g, lang, updated):
     body += [f"  <p>{para(p)}</p>" for p in t["intro"]]
     for h2, paras in t["sections"]:
         body.append(f"  <h2>{esc(h2)}</h2>")
-        body += [f"  <p>{para(p)}</p>" for p in paras]
+        body += [block(p) for p in paras]
     body.append(f'  <h2 id="faq">{esc(u["faq"])}</h2>')
     for q, a in t["faq"]:
         body.append(f'  <details class="faq-item"><summary>{esc(q)}</summary><p>{para(a)}</p></details>')

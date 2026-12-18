@@ -15,9 +15,9 @@ Chaque guide répond à une question que les laboratoires nous posent, avec pour
 
 La détection automatique de la limite est-elle fiable ? Ce que mesurent les études, là où elle échoue encore, et comment Let It Flow trace la limite.
 
-## [La limite sous-gingivale sur un scan intra-oral](https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/)
+## [La limite sous-gingivale sur scan intra-oral : ce que montrent 28 études](https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/)
 
-Pourquoi les scanners intra-oraux perdent en précision sous la gencive, ce que change la rétraction selon les études, et ce que fait Let It Flow.
+Nous avons croisé 28 études sur les scanners intra-oraux et la limite sous-gingivale : ce qui est certain, l’ampleur de l’erreur, ce qui reste à mesurer.
 
 ## [Pourquoi des couronnes sont refaites, et le rôle de la limite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
 
