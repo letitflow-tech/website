@@ -190,7 +190,7 @@ def lang_picker(lang, alternates):
             "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})()</script>")
 
 
-def head(lang, title, desc, path, alternates, jsonld):
+def head(lang, title, desc, path, alternates, jsonld, og="/assets/og-image.jpg"):
     u = UI[lang]
     alt = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in alternates)
     alt += f'\n  <link rel="alternate" hreflang="x-default" href="{BASE}{alternates[0][1]}"/>'
@@ -214,7 +214,7 @@ def head(lang, title, desc, path, alternates, jsonld):
   <meta property="og:site_name" content="Let It Flow Dental Tech"/>
   <meta property="og:title" content="{esc(title)}"/>
   <meta property="og:description" content="{esc(desc)}"/>
-  <meta property="og:image" content="{BASE}/assets/og-image.jpg"/>
+  <meta property="og:image" content="{BASE}{og}"/>
   <meta property="og:url" content="{BASE}{path}"/>
   <meta property="og:locale" content="{LOCALES[lang]}"/>
 {other}  <meta name="twitter:card" content="summary_large_image"/>
@@ -276,7 +276,8 @@ def guide_page(g, lang, updated):
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "@id": BASE + path + "#faq", "url": BASE + path,
            "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q,
                                                "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in t["faq"]]}
-    h = head(lang, t["title"], t["description"], path, alternates, [article, faq, crumb_data])
+    h = head(lang, t["title"], t["description"], path, alternates, [article, faq, crumb_data],
+             t.get("og", "/assets/og-image.jpg"))   # a guide may bring its own link preview
     wide = " guide-wide" if t.get("hero", {}).get("compare") else ""   # a big title over a wide render
     stack = bool(wide)   # pages that slide over each other as the reader scrolls
     if stack:   # the studies quoted, listed only at the end
