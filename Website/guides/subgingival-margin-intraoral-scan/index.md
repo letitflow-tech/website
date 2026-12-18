@@ -11,13 +11,11 @@ language: en
 
 Updated 18 December 2026
 
-Intraoral scanners record a margin below the gingiva less accurately, above all when the gingiva is not retracted. A systematic review of seven laboratory studies found that scanner trueness is significantly compromised at subgingival margins, and that clinically acceptable results came with proper gingival retraction and a dry field ([Andrade Villalobos et al., 2025](https://doi.org/10.1922/EJPRD_2812Matias09)). For the lab, this arrives as a scan on which the finish line cannot be read.
+Intraoral scanners record a margin below the gingiva less accurately, above all when the gingiva is not retracted. A systematic review of seven laboratory studies found that scanner trueness is significantly compromised at subgingival margins, and that clinically acceptable results came with proper gingival retraction and a dry field ([Andrade Villalobos et al., European Journal of Prosthodontics and Restorative Dentistry, 2025](https://doi.org/10.1922/EJPRD_2812Matias09)). For the lab, this can arrive as a scan on which the finish line cannot be read.
 
 ## What do the studies show?
 
-The systematic review gathered seven laboratory studies of intraoral scanners on subgingival margins. Its conclusion is that trueness is significantly compromised below the gingiva, and that retraction and a dry field are what brought results back to a clinically acceptable level ([Andrade Villalobos et al., European Journal of Prosthodontics and Restorative Dentistry, 2025](https://doi.org/10.1922/EJPRD_2812Matias09)).
-
-The depth of the margin counts. In a laboratory study without a retraction cord, two intraoral scanners lost accuracy at margins deeper than 0.5 mm below the gingiva ([Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x)). A later laboratory study by the same group, on one milled abutment scanned with a Medit i500, measured a marginal fit of 189.1 ± 42.2 µm at 1 mm depth without retraction, and stable results at every depth with retraction ([Son et al., Journal of Functional Biomaterials, 2025](https://doi.org/10.3390/jfb16090309)).
+Beyond that review, the depth of the margin counts. In a laboratory study without a retraction cord, two intraoral scanners lost accuracy at margins deeper than 0.5 mm below the gingiva ([Son, Son and Lee, Scientific Reports, 2022](https://doi.org/10.1038/s41598-022-23498-x)). A later laboratory study by the same group, on one milled abutment scanned with a Medit i500, measured a marginal fit of 189.1 ± 42.2 µm at 1 mm depth without retraction, and stable results at every depth with retraction ([Son et al., Journal of Functional Biomaterials, 2025](https://doi.org/10.3390/jfb16090309)).
 
 A clinical trial points the same way. In a randomized crossover study on the mandibular first molars of 15 participants, conventional impressions reproduced the subgingival finish line more clearly than digital scans when no retraction was used ([Volvaikar et al., Journal of Advanced Prosthodontics, 2026](https://doi.org/10.4047/jap.2026.18.2.92)).
 
@@ -27,7 +25,7 @@ Of the errors found on 1,157 impressions, 55% were critical errors at the finish
 
 ## What does Let It Flow do?
 
-Let It Flow removes the residue left on the die, such as blood, saliva or a fragment of gingiva. It moves aside the gingiva that covers the finish line, highlights the subgingival margin and traces it. Every case comes with the untouched original scan, so the technician sees what the scanner really recorded before designing the crown.
+Let It Flow highlights and traces the subgingival margin on the scan the lab receives. Every case comes with the untouched original scan, so the technician sees what the scanner really recorded before designing the crown.
 
 ## Questions
 

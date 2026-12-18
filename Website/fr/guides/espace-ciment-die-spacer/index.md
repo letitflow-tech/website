@@ -11,7 +11,7 @@ language: fr
 
 Mis à jour le 18 décembre 2026
 
-Aucun espace ciment ne convient à toutes les couronnes, mais dans les études de laboratoire que nous avons trouvées, les réglages très faibles donnaient les plus grands écarts à la limite. Sur des couronnes de prémolaires, un espace ciment de 70 µm donnait un écart marginal significativement plus grand que 90 ou 110 µm ([Hassan et Goo, 2021](https://doi.org/10.4012/dmj.2020-408)). L’espace ciment, réglé dans le logiciel de CAO comme die spacer ou espace pour le ciment, laisse la place du ciment entre le moignon et la couronne.
+Aucun espace ciment ne convient à toutes les couronnes. Dans deux études de laboratoire sur des restaurations unitaires, les plus petits réglages testés donnaient les plus grands écarts à la limite. Sur des couronnes de prémolaires, un espace ciment de 70 µm donnait un écart marginal significativement plus grand que 90 ou 110 µm ([Hassan et Goo, 2021](https://doi.org/10.4012/dmj.2020-408)). L’espace ciment, réglé dans le logiciel de CAO comme die spacer ou espace pour le ciment, laisse la place du ciment entre le moignon et la couronne.
 
 ## Que change le réglage ?
 
@@ -19,7 +19,7 @@ Dans une étude de laboratoire sur 30 prémolaires de typodont, un espace ciment
 
 Dans une étude de laboratoire sur des armatures d’arcade complète conçues à partir de scans Medit i700 et Emerald S, un espacement de 20 µm à la limite et de 90 µm à l’intérieur compensait des erreurs de scan jusqu’à plusieurs centaines de micromètres, alors que 140 µm à l’intérieur devenait contre-productif ([Vag et al., Journal of Dentistry, 2024](https://doi.org/10.1016/j.jdent.2023.104780)).
 
-Aucune de ces études ne recommande une valeur unique pour tous les cas. Les réglages les plus faibles donnaient les plus grands écarts à la limite, et le bon réglage dépendait du matériau et de la restauration.
+Aucune de ces études ne recommande une valeur unique pour tous les cas. Dans les deux études sur des restaurations unitaires, les plus petits réglages testés (70 µm pour les couronnes, 30 µm pour les endocouronnes) donnaient les plus grands écarts à la limite. Les armatures d’arcade complète se comportaient autrement, avec un petit espacement à la limite qui fonctionnait bien, et le bon réglage dépendait du matériau et de la restauration.
 
 ## Quel hiatus marginal est acceptable ?
 

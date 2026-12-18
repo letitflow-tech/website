@@ -11,7 +11,7 @@ language: fr
 
 Mis à jour le 18 décembre 2026
 
-Les résultats de précision publiés pour le Medit i700 sont partagés, les données sur les scanners Alliedstar restent rares, et nous n’avons trouvé aucune étude sur des scans Medit ou Alliedstar conçus dans exocad. Les flux ouverts en général peuvent s’adapter aussi bien que les flux fermés. Dans une étude de laboratoire, des couronnes issues de scans Trios 4 et conçues dans exocad s’adaptaient aussi bien que celles issues de Primescan avec CEREC ([Shely et al., 2024](https://doi.org/10.3390/jfb15050130)).
+Les résultats de précision publiés pour le Medit i700 sont partagés, les données sur les scanners Alliedstar restent rares, et nous n’avons trouvé aucune étude sur des scans Medit ou Alliedstar conçus dans exocad. Dans une étude de laboratoire, le Medit i700 avait un écart moyen de 114 µm sur l’arcade complète ([Ciocan et al., 2024](https://doi.org/10.3390/diagnostics14131453)), et dans une autre l’Alliedstar AS100 s’écartait de 0,13 à 0,16 mm ([Chen et al., 2026](https://doi.org/10.1186/s12903-026-09114-8)). Dans une troisième, des couronnes issues de scans Trios 4 et conçues dans exocad s’adaptaient aussi bien que celles issues de Primescan avec CEREC ([Shely et al., 2024](https://doi.org/10.3390/jfb15050130)).
 
 ## Quelle est la précision du Medit i700 ?
 
@@ -21,7 +21,7 @@ Pour l’ancien Medit i500, la justesse ne différait pas significativement des 
 
 ## Quelle est la précision des scanners Alliedstar ?
 
-Les données publiées sur Alliedstar restent rares. Dans une étude de laboratoire avec l’Alliedstar AS100 sur des modèles imprimés, les écarts sur l’arcade complète allaient de 0,13 mm sur des dents encombrées à 0,16 mm sur des dents espacées, et l’expérience de l’opérateur avait une influence limitée ([Chen et al., BMC Oral Health, 2026](https://doi.org/10.1186/s12903-026-09114-8)).
+Les données publiées sur Alliedstar restent rares. Dans une étude de laboratoire avec l’Alliedstar AS100 sur trois modèles maxillaires, les écarts sur l’arcade complète allaient de 0,13 mm sur des dents encombrées à 0,16 mm sur des dents espacées, et l’expérience de l’opérateur avait une influence limitée ([Chen et al., BMC Oral Health, 2026](https://doi.org/10.1186/s12903-026-09114-8)).
 
 ## Les flux ouverts vers exocad s’adaptent-ils aussi bien ?
 
@@ -39,7 +39,7 @@ Les études divergent. Il obtenait la meilleure justesse sur huit scanners dans 
 
 ### Peut-on utiliser des scans Medit et Alliedstar avec exocad ?
 
-Let It Flow prend les scans des scanners Medit et Alliedstar et ouvre chaque cas dans exocad DentalCAD pour vérification. Pour les flux ouverts en général, des couronnes issues de scans Trios 4 et conçues dans exocad s’adaptaient aussi bien qu’avec le flux fermé Primescan et CEREC dans une étude de laboratoire (Shely et al., 2024).
+Let It Flow prend les scans des scanners Medit et Alliedstar et ouvre chaque cas dans exocad DentalCAD pour vérification. Dans une étude de laboratoire sur un autre flux ouvert, des couronnes issues de scans Trios 4 et conçues dans exocad s’adaptaient aussi bien qu’avec le flux fermé Primescan et CEREC dans une étude de laboratoire (Shely et al., 2024).
 
 ### Quelle est la précision des scanners Alliedstar ?
 
@@ -47,13 +47,13 @@ Une étude de laboratoire publiée, sur l’Alliedstar AS100, trouve des écarts
 
 ## Études citées
 
+- [Ciocan et al., Diagnostics, 2024](https://doi.org/10.3390/diagnostics14131453)
+- [Chen et al., BMC Oral Health, 2026](https://doi.org/10.1186/s12903-026-09114-8)
 - [Shely et al., Journal of Functional Biomaterials, 2024](https://doi.org/10.3390/jfb15050130)
 - [Falih et Majeed, European Journal of Dentistry, 2023](https://doi.org/10.1055/s-0042-1757568)
-- [Ciocan et al., Diagnostics, 2024](https://doi.org/10.3390/diagnostics14131453)
 - [Schlenz et al., Journal of Dentistry, 2025](https://doi.org/10.1016/j.jdent.2025.106132)
 - [Vag et al., Journal of Dentistry, 2023](https://doi.org/10.1016/j.jdent.2023.104764)
 - [Park et al., American Journal of Dentistry, 2025](https://pubmed.ncbi.nlm.nih.gov/40876021/)
-- [Chen et al., BMC Oral Health, 2026](https://doi.org/10.1186/s12903-026-09114-8)
 
 Let It Flow sera à l’IDS 2027 à Cologne, du 16 au 20 mars, hall 2.2, stand C078. [Réservez une demi-heure avec nous](https://letitflow.tech/fr/#rdv) ou écrivez à support@letitflow.tech pour l’essayer sur vos propres scans.
 

@@ -11,7 +11,7 @@ language: en
 
 Updated 18 December 2026
 
-Automatic detection of the preparation margin now works on most scans in published studies, though not on all of them. In a 2025 study, a 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases ([Alsheghri et al., 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)). Rounded, interrupted and subgingival margins remain the hard cases, which is why a technician still checks every line.
+Automatic detection of the preparation margin has come close to the technician’s line in research, though not on every case. In a 2025 study, a 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases ([Alsheghri et al., 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)). In laboratory studies of CAD software, rounded, obtuse and interrupted edges were handled less well, which is why a technician still checks every line.
 
 The preparation margin, also called the finish line or margin line, is where the crown ends on the tooth. On an intraoral scan the technician usually traces it by hand in the CAD software, one prepared tooth after another.
 
@@ -29,7 +29,7 @@ On a scan sent by a practice, the same difficulty comes from a margin that is ro
 
 ## What does Let It Flow do?
 
-Let It Flow finds the margin on every prepared tooth of the intraoral scan, also when it lies under the gingiva. It moves aside the gingiva that covers the line, highlights the subgingival margin and traces it, with the insertion axis, to the settings of your lab. The case opens in exocad DentalCAD next to the untouched original scan, where the technician checks the line and can correct it.
+Let It Flow highlights and traces the subgingival margin on each prepared tooth of the intraoral scan, with the insertion axis, to the settings of your lab. The case opens in exocad DentalCAD next to the untouched original scan, where the technician checks the line and can correct it.
 
 This page quotes published studies only. Let It Flow’s own figures will be added once they are measured against margins traced by technicians.
 
@@ -37,7 +37,7 @@ This page quotes published studies only. Let It Flow’s own figures will be add
 
 ### Can AI detect the margin line on an intraoral scan?
 
-In published studies, yes, on most cases. A 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases (Alsheghri et al., 2025). Rounded or interrupted edges remain harder, which is why the technician still checks each line.
+In research, yes, in most test cases. A 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases (Alsheghri et al., 2025). Rounded or interrupted edges remain harder, which is why the technician still checks each line.
 
 ### Is the automatic margin tool of CAD software as accurate as tracing by hand?
 
@@ -45,7 +45,7 @@ Not on every preparation. In a laboratory study, automatic registration in exoca
 
 ### Does Let It Flow work on subgingival margins?
 
-Yes. Let It Flow moves aside the gingiva that covers the line, highlights the subgingival margin and traces it to the lab’s settings, with the original scan supplied for checking.
+Subgingival margins are the case it is built for. Let It Flow highlights and traces them to the lab’s settings, and the original scan is supplied for checking. Its accuracy will be published once measured against margins traced by technicians.
 
 ## Studies quoted
 

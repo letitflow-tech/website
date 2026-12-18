@@ -11,7 +11,7 @@ language: en
 
 Updated 18 December 2026
 
-Printed models with removable dies can serve as working models, but their accuracy depends heavily on the printer and the process, and a die does not always go back to the same place. A systematic review of 28 laboratory studies found full-arch accuracies from under 100 µm to over 500 µm ([Etemad-Shahidi et al., 2020](https://doi.org/10.3390/jcm9103357)). Once the margin is traced, the lab cuts the die, trims it under the margin and fills the undercuts, and each of these steps has been studied.
+Printed models with removable dies can serve as working models, but their accuracy depends heavily on the printer and the process, and a die does not always go back to the same place. A systematic review of 28 studies found full-arch accuracies from under 100 µm to over 500 µm ([Etemad-Shahidi et al., 2020](https://doi.org/10.3390/jcm9103357)). Once the margin is traced, the lab cuts the die, trims it under the margin and fills the undercuts, and single laboratory studies exist for each of these steps.
 
 ## How accurate are printed models with removable dies?
 
@@ -25,17 +25,17 @@ In a laboratory study on 20 extracted teeth, stereolithography dies trimmed unde
 
 ## What happens when undercuts are filled digitally?
 
-In a laboratory study on printed abutments with walls tapered as far as minus 8 degrees, scanned with a TRIOS scanner, the undercuts were filled digitally before zirconia crowns were designed with a 50 µm cement space. The marginal fit ranged from 42.1 to 58.2 µm, the widest value being on the most tapered preparation, and the authors found both marginal and internal fit within clinically accepted values ([Carbajal Mejia et al., Journal of Prosthodontics, 2019](https://doi.org/10.1111/jopr.12715)).
+In a laboratory study on printed abutments with an inverse taper (undercut) of down to minus 8 degrees of total occlusal convergence, scanned with a TRIOS scanner, the undercuts were filled digitally before zirconia crowns were designed with a 50 µm cement space. The marginal fit ranged from 42.1 to 58.2 µm, the widest value being on the most tapered preparation, and the authors found both marginal and internal fit within clinically accepted values ([Carbajal Mejia et al., Journal of Prosthodontics, 2019](https://doi.org/10.1111/jopr.12715)).
 
 ## What does Let It Flow do?
 
-Let It Flow reads the settings of your exocad projects and learns how your lab prepares its dies. For every case it traces the subgingival margin and the insertion axis, cuts the removable die the way your lab cuts its own, ready to print, fills the undercuts and then adds the cement gap. The case opens in exocad for checking.
+Let It Flow reads the settings of your exocad projects and learns how your lab prepares its dies. For every case it traces the subgingival margin and the insertion axis, cuts the removable die to your lab’s settings, ready to print, fills the undercuts and then adds the cement gap. The case opens in exocad for checking.
 
 ## Questions
 
 ### How accurate are 3D printed dental models?
 
-It depends on the printer and the process. A systematic review of 28 laboratory studies found full-arch accuracies from under 100 µm to over 500 µm (Etemad-Shahidi et al., 2020).
+It depends on the printer and the process. A systematic review of 28 studies found full-arch accuracies from under 100 µm to over 500 µm (Etemad-Shahidi et al., 2020).
 
 ### Do removable dies go back to the same place on printed models?
 

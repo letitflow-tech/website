@@ -11,7 +11,7 @@ language: fr
 
 Mis à jour le 18 décembre 2026
 
-La détection automatique de la limite de préparation fonctionne aujourd’hui sur la plupart des scans dans les études publiées, mais pas sur tous. Dans une étude de 2025, un modèle d’apprentissage profond 3D a placé la limite à moins de 200 µm de celle du prothésiste dans 70 cas de test sur 78 ([Alsheghri et al., 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)). Les limites arrondies, interrompues ou sous-gingivales restent les cas difficiles, et c’est pour cela que le prothésiste vérifie toujours chaque ligne.
+En recherche, la détection automatique de la limite de préparation s’approche du tracé du prothésiste, mais pas dans tous les cas. Dans une étude de 2025, un modèle d’apprentissage profond 3D a placé la limite à moins de 200 µm de celle du prothésiste dans 70 cas de test sur 78 ([Alsheghri et al., 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)). Dans des études de laboratoire sur les logiciels de CAO, les bords arrondis, obtus ou interrompus étaient moins bien traités, et c’est pour cela que le prothésiste vérifie toujours chaque ligne.
 
 La limite de préparation, qu’on appelle aussi limite cervicale ou ligne de finition, est l’endroit où la couronne s’arrête sur la dent. Sur un scan intra-oral, le prothésiste la trace en général à la main dans le logiciel de CAO, une dent préparée après l’autre.
 
@@ -29,7 +29,7 @@ Sur un scan envoyé par un cabinet, la même difficulté vient d’une limite ar
 
 ## Que fait Let It Flow ?
 
-Let It Flow trouve la limite sur chaque dent préparée du scan intra-oral, y compris quand elle est sous la gencive. Il écarte la gencive qui recouvre la ligne, met en évidence la limite sous-gingivale et la trace, avec l’axe d’insertion, selon les réglages de votre laboratoire. Le cas s’ouvre dans exocad DentalCAD à côté du scan d’origine intact, où le prothésiste vérifie la ligne et peut la corriger.
+Let It Flow met en évidence et trace la limite sous-gingivale sur chaque dent préparée du scan intra-oral, avec l’axe d’insertion, selon les réglages de votre laboratoire. Le cas s’ouvre dans exocad DentalCAD à côté du scan d’origine intact, où le prothésiste vérifie la ligne et peut la corriger.
 
 Cette page ne cite que des études publiées. Les chiffres de Let It Flow y seront ajoutés une fois mesurés face aux limites tracées par des prothésistes.
 
@@ -37,7 +37,7 @@ Cette page ne cite que des études publiées. Les chiffres de Let It Flow y sero
 
 ### L’IA peut-elle détecter la limite de préparation sur un scan intra-oral ?
 
-Dans les études publiées, oui, sur la plupart des cas. Un modèle d’apprentissage profond 3D a placé la limite à moins de 200 µm de celle du prothésiste dans 70 cas de test sur 78 (Alsheghri et al., 2025). Les bords arrondis ou interrompus restent plus difficiles, et c’est pour cela que le prothésiste vérifie chaque ligne.
+En recherche, oui, dans la plupart des cas de test. Un modèle d’apprentissage profond 3D a placé la limite à moins de 200 µm de celle du prothésiste dans 70 cas de test sur 78 (Alsheghri et al., 2025). Les bords arrondis ou interrompus restent plus difficiles, et c’est pour cela que le prothésiste vérifie chaque ligne.
 
 ### L’outil automatique du logiciel de CAO est-il aussi précis que le tracé à la main ?
 
@@ -45,7 +45,7 @@ Pas sur toutes les préparations. Dans une étude de laboratoire, l’enregistre
 
 ### Let It Flow fonctionne-t-il sur les limites sous-gingivales ?
 
-Oui. Let It Flow écarte la gencive qui recouvre la ligne, met en évidence la limite sous-gingivale et la trace selon les réglages du laboratoire, avec le scan d’origine fourni pour vérifier.
+C’est le cas pour lequel il est conçu. Let It Flow met en évidence et trace la limite sous-gingivale selon les réglages du laboratoire, et le scan d’origine est fourni pour vérifier. Sa précision sera publiée une fois mesurée face aux limites tracées par des prothésistes.
 
 ## Études citées
 

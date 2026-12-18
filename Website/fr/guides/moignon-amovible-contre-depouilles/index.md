@@ -11,7 +11,7 @@ language: fr
 
 Mis à jour le 18 décembre 2026
 
-Les modèles imprimés à moignons amovibles peuvent servir de modèles de travail, mais leur précision dépend beaucoup de l’imprimante et du procédé, et un moignon ne revient pas toujours à la même place. Une revue systématique de 28 études de laboratoire a trouvé des précisions d’arcade allant de moins de 100 µm à plus de 500 µm ([Etemad-Shahidi et al., 2020](https://doi.org/10.3390/jcm9103357)). Une fois la limite tracée, le laboratoire découpe le moignon, le détoure sous la limite et comble les contre-dépouilles, et chacune de ces étapes a été étudiée.
+Les modèles imprimés à moignons amovibles peuvent servir de modèles de travail, mais leur précision dépend beaucoup de l’imprimante et du procédé, et un moignon ne revient pas toujours à la même place. Une revue systématique de 28 études a trouvé des précisions d’arcade allant de moins de 100 µm à plus de 500 µm ([Etemad-Shahidi et al., 2020](https://doi.org/10.3390/jcm9103357)). Une fois la limite tracée, le laboratoire découpe le moignon, le détoure sous la limite et comble les contre-dépouilles, et chacune de ces étapes a fait l’objet d’études de laboratoire isolées.
 
 ## Quelle est la précision des modèles imprimés à moignons amovibles ?
 
@@ -29,13 +29,13 @@ Dans une étude de laboratoire sur des piliers imprimés à dépouille inversée
 
 ## Que fait Let It Flow ?
 
-Let It Flow lit les réglages de vos projets exocad et apprend comment votre laboratoire prépare ses moignons. Pour chaque cas, il trace la limite sous-gingivale et l’axe d’insertion, découpe le moignon amovible comme votre laboratoire le fait, prêt à imprimer, comble les contre-dépouilles puis ajoute l’espace ciment. Le cas s’ouvre dans exocad pour vérification.
+Let It Flow lit les réglages de vos projets exocad et apprend comment votre laboratoire prépare ses moignons. Pour chaque cas, il trace la limite sous-gingivale et l’axe d’insertion, découpe le moignon amovible selon les réglages de votre laboratoire, prêt à imprimer, comble les contre-dépouilles puis ajoute l’espace ciment. Le cas s’ouvre dans exocad pour vérification.
 
 ## Questions
 
 ### Quelle est la précision des modèles dentaires imprimés en 3D ?
 
-Elle dépend de l’imprimante et du procédé. Une revue systématique de 28 études de laboratoire a trouvé des précisions d’arcade allant de moins de 100 µm à plus de 500 µm (Etemad-Shahidi et al., 2020).
+Elle dépend de l’imprimante et du procédé. Une revue systématique de 28 études a trouvé des précisions d’arcade allant de moins de 100 µm à plus de 500 µm (Etemad-Shahidi et al., 2020).
 
 ### Les moignons amovibles reviennent-ils à la même place sur un modèle imprimé ?
 

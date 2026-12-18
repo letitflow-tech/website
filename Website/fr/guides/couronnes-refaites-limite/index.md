@@ -21,11 +21,11 @@ Dans une étude de 2026 portant sur 1 518 couronnes refaites, 37,5 % avaient ét
 
 ## L’empreinte joue-t-elle un rôle ?
 
-Dans le même réseau américain, 96,2 % des 3 730 couronnes étaient cliniquement acceptables, et 99,5 % de celles faites à partir de scans. La technique du double fil allait avec moins d’empreintes à refaire quand la limite était sous-gingivale ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)). Ce sont des associations observées dans un réseau, pas le résultat d’un essai.
+Dans un second article du même réseau américain, 96,2 % des 3 730 couronnes étaient cliniquement acceptables, et 99,5 % de celles faites à partir de scans. La technique du double fil allait avec moins d’empreintes à refaire quand la limite était sous-gingivale ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)). Ce sont des associations observées dans un réseau, pas le résultat d’un essai.
 
 ## Que dit-on de la limite au laboratoire ?
 
-La fiche de liaison en dit souvent peu. Dans une enquête en Inde, 85 prothésistes indiquaient que la limite souhaitée, comme le dessin de l’intermédiaire et le schéma de teinte, n’était renseignée que sur 25 % à 50 % des prescriptions ([Shetty et al., Journal of Indian Prosthodontic Society, 2020](https://doi.org/10.4103/jips.jips_475_19)). À Riyad, une enquête auprès de 66 laboratoires relevait un manque de communication sur le dessin de la limite ([Tulbah et al., Saudi Dental Journal, 2017](https://doi.org/10.1016/j.sdentj.2017.05.002)).
+La fiche de prescription en dit souvent peu. Dans une enquête en Inde, 85 prothésistes indiquaient que la limite souhaitée, comme le dessin de l’intermédiaire et le schéma de teinte, faisait partie des éléments les moins renseignés sur les prescriptions, à 25 % à 50 % sur l’échelle de l’enquête ([Shetty et al., Journal of Indian Prosthodontic Society, 2020](https://doi.org/10.4103/jips.jips_475_19)). À Riyad, une enquête auprès de 66 laboratoires relevait un manque de communication sur le dessin de la limite ([Tulbah et al., Saudi Dental Journal, 2017](https://doi.org/10.1016/j.sdentj.2017.05.002)).
 
 ## Que fait Let It Flow ?
 
@@ -39,7 +39,7 @@ Dans un réseau de cabinets américains, 3,8 % de 3 750 couronnes unitaires ont 
 
 ### Quelle est la cause la plus fréquente d’une couronne refaite ?
 
-Le défaut d’adaptation à la limite arrive en tête dans plusieurs études. En 2026, 37,5 % de 1 518 couronnes refaites avaient été renvoyées pour un défaut d’adaptation à la limite (Alkadi et al., 2026), et 1 777 dentistes américains le classaient en moyenne en premier (McCracken et al., 2017).
+Le défaut d’adaptation à la limite arrive en tête dans une enquête et une étude de couronnes refaites, et parmi les premiers motifs dans une étude de 2019. En 2026, 37,5 % de 1 518 couronnes refaites avaient été renvoyées pour un défaut d’adaptation à la limite (Alkadi et al., 2026), et 1 777 dentistes américains le classaient en moyenne en premier (McCracken et al., 2017).
 
 ### Let It Flow réduit-il le nombre de couronnes refaites ?
 

@@ -11,7 +11,7 @@ language: en
 
 Updated 18 December 2026
 
-No single cement gap suits every crown, but in the laboratory studies we found, very small settings gave the largest gaps at the margin. On premolar crowns, a 70 µm cement space gave a significantly larger marginal discrepancy than 90 or 110 µm ([Hassan and Goo, 2021](https://doi.org/10.4012/dmj.2020-408)). The cement gap, set in CAD software as the die spacer or cement space, leaves room for the cement between the die and the crown.
+No single cement gap suits every crown. In two laboratory studies on single-unit restorations, the smallest settings tested gave the largest gaps at the margin. On premolar crowns, a 70 µm cement space gave a significantly larger marginal discrepancy than 90 or 110 µm ([Hassan and Goo, 2021](https://doi.org/10.4012/dmj.2020-408)). The cement gap, set in CAD software as the die spacer or cement space, leaves room for the cement between the die and the crown.
 
 ## What does the setting change?
 
@@ -19,7 +19,7 @@ In a laboratory study on 30 typodont premolars, a 70 µm cement space gave a sig
 
 In a laboratory study of complete-arch frameworks designed on Medit i700 and Emerald S scans, a 20 µm marginal and 90 µm internal spacing could compensate for scan errors up to several hundred micrometres, while 140 µm internal spacing was counterproductive ([Vag et al., Journal of Dentistry, 2024](https://doi.org/10.1016/j.jdent.2023.104780)).
 
-None of these studies recommends one value for every case. The smallest settings gave the widest gaps at the margin, and the right setting depended on the material and the restoration.
+None of these studies recommends one value for every case. In the two single-unit studies, the smallest settings tested (70 µm for crowns, 30 µm for endocrowns) gave the largest gaps at the margin. Full-arch frameworks behaved differently, with a small marginal spacing working well, and the right setting depended on the material and the restoration.
 
 ## What marginal gap is acceptable?
 

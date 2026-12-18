@@ -21,11 +21,11 @@ In a 2026 study of 1,518 remade crowns, 37.5% had been sent back for a poor fit 
 
 ## Does the impression play a part?
 
-In the same US network, 96.2% of 3,730 crowns were clinically acceptable, and 99.5% of those made from digital scans. A dual-cord technique went with fewer repeat impressions when the margin was subgingival ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)). These are associations observed in one network, not the result of a trial.
+In a second paper from the same US network, 96.2% of 3,730 crowns were clinically acceptable, and 99.5% of those made from digital scans. A dual-cord technique went with fewer repeat impressions when the margin was subgingival ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)). These are associations observed in one network, not the result of a trial.
 
 ## What is the lab told about the margin?
 
-The prescription often says little about it. In a survey in India, 85 technicians reported that the preferred margin, like the pontic design and the staining diagram, was filled in on only 25% to 50% of work authorizations ([Shetty et al., Journal of Indian Prosthodontic Society, 2020](https://doi.org/10.4103/jips.jips_475_19)). In Riyadh, a survey of 66 labs found a lack of communication about marginal design ([Tulbah et al., Saudi Dental Journal, 2017](https://doi.org/10.1016/j.sdentj.2017.05.002)).
+The work authorization often says little about it. In a survey in India, 85 technicians reported that the preferred margin, like the pontic design and the staining diagram, was among the lowest-rated items on work authorizations, at 25% to 50% on the survey’s scale ([Shetty et al., Journal of Indian Prosthodontic Society, 2020](https://doi.org/10.4103/jips.jips_475_19)). In Riyadh, a survey of 66 labs found a lack of communication about marginal design ([Tulbah et al., Saudi Dental Journal, 2017](https://doi.org/10.1016/j.sdentj.2017.05.002)).
 
 ## What does Let It Flow do?
 
@@ -39,7 +39,7 @@ In a US practice-based network, 3.8% of 3,750 single crowns were remade (McCrack
 
 ### What is the most common reason for remaking a crown?
 
-Poor fit at the margin comes first in several studies. In 2026, 37.5% of 1,518 remade crowns had been sent back for a poor fit at the margin (Alkadi et al., 2026), and 1,777 US dentists ranked it first on average (McCracken et al., 2017).
+Poor fit at the margin ranks first in one survey and one study of remade crowns, and among the top reasons in a 2019 study. In 2026, 37.5% of 1,518 remade crowns had been sent back for a poor fit at the margin (Alkadi et al., 2026), and 1,777 US dentists ranked it first on average (McCracken et al., 2017).
 
 ### Does Let It Flow reduce remakes?
 
