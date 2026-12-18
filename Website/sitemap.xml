@@ -145,38 +145,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://letitflow.tech/guides/margin-line-detection/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/margin-line-detection/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/detection-limite-de-preparation/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/margin-line-detection/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/fr/guides/detection-limite-de-preparation/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/margin-line-detection/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/detection-limite-de-preparation/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/margin-line-detection/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/guides/subgingival-margin-intraoral-scan/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/subgingival-margin-intraoral-scan/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/subgingival-margin-intraoral-scan/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/subgingival-margin-intraoral-scan/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/limite-sous-gingivale-scan-intra-oral/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/subgingival-margin-intraoral-scan/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://letitflow.tech/guides/crown-remakes-margin/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/couronnes-refaites-limite/"/>
@@ -245,54 +213,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/"/>
     <xhtml:link rel="alternate" hreflang="ro" href="https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/crown-remakes-margin/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/guides/removable-die-undercuts/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/removable-die-undercuts/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/removable-die-undercuts/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/removable-die-undercuts/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/removable-die-undercuts/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/guides/die-spacer-cement-gap/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/die-spacer-cement-gap/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/espace-ciment-die-spacer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/die-spacer-cement-gap/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/fr/guides/espace-ciment-die-spacer/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/die-spacer-cement-gap/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/espace-ciment-die-spacer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/die-spacer-cement-gap/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/guides/medit-alliedstar-scans-exocad/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/medit-alliedstar-scans-exocad/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/scans-medit-alliedstar-exocad/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/medit-alliedstar-scans-exocad/"/>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://letitflow.tech/fr/guides/scans-medit-alliedstar-exocad/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://letitflow.tech/guides/medit-alliedstar-scans-exocad/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://letitflow.tech/fr/guides/scans-medit-alliedstar-exocad/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://letitflow.tech/guides/medit-alliedstar-scans-exocad/"/>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>

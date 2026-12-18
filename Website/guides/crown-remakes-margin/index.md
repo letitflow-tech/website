@@ -117,7 +117,7 @@ When the margin was placed too high on the scan, the restoration seats perfectly
 
 ### Why is the margin sometimes placed too high?
 
-When it runs below the gum, the tissue partly hides it on the scan, and the technician has to infer its course. Our guide on the [subgingival margin](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/) brings together what the studies show.
+When it runs below the gum, the tissue partly hides it on the scan, and the technician has to infer its course.
 
 ### What share of crowns is remade?
 
@@ -148,12 +148,6 @@ It highlights and traces the subgingival margin on every case and provides the o
 - [Glidewell, warranty terms](https://glidewelldental.com/policies-and-warranties)
 
 ## Other guides
-
-- [Automatic margin line detection on intraoral scans](https://letitflow.tech/guides/margin-line-detection/)
-- [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
-- [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
-- [Die spacer and cement gap in CAD/CAM crowns](https://letitflow.tech/guides/die-spacer-cement-gap/)
-- [Medit and Alliedstar scans for exocad: what the accuracy studies say](https://letitflow.tech/guides/medit-alliedstar-scans-exocad/)
 
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 

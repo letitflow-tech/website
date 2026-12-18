@@ -952,3 +952,16 @@ a.cite-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px;
 .guide-stack > p:not(.guide-answer):not(.guide-buttons):not(.legal-updated) { margin-top: 0; margin-bottom: 0; }
 .guide-stack.guide-stack > p:not(.guide-answer):not(.guide-buttons):has(> strong.glead) { margin-top: 40px; }
 .guide-stack > .gfig, .guide-stack > figure { margin-top: 28px; margin-bottom: 28px; }
+
+/* Phones: the comparison images take the full screen width, with no cap from the screen height,
+   and the hero zooms in on the two teeth (the render leaves a tenth of empty background on each side) */
+@media (max-width: 760px) {
+  .guide-stack .guide-hero.guide-wide, .guide-stack .gfig:has(.gcmp) { width: 100vw; max-width: none; position: relative; left: 50%; transform: translateX(-50%); margin-left: 0; margin-right: 0; }
+  .guide-stack .gfig-cmp { padding: 0 0 18px; border-radius: 0; }
+  .guide-stack .gfig-cmp .gcmp, .guide-hero .gcmp { border-radius: 0; }
+  .guide-hero { overflow: hidden; }
+  .guide-hero .gcmp { width: 125%; margin-left: -12.5%; }
+  .guide-hero .gcmp-l { left: calc(10% + 10px); }
+  .guide-hero .gcmp-r { right: calc(10% + 10px); }
+  .guide-stack .guide-hero .gfig-src, .guide-stack .gfig-cmp .gfig-src { padding: 0 16px; }
+}

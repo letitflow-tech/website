@@ -206,7 +206,7 @@ def head(lang, title, desc, path, alternates, jsonld):
     <a href="{home(lang)}" class="logo" aria-label="Let It Flow Dental Tech — {esc(u['home'])}">
       {LOGO}
     </a>
-    <a class="btn btn-ghost btn-nav back-link" href="{home(lang)}#rdv">{esc(u['meet'])}</a>
+    <a class="btn btn-ghost btn-nav back-link" href="{home(lang)}#rdv"><span class="cta-long">{esc(u['meet'])}</span><span class="cta-short">IDS 2027</span></a>
   </div>
 </header>
 """

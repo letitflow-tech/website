@@ -107,7 +107,7 @@ Când limita a fost plasată prea sus pe scanare, lucrarea se potrivește perfec
 
 ### De ce este limita plasată uneori prea sus?
 
-Când coboară sub gingie, aceasta o ascunde parțial pe scanare, iar tehnicianul trebuie să-i deducă traseul. Ghidul nostru în engleză despre [limita subgingivală](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/) reunește rezultatele studiilor.
+Când coboară sub gingie, aceasta o ascunde parțial pe scanare, iar tehnicianul trebuie să-i deducă traseul.
 
 ### Ce proporție de coroane se reface?
 
@@ -138,12 +138,6 @@ Evidențiem și trasăm limita subgingivală pe fiecare caz și oferim scanarea 
 - [Glidewell, condiții de garanție](https://glidewelldental.com/policies-and-warranties)
 
 ## Alte ghiduri
-
-- [Automatic margin line detection on intraoral scans](https://letitflow.tech/guides/margin-line-detection/)
-- [The subgingival margin on intraoral scans: what 28 studies show](https://letitflow.tech/guides/subgingival-margin-intraoral-scan/)
-- [Removable dies and undercuts on models from intraoral scans](https://letitflow.tech/guides/removable-die-undercuts/)
-- [Die spacer and cement gap in CAD/CAM crowns](https://letitflow.tech/guides/die-spacer-cement-gap/)
-- [Medit and Alliedstar scans for exocad: what the accuracy studies say](https://letitflow.tech/guides/medit-alliedstar-scans-exocad/)
 
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
