@@ -84,7 +84,25 @@
   <p><strong class="glead">O limită citită greșit costă scump.</strong> <a class="cite-link" rel="noopener" href="https://www.speareducation.com/2020/11/the-cost-of-laboratory-remakes">Fiecare eroare de acest fel obligă atunci la refacerea lucrării, iar aceasta ia cabinetului o jumătate de oră de fotoliu pentru noua amprentă și trei sferturi de oră pentru cimentare</a>, <a class="cite-link" rel="noopener" href="https://glidewelldental.com/policies-and-warranties">iar laboratorul trebuie să producă una complet nouă, adesea gratuit, în garanție</a>. Pacientul, la rândul lui, pierde încă două programări.</p>
   <p><strong class="glead">Let It Flow face vizibilă limita ascunsă.</strong> Totul depinde deci de ea. De aceea o evidențiem și o trasăm pe fiecare caz, înainte ca tehnicianul să proiecteze coroana în exocad, păstrând scanarea originală disponibilă pentru verificare. Nu vom publica nicio cifră până când nu vom fi măsurat efectul împreună cu partenerii noștri.</p>
   <p>Coroanele refăcute vă încarcă cabinetul sau laboratorul? Hai să vorbim.</p>
-  <p class="guide-buttons"><a class="btn btn-primary btn-lg" href="/ro/#rdv">Programați o întâlnire</a><a class="btn btn-ghost btn-lg" href="mailto:support@letitflow.tech">Contactați-ne</a></p>
+  <p class="guide-buttons"><a class="btn btn-primary btn-lg" href="/ro/#rdv">Programați o întâlnire</a><a class="btn btn-ghost btn-lg" href="mailto:support@letitflow.tech" data-contact-open aria-controls="guide-contact" aria-expanded="false">Contactați-ne</a></p>
+  <div class="guide-contact" id="guide-contact" role="region" aria-labelledby="contact-title" tabindex="-1" hidden>
+    <h2 class="guide-contact-title" id="contact-title">Scrieți-ne</h2>
+    <form class="contact-form" id="contact-form" action="/api/contact" method="post" data-sending="Se trimite…" data-sent="Mesajul a fost trimis. Vă vom răspunde la adresa indicată." data-sent-recap="Mesajul a fost trimis. V-am trimis un rezumat prin e-mail și vă vom răspunde în curând la această adresă." data-bad-address="Această adresă de e-mail nu poate primi mesaje. Verificați-o și trimiteți din nou." data-limit="Astăzi s-au trimis prea multe mesaje de la această adresă. Scrieți-ne direct la support@letitflow.tech." data-error="Mesajul nu a putut fi trimis. Scrieți-ne direct la support@letitflow.tech." data-copy="Copiați adresa" data-copied="Adresa a fost copiată" toolname="send_message" tooldescription="Send a written message to the Let It Flow team. The team replies by email to the address given.">
+      <div class="bform-field">
+        <label for="cf-email">Adresa dumneavoastră de e-mail</label>
+        <input type="email" id="cf-email" name="email" required maxlength="254" autocomplete="email" placeholder="contact@lab.fr" toolparamdescription="Email address where the Let It Flow team should send its reply."/>
+      </div>
+      <div class="bform-field">
+        <label for="cf-msg">Mesajul dumneavoastră</label>
+        <textarea id="cf-msg" name="message" required minlength="2" maxlength="3500" rows="4" toolparamdescription="The message for the Let It Flow team, in any language, up to 3500 characters."></textarea>
+      </div>
+      <p class="contact-note">Adresa dumneavoastră este folosită doar pentru a vă trimite un rezumat al mesajului și pentru a vă răspunde.</p>
+      <div class="dock-actions"><button type="submit" class="btn btn-primary" id="cf-send">Trimiteți mesajul</button></div>
+      <p class="contact-status" id="cf-status" role="status" hidden></p>
+    </form>
+    <div class="cf-hp" aria-hidden="true"><label for="cf-web">Website</label><input type="text" id="cf-web" name="website" tabindex="-1" autocomplete="off"/></div>
+    <p class="contact-alt"><span>Ne puteți scrie și la <a href="mailto:support@letitflow.tech">support@letitflow.tech</a>.</span> <button type="button" class="contact-copy" id="cf-copy">Copiați adresa</button></p>
+  </div>
   <div class="gend">
   <h2 id="faq">Întrebări</h2>
   <details class="faq-item"><summary>Poate fi refuzată o coroană care se închide bine?</summary><p>Când limita a fost plasată prea sus pe scanare, lucrarea se potrivește perfect pe acea linie, dar dedesubt rămâne descoperită o bandă de dinte. Medicul vede asta la probă și trimite coroana înapoi. Este chiar cazul cel mai înșelător.</p></details>
@@ -113,6 +131,7 @@
   </ol>
   </div>
 </main>
+<script src="/js/contact-form.js" defer></script>
 <script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})});if(matchMedia('(max-width: 760px)').matches)document.querySelectorAll('.gfig-cmp .gcmp input').forEach(function(i){i.value=60;i.parentNode.style.setProperty('--pos','60%')})</script>
 
 <footer class="guide-footer">

@@ -85,7 +85,25 @@
   <figure class="gfig"><figcaption class="gfig-title">Cost of a remade crown, in dollars</figcaption><div class="gbars"><div class="gbar"><span class="gbar-label">New impression, 30 minutes of chair time</span><span class="gbar-track" aria-hidden="true"><span class="gbar-fill" style="width:62.7%"></span></span><span class="gbar-val">188 $</span></div><div class="gbar"><span class="gbar-label">New fit, 45 minutes of chair time</span><span class="gbar-track" aria-hidden="true"><span class="gbar-fill" style="width:93.7%"></span></span><span class="gbar-val">281 $</span></div><div class="gbar"><span class="gbar-label">New crown from the lab</span><span class="gbar-track" aria-hidden="true"><span class="gbar-fill" style="width:66.7%"></span></span><span class="gbar-val">150 to 250 $</span></div></div><p class="gfig-note">Our calculation, at 375 dollars per chair hour. Total of about 620 to 720 dollars.</p></figure>
   <p><strong class="glead">Let It Flow makes the hidden margin visible.</strong> Everything therefore depends on this one line. That is why we highlight and trace it on each case, before the technician designs the crown in exocad, while the original scan stays available for checking. We will measure the effect with our partners ahead of any published figure.</p>
   <p>Do remakes weigh on your practice or your lab? Let’s talk.</p>
-  <p class="guide-buttons"><a class="btn btn-primary btn-lg" href="/#rdv">Book a meeting</a><a class="btn btn-ghost btn-lg" href="mailto:support@letitflow.tech">Contact us</a></p>
+  <p class="guide-buttons"><a class="btn btn-primary btn-lg" href="/#rdv">Book a meeting</a><a class="btn btn-ghost btn-lg" href="mailto:support@letitflow.tech" data-contact-open aria-controls="guide-contact" aria-expanded="false">Contact us</a></p>
+  <div class="guide-contact" id="guide-contact" role="region" aria-labelledby="contact-title" tabindex="-1" hidden>
+    <h2 class="guide-contact-title" id="contact-title">Write to us</h2>
+    <form class="contact-form" id="contact-form" action="/api/contact" method="post" data-sending="Sending…" data-sent="Message sent. We will reply to the address you gave." data-sent-recap="Message sent. A summary has just been emailed to you, and we will reply to that address soon." data-bad-address="This email address cannot receive messages. Please check it and send again." data-limit="Too many messages have been sent from this address today. Please write to us directly at support@letitflow.tech." data-error="The message could not be sent. Please write to us directly at support@letitflow.tech." data-copy="Copy the address" data-copied="Address copied" toolname="send_message" tooldescription="Send a written message to the Let It Flow team. The team replies by email to the address given.">
+      <div class="bform-field">
+        <label for="cf-email">Your email address</label>
+        <input type="email" id="cf-email" name="email" required maxlength="254" autocomplete="email" placeholder="contact@lab.fr" toolparamdescription="Email address where the Let It Flow team should send its reply."/>
+      </div>
+      <div class="bform-field">
+        <label for="cf-msg">Your message</label>
+        <textarea id="cf-msg" name="message" required minlength="2" maxlength="3500" rows="4" toolparamdescription="The message for the Let It Flow team, in any language, up to 3500 characters."></textarea>
+      </div>
+      <p class="contact-note">Your address is used only to send you a summary of your message and to reply to you.</p>
+      <div class="dock-actions"><button type="submit" class="btn btn-primary" id="cf-send">Send the message</button></div>
+      <p class="contact-status" id="cf-status" role="status" hidden></p>
+    </form>
+    <div class="cf-hp" aria-hidden="true"><label for="cf-web">Website</label><input type="text" id="cf-web" name="website" tabindex="-1" autocomplete="off"/></div>
+    <p class="contact-alt"><span>You can also write to us at <a href="mailto:support@letitflow.tech">support@letitflow.tech</a>.</span> <button type="button" class="contact-copy" id="cf-copy">Copy the address</button></p>
+  </div>
   <div class="gend">
   <h2 id="faq">Questions</h2>
   <details class="faq-item"><summary>Can a crown that closes well still be rejected?</summary><p>When the margin was placed too high on the scan, the restoration seats perfectly on that line, but a band of tooth stays uncovered below. The dentist sees it at the try-in and sends the crown back. That makes it the most misleading case.</p></details>
@@ -114,6 +132,7 @@
   </ol>
   </div>
 </main>
+<script src="/js/contact-form.js" defer></script>
 <script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})});if(matchMedia('(max-width: 760px)').matches)document.querySelectorAll('.gfig-cmp .gcmp input').forEach(function(i){i.value=60;i.parentNode.style.setProperty('--pos','60%')})</script>
 
 <footer class="guide-footer">

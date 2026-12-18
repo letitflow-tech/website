@@ -16,6 +16,11 @@ from pathlib import Path
 
 from guide_figures import compare, figure, hero, strings
 from guides_content import GUIDES, INDEX, UI
+from i18n_more import DE, ES, IT
+from i18n_ro import RO
+from i18n_strings import EN, FR
+
+TEXTS = {"en": EN, "fr": FR, "de": DE, "es": ES, "it": IT, "ro": RO}   # the home page's strings, for the contact form
 
 SITE = Path(__file__).resolve().parent.parent / "Website"
 BASE = "https://letitflow.tech"
@@ -121,7 +126,11 @@ def block(p):
     if "figure" in p:
         return figure(p["figure"], para)
     if "buttons" in p:   # the call to action: one link styled as the site's buttons each
-        return '  <p class="guide-buttons">' + "".join(f'<a class="btn btn-{k} btn-lg" href="{esc(h)}">{esc(l)}</a>' for l, h, k in p["buttons"]) + "</p>"
+        # a mail link opens the home page's contact form, set under the buttons (the mail link stays for readers without script)
+        return '  <p class="guide-buttons">' + "".join(
+            f'<a class="btn btn-{k} btn-lg" href="{esc(h)}"'
+            + (' data-contact-open aria-controls="guide-contact" aria-expanded="false"' if h.startswith("mailto:") else "")
+            + f'>{esc(l)}</a>' for l, h, k in p["buttons"]) + "</p>"
     tb = p["table"]
     rows = "".join("<tr>" + "".join(f"<td>{para(c)}</td>" for c in r) + "</tr>" for r in tb["rows"])
     head = "".join(f'<th scope="col">{para(c)}</th>' for c in tb["head"])
@@ -239,6 +248,31 @@ def head(lang, title, desc, path, alternates, jsonld, og="/assets/og-image.jpg")
 """
 
 
+def contact_panel(lang):
+    """The contact form of the home page, same fields, same /api/contact (mail summary to the visitor, Telegram to us).
+    Hidden until the reader presses Contact us; js/contact-form.js sends it and says the outcome in the page's language."""
+    x = TEXTS[lang]
+    says = "".join(f' data-{k}="{esc(x["contact-" + k])}"' for k in ("sending", "sent", "sent-recap", "bad-address", "limit", "error", "copy", "copied"))
+    return f"""  <div class="guide-contact" id="guide-contact" role="region" aria-labelledby="contact-title" tabindex="-1" hidden>
+    <h2 class="guide-contact-title" id="contact-title">{esc(x["contact-title"])}</h2>
+    <form class="contact-form" id="contact-form" action="/api/contact" method="post"{says} toolname="send_message" tooldescription="Send a written message to the Let It Flow team. The team replies by email to the address given.">
+      <div class="bform-field">
+        <label for="cf-email">{esc(x["contact-email"])}</label>
+        <input type="email" id="cf-email" name="email" required maxlength="254" autocomplete="email" placeholder="contact@lab.fr" toolparamdescription="Email address where the Let It Flow team should send its reply."/>
+      </div>
+      <div class="bform-field">
+        <label for="cf-msg">{esc(x["contact-msg"])}</label>
+        <textarea id="cf-msg" name="message" required minlength="2" maxlength="3500" rows="4" toolparamdescription="The message for the Let It Flow team, in any language, up to 3500 characters."></textarea>
+      </div>
+      <p class="contact-note">{esc(x["contact-note"])}</p>
+      <div class="dock-actions"><button type="submit" class="btn btn-primary" id="cf-send">{esc(x["contact-send"])}</button></div>
+      <p class="contact-status" id="cf-status" role="status" hidden></p>
+    </form>
+    <div class="cf-hp" aria-hidden="true"><label for="cf-web">Website</label><input type="text" id="cf-web" name="website" tabindex="-1" autocomplete="off"/></div>
+    <p class="contact-alt"><span>{x["contact-alt"]}</span> <button type="button" class="contact-copy" id="cf-copy">{esc(x["contact-copy"])}</button></p>
+  </div>"""
+
+
 def footer(lang):
     u = UI[lang]
     return f"""
@@ -325,7 +359,13 @@ def guide_page(g, lang, updated):
     if stack:
         body.append("  </div>")
         CITE.clear()
+    for i, b in enumerate(body):
+        if "data-contact-open" in b:
+            body.insert(i + 1, contact_panel(lang))
+            break
     body.append("</main>")
+    if any("data-contact-open" in b for b in body):
+        body.append('<script src="/js/contact-form.js" defer></script>')
     if any('class="gcmp"' in b for b in body):
         # on phones the close-up shows only the premolar, so its divider starts in the middle of that tooth
         body.append("<script>document.querySelectorAll('.gcmp input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.style.setProperty('--pos',i.value+'%')})});"
