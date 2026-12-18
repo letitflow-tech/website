@@ -87,3 +87,127 @@ def margin_fit(w):
     out.append(f'<text x="{b}" y="352" text-anchor="middle" font-size="24" font-weight="700" fill="{RED}">{w["bad"]}</text>')
     out.append("</svg>")
     return "".join(out)
+
+
+# ---- realistic section drawings (a molar cut front to back: enamel, dentin, pulp, roots, bone, gum) ----
+ENAMEL_A, ENAMEL_B, DENTIN, DENTIN_LINE = "#fffdf6", "#efe6cf", "#f1e0bb", "#b9a47c"
+PULP, BONE_A, BONE_B = "#e9b2a4", "#f2eadb", "#e3d6bd"
+CER_A, CER_B, CER_LINE = "#ffffff", "#dfe6f1", "#7d8eab"
+GUM_A, GUM_B, GUM_LINE = "#f6bcc6", "#e8909f", "#d9788a"
+
+_CROWN = [(-46, 0), (-55, -38), (-50, -78), (-36, -102), (-20, -96), (-6, -86), (8, -94), (28, -104), (48, -84), (56, -40), (46, 0)]
+_ROOTS = [(46, 0), (44, 50), (40, 110), (30, 150), (20, 128), (10, 60), (0, 52), (-10, 60), (-20, 128), (-30, 150), (-42, 110), (-46, 50), (-46, 0)]
+_STUMP = [(-46, 0), (-43, -8), (-36, -14), (-31, -58), (-18, -70), (0, -72), (18, -70), (31, -58), (36, -14), (43, -8), (46, 0)]
+_PULP = [(-14, -48), (0, -54), (14, -48), (16, -10), (22, 60), (26, 128), (21, 130), (10, 64), (0, 44), (-10, 64), (-21, 130), (-26, 128), (-22, 60), (-16, -10)]
+
+
+def _pt(cx, m, s, p):
+    return cx + s * p[0], m + s * p[1]
+
+
+def _smooth(pts, closed):
+    """A smooth path through the points (Catmull-Rom turned into cubic Beziers)."""
+    n = len(pts)
+    d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}"
+    last = n if closed else n - 1
+    for i in range(last):
+        p0 = pts[(i - 1) % n] if (closed or i > 0) else pts[0]
+        p1, p2 = pts[i], pts[(i + 1) % n]
+        p3 = pts[(i + 2) % n] if (closed or i + 2 < n) else pts[-1]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6)
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        d += f" C{c1[0]:.1f},{c1[1]:.1f} {c2[0]:.1f},{c2[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}"
+    return d + (" Z" if closed else "")
+
+
+def _defs(k):
+    return (f'<defs><linearGradient id="{k}en" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{ENAMEL_A}"/><stop offset="1" stop-color="{ENAMEL_B}"/></linearGradient>'
+            f'<linearGradient id="{k}ce" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{CER_A}"/><stop offset="1" stop-color="{CER_B}"/></linearGradient>'
+            f'<linearGradient id="{k}gu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{GUM_A}"/><stop offset="1" stop-color="{GUM_B}"/></linearGradient>'
+            f'<linearGradient id="{k}bo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{BONE_A}"/><stop offset="1" stop-color="{BONE_B}"/></linearGradient></defs>')
+
+
+def _natural(k, i, cx, m, s):
+    """A natural molar: enamel crown over dentin, pulp, two roots."""
+    out = [tuple(_pt(cx, m, s, p)) for p in _CROWN[:-1] + _ROOTS]
+    d = _smooth(out, True)
+    cid = f"{k}n{i}"
+    return (f'<clipPath id="{cid}"><path d="{d}"/></clipPath>'
+            f'<path d="{d}" fill="{DENTIN}"/>'
+            f'<g clip-path="url(#{cid})"><path d="{_smooth([tuple(_pt(cx, m, s, p)) for p in _CROWN], False)} Z" fill="url(#{k}en)"/>'
+            f'<path d="{_smooth([tuple(_pt(cx, m, s, p)) for p in _PULP], True)}" fill="{PULP}" opacity="0.75"/></g>'
+            f'<path d="{d}" fill="none" stroke="{DENTIN_LINE}" stroke-width="{2 * s:.1f}"/>')
+
+
+def _crowned(k, cx, m, s, lift):
+    """A prepared molar (stump and roots) with a ceramic crown, the crown lifted by `lift` px."""
+    tooth = [tuple(_pt(cx, m, s, p)) for p in _STUMP[:-1] + _ROOTS]
+    d = _smooth(tooth, True)
+    cr = [(x, y - lift) for x, y in (_pt(cx, m, s, p) for p in _CROWN)]
+    hx, hy = _pt(cx, m, s, (-30, -78))
+    return (f'<path d="{d}" fill="{DENTIN}" stroke="{DENTIN_LINE}" stroke-width="{2 * s:.1f}"/>'
+            f'<path d="{_smooth([tuple(_pt(cx, m, s, p)) for p in _PULP[3:-3]], True)}" fill="{PULP}" opacity="0.6"/>'
+            f'<path d="{_smooth(cr, False)} Z" fill="url(#{k}ce)" stroke="{CER_LINE}" stroke-width="{2 * s:.1f}" stroke-linejoin="round"/>'
+            f'<ellipse cx="{hx:.1f}" cy="{hy - lift:.1f}" rx="{9 * s:.1f}" ry="{18 * s:.1f}" fill="#fff" opacity="0.7" transform="rotate(-18 {hx:.1f} {hy - lift:.1f})"/>')
+
+
+def _ground(k, xs, m, s, gum_y, papilla, width, height):
+    """Bone behind the roots, and the gum in front, its edge rising between the teeth."""
+    by = m + 34 * s
+    bone = f'<path d="M0,{by + 10:.0f} ' + " ".join(f"Q{x:.0f},{by - 14:.0f} {x + 62 * s:.0f},{by + 6:.0f}" for x in xs) + f' L{width},{by:.0f} L{width},{height} L0,{height} Z" fill="url(#{k}bo)"/>'
+    pts = [(0, gum_y + 6)]
+    for x in xs:
+        pts += [(x - 62 * s, gum_y - papilla), (x - 46 * s, gum_y + 2), (x, gum_y + 6), (x + 46 * s, gum_y + 2)]
+    pts += [(xs[-1] + 62 * s, gum_y - papilla), (width, gum_y + 6)]
+    top = _smooth(pts, False)
+    gum = (f'<path d="{top} L{width},{m + 44 * s:.0f} Q{width / 2:.0f},{m + 52 * s:.0f} 0,{m + 44 * s:.0f} Z" fill="url(#{k}gu)"/>'
+           f'<path d="{top}" fill="none" stroke="{GUM_LINE}" stroke-width="2"/>')
+    return bone, gum
+
+
+def crown_hidden_gap(w):
+    """Three molars, the middle one crowned. The gum hides its edge, a loupe shows the gap under it.
+    w: {"label"}"""
+    k, W, H, m, s, lift = "hg", 720, 400, 230, 1.0, 10
+    xs = (235, 360, 485)
+    bone, gum = _ground(k, xs, m, s, m - 14, 22, W, H)
+    teeth = _natural(k, 0, xs[0], m, s) + _crowned(k, xs[1], m, s, lift) + _natural(k, 2, xs[2], m, s)
+    lx, ly, r = xs[1] + 46, m - 4, 40
+    out = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" {FONT}>', _defs(k),
+           f'<rect width="{W}" height="{H}" rx="18" fill="{MIST}"/>', bone, teeth, gum,
+           f'<clipPath id="{k}lo"><circle cx="{lx}" cy="{ly}" r="{r}"/></clipPath>',
+           f'<g clip-path="url(#{k}lo)"><rect x="{lx - r}" y="{ly - r}" width="{2 * r}" height="{2 * r}" fill="{MIST}"/>{bone}{teeth}'
+           f'<path d="M{lx - 1},{m - lift} L{lx + 1},{m}" stroke="{RED}" stroke-width="5"/></g>',
+           f'<circle cx="{lx}" cy="{ly}" r="{r}" fill="none" stroke="{NAVY}" stroke-width="4"/>',
+           f'<line x1="{lx + r * 0.7:.0f}" y1="{ly + r * 0.7:.0f}" x2="{lx + r * 1.25:.0f}" y2="{ly + r * 1.25:.0f}" stroke="{NAVY}" stroke-width="9" stroke-linecap="round"/>',
+           f'<path d="M{lx + 2},{m - lift / 2} L{lx + 16},{m - lift / 2}" stroke="{RED}" stroke-width="3"/>',
+           f'<line x1="{lx + r - 8}" y1="{ly - r + 8}" x2="560" y2="66" stroke="{RED}" stroke-width="2.5"/>',
+           f'<text x="560" y="56" font-size="22" font-weight="700" fill="{RED}" text-anchor="middle">{w["label"]}</text>',
+           "</svg>"]
+    return "".join(out)
+
+
+def margin_fit_real(w):
+    """The same crowned molar twice: the crown closes at the margin, or stays open.
+    w: {"good", "bad", "margin", "gap"}"""
+    k, W, H, m, s = "mf", 720, 420, 200, 0.95
+    a, b = 190, 530
+    out = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" {FONT}>', _defs(k),
+           f'<rect width="{W}" height="{H}" rx="18" fill="{MIST}"/>']
+    bone, gum = _ground(k, (a, b), m, s, m + 6, 6, W, H - 44)
+    out += [bone, _crowned(k, a, m, s, 0), _crowned(k, b, m, s, 12), gum]
+    ex = a + 46 * s
+    out.append(f'<circle cx="{ex:.0f}" cy="{m}" r="6" fill="{BLUE}"/>')
+    out.append(f'<line x1="{ex + 6:.0f}" y1="{m - 4}" x2="{ex + 70:.0f}" y2="{m - 52}" stroke="{BLUE}" stroke-width="3"/>')
+    out.append(f'<text x="{ex + 74:.0f}" y="{m - 56}" font-size="22" font-weight="700" fill="{BLUE}">{w["margin"]}</text>')
+    for sx in (-1, 1):
+        x = b + sx * 45 * s
+        out.append(f'<line x1="{x:.0f}" y1="{m - 12}" x2="{x:.0f}" y2="{m}" stroke="{RED}" stroke-width="5"/>')
+    gx = b + 46 * s
+    out.append(f'<circle cx="{gx:.0f}" cy="{m - 6}" r="20" fill="none" stroke="{RED}" stroke-width="3"/>')
+    out.append(f'<line x1="{gx + 18:.0f}" y1="{m - 14}" x2="{gx + 62:.0f}" y2="{m - 56}" stroke="{RED}" stroke-width="3"/>')
+    out.append(f'<text x="{gx + 66:.0f}" y="{m - 60}" font-size="22" font-weight="700" fill="{RED}" text-anchor="middle">{w["gap"]}</text>')
+    out.append(f'<text x="{a}" y="{H - 14}" text-anchor="middle" font-size="24" font-weight="700" fill="{NAVY}">{w["good"]}</text>')
+    out.append(f'<text x="{b}" y="{H - 14}" text-anchor="middle" font-size="24" font-weight="700" fill="{RED}">{w["bad"]}</text>')
+    out.append("</svg>")
+    return "".join(out)

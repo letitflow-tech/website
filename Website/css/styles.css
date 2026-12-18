@@ -642,6 +642,7 @@ h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 .guide-table td:first-child { min-width: 9em; }
 /* Guide figures (tools/guide_figures.py): one idea per figure, numbers written beside each shape */
 .guide-hero { margin: 8px 0 28px; }
+.guide-answer { margin: 0 0 28px; padding: 18px 22px; background: var(--mist); border-left: 4px solid var(--blue); border-radius: 0 14px 14px 0; font-size: 19px; line-height: 1.55; color: var(--navy); }
 .guide-hero svg { display: block; width: 100%; height: auto; }
 .guide-hero figcaption { margin-top: 8px; font-size: 15px; color: var(--ink-3); }
 .gfig { margin: 28px 0; padding: 22px 22px 18px; background: var(--mist); border-radius: 14px; }

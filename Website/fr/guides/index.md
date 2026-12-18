@@ -21,7 +21,7 @@ Nous avons croisé 28 études sur les scanners intra-oraux et la limite sous-gin
 
 ## [Pourquoi les couronnes sont-elles refaites ?](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
 
-Entre 4 et 7 couronnes sur 100 sont refaites. Les grandes études, en graphiques, montrent pourquoi, d’abord au bord de la couronne, et où cela commence.
+Entre 4 et 7 couronnes sur 100 sont refaites, surtout parce que le bord ne ferme pas sur la dent. Les chiffres des grandes études, en graphiques.
 
 ## [Moignons amovibles et contre-dépouilles sur modèles issus de scans intra-oraux](https://letitflow.tech/fr/guides/moignon-amovible-contre-depouilles/)
 

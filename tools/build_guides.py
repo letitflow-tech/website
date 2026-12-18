@@ -85,7 +85,7 @@ def block(p):
 def links(t):
     """The external links of a guide's text, in order, once each: the studies it quotes."""
     found, seen = [], {}
-    for p in list(t["intro"]) + [x for s in t["sections"] for x in texts(s[1])] + ([t["hero"]["caption"]] if t.get("hero") else []):
+    for p in ([t["answer"]] if t.get("answer") else []) + list(t["intro"]) + [x for s in t["sections"] for x in texts(s[1])] + ([t["hero"]["caption"]] if t.get("hero") else []):
         rest = p
         while "](" in rest and "[" in rest:
             a = rest.index("["); b = rest.index("](", a); c = rest.index(")", b)
@@ -207,6 +207,8 @@ def guide_page(g, lang, updated):
             f'  <p class="legal-updated">{esc(u["updated"])} {esc(u["date"](updated))}</p>']
     if t.get("hero"):
         body.append(hero(t["hero"]["svg"], t["hero"]["caption"], para))
+    if t.get("answer"):   # the short answer, first thing after the drawing
+        body.append(f'  <p class="guide-answer">{para(t["answer"])}</p>')
     body += [f"  <p>{para(p)}</p>" for p in t["intro"]]
     for s in t["sections"]:
         h2, paras = s[0], s[1]
