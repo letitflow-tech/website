@@ -33,11 +33,11 @@ Sept laboratoires de Riyad, sur un an
 
 Sources : McCracken et al., 2019, et Alkadi et al., 2026.
 
-L’écart vient surtout de la façon de compter. Dans la première étude, c’est le dentiste qui juge la couronne à l’essayage. Dans la seconde, c’est le registre du laboratoire, qui compte aussi les couronnes faites par des étudiants en dentaire. Pour un laboratoire qui fabrique 1 000 couronnes par an, ces taux représentent entre 38 et 69 couronnes à refaire.
+L’écart tient peut-être à la façon de compter. Dans la première étude, c’est le dentiste qui juge la couronne à l’essayage. Dans la seconde, c’est le registre du laboratoire, qui compte aussi les couronnes faites par des étudiants en dentaire. Pour un laboratoire qui fabrique 1 000 couronnes par an, ces taux représentent entre 38 et 69 couronnes à refaire.
 
 ## Pourquoi sont-elles refaites ?
 
-Surtout parce qu’elles ne s’ajustent pas bien, et d’abord au bord, là où la couronne rejoint la dent. Ce bord s’appelle la limite. Si la couronne ne descend pas jusqu’à la limite, il reste un espace, et la couronne est refusée.
+Surtout parce qu’elles ne s’ajustent pas bien, et très souvent au bord, là où la couronne rejoint la dent. Ce bord s’appelle la limite. Si la couronne ne descend pas jusqu’à la limite, il reste un espace, et la couronne est refusée.
 
 À gauche, la couronne descend jusqu’à la limite et ferme sur la dent. À droite, elle s’arrête trop haut et laisse un espace.
 
@@ -59,17 +59,17 @@ Teinte10,3 %
 
 Forme9,2 %
 
-Morsure6,1 %
+Contact avec les dents opposées6,1 %
 
-Une couronne peut avoir plusieurs raisons, le total dépasse donc 100 %.
+Le total dépasse 100 %, et l’étude n’explique pas pourquoi.
 
 Source : Alkadi et al., 2026, tableau 3.
 
-Aux États-Unis, le bord arrive presque en tête aussi. Sur les 141 couronnes refusées, 37 l’ont été pour un mauvais contact avec la dent voisine et 34 pour un bord mal ajusté, avant l’aspect et la céramique cassée. Interrogés à part, 1 777 dentistes du même réseau ont placé le bord mal ajusté en tête des raisons de refaire une couronne ([McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015)).
+Aux États-Unis, le bord arrive presque en tête aussi. Sur les 141 couronnes refusées à l’essayage (19 autres avaient été refusées avant), 37 l’ont été pour un mauvais ajustement ou contact avec la dent voisine et 34 pour un bord mal ajusté, avant l’aspect et la céramique cassée. Interrogés à part, 1 777 dentistes du même réseau ont placé le bord mal ajusté en tête des raisons de refaire une couronne ([McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015)).
 
 Pourquoi 141 couronnes ont été refusées aux États-Unis
 
-Contact avec la dent voisine37
+Mauvais ajustement ou contact avec la dent voisine37
 
 Le bord ne ferme pas sur la dent34
 
@@ -79,7 +79,7 @@ Céramique cassée ou écaillée23
 
 Ne s’emboîte pas, bascule14
 
-Morsure13
+Contact avec les dents opposées13
 
 Forme5
 
@@ -87,9 +87,9 @@ Nombre de couronnes. Une couronne peut avoir plusieurs raisons.
 
 Source : McCracken et al., 2019.
 
-## Où le problème commence-t-il ?
+## Les empreintes sont-elles en cause ?
 
-Souvent avant même la fabrication, dans l’empreinte que le laboratoire reçoit. Trois équipes ont examiné à la loupe les empreintes arrivées dans des laboratoires. Entre 86 et 97 sur 100 avaient au moins une erreur visible.
+Personne ne l’a montré. L’empreinte reçue par le laboratoire comporte souvent une erreur visible, mais aucune de ces études ne montre que ces erreurs causent les couronnes refaites. Trois équipes ont examiné les empreintes arrivées dans des laboratoires. Entre 86 et 97 sur 100 avaient au moins une erreur visible, et les critères varient d’une étude à l’autre.
 
 Empreintes reçues par les laboratoires avec au moins une erreur visible
 
@@ -101,17 +101,17 @@ Yémen, quatre laboratoires, 165 empreintes97 %
 
 Sources : [Rau et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.04.038), [Samet et al., Journal of Prosthetic Dentistry, 2005](https://doi.org/10.1016/j.prosdent.2005.05.002), [Al-Odinee et al., BMC Oral Health, 2020](https://doi.org/10.1186/s12903-020-01294-1).
 
-Là encore, la limite est au premier rang. Dans l’étude de Rau et ses collègues, 55 % des erreurs relevées la concernaient, le plus souvent parce que la gencive la recouvrait. Et la fiche qui accompagne l’empreinte en dit peu. Selon les prothésistes de cinq laboratoires chinois, la forme de la limite n’était précisée que sur 9 fiches de prescription sur 100 ([Sui et al., Journal of Prosthodontics, 2014](https://doi.org/10.1111/jopr.12163)).
+Là encore, la limite est au premier rang. Dans l’étude de Rau et ses collègues, 55 % des erreurs relevées la concernaient, l’erreur la plus fréquente étant la gencive qui recouvrait la limite. La fiche qui accompagne l’empreinte peut aussi manquer de détails. Selon les prothésistes de cinq laboratoires chinois, pour les restaurations céramo-métalliques, la forme de la limite n’était précisée que sur 9 fiches de prescription sur 100 (Chine, 2014) ([Sui et al., Journal of Prosthodontics, 2014](https://doi.org/10.1111/jopr.12163)).
 
 Sur 100 fiches de prescription, combien précisent la forme de la limite ?
 
 9 sur 100
 
-Selon les prothésistes de cinq laboratoires chinois
+Céramo-métallique, selon les prothésistes de cinq laboratoires chinois
 
 Source : Sui et al., 2014.
 
-Une erreur dans l’empreinte ne fait pas toujours une couronne refaite. Dans le réseau américain, les prothésistes ont noté la limite sur 3 559 empreintes. Qu’elle soit parfaitement ou moins bien reproduite, la couronne était acceptée dans environ 96 cas sur 100 ([McCracken et al., Journal of Prosthodontics, 2020](https://doi.org/10.1111/jopr.13137)). Beaucoup d’erreurs restent donc sans suite. Mais quand une couronne revient, c’est d’abord pour son bord.
+Une erreur dans l’empreinte ne fait pas toujours une couronne refaite. Dans le réseau américain, les prothésistes ont noté la limite sur les empreintes. Sur environ 3 450 empreintes évaluées, la couronne était acceptée dans 96 cas sur 100, quelle que soit la qualité de la limite ([McCracken et al., Journal of Prosthodontics, 2020](https://doi.org/10.1111/jopr.13137)). Beaucoup d’erreurs restent donc sans suite. Quand une couronne revient, le bord est l’une des premières raisons, avec l’ajustement entre les dents voisines.
 
 ## Tous les cabinets sont-ils concernés ?
 
@@ -125,11 +125,11 @@ Non. Dans le réseau américain, 118 dentistes sur 205 n’ont refusé aucune co
 
 Source : McCracken et al., 2019.
 
-Les dentistes les plus expérimentés avaient moins de couronnes refaites. Pour un cabinet ou un laboratoire, la première chose à faire est donc de compter ses propres couronnes refaites et leurs raisons. La moyenne d’une étude ne dit pas où vous vous situez.
+Les dentistes diplômés depuis moins de 10 ans refusaient plus de couronnes. Les auteurs notent qu’ils sont peut-être aussi plus exigeants. Pour un cabinet ou un laboratoire, la première chose à faire est donc de compter ses propres couronnes refaites et leurs raisons. La moyenne d’une étude ne dit pas où vous vous situez.
 
 ## Le scan intra-oral fait-il moins de couronnes refaites ?
 
-Dans la seule grande étude qui compte les deux, oui, mais la comparaison est à lire avec prudence. Dans le réseau américain, 3 couronnes sur 606 faites à partir d’un scan ont été refusées, contre 138 sur 3 124 avec une empreinte classique ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)).
+Dans la seule grande étude qui compte les deux, le scan fait mieux, mais la comparaison est à lire avec prudence. Dans le réseau américain, 3 couronnes sur 606 faites à partir d’un scan ont été refusées, contre 138 sur 3 124 avec une empreinte classique ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)).
 
 Couronnes refusées à l’essayage, selon l’empreinte
 
@@ -139,17 +139,17 @@ Empreinte classique, 3 124 couronnes4,4 %
 
 Source : Lawson et al., 2020. Calculs : voir la méthode en bas de page.
 
-Les auteurs signalent eux-mêmes une limite. Beaucoup de couronnes scannées étaient fraisées au cabinet, et c’est alors le dentiste qui jugeait son propre travail. Le scan peut aider, mais cette étude ne suffit pas à dire de combien.
+Les auteurs signalent deux limites. Plusieurs couronnes scannées étaient fraisées au cabinet, et les dentistes qui fraisent eux-mêmes acceptent peut-être plus volontiers leur travail. De plus, dans toute l’étude, c’est le dentiste traitant qui jugeait la couronne. Le scan peut aider, mais cette étude ne suffit pas à dire de combien.
 
 ## Combien coûte une couronne refaite ?
 
-Personne ne l’a mesuré. Nous n’avons trouvé aucune étude qui chiffre le temps ou l’argent perdus pour une couronne refaite, ni au cabinet ni au laboratoire. Une revue de 2025 sur le temps et le coût des prothèses fixes n’a trouvé aucun article qui en compare le coût ([Bessadet, Drancourt et El Osta, Journal of Prosthetic Dentistry, 2025](https://doi.org/10.1016/j.prosdent.2024.01.003)). Les chiffres en heures perdues qui circulent sur des sites commerciaux ne donnent pas leur source.
+Nous n’avons trouvé aucune étude qui chiffre le temps ou l’argent perdus pour une couronne refaite, ni au cabinet ni au laboratoire. Une revue de 2025 n’a trouvé aucun article comparant le coût des prothèses fixes entre flux numérique et classique ([Bessadet, Drancourt et El Osta, Journal of Prosthetic Dentistry, 2025](https://doi.org/10.1016/j.prosdent.2024.01.003)). La seule donnée trouvée porte sur les corrections de teinte. Les chiffres en heures perdues qui circulent sur des sites commerciaux ne donnent pas leur source.
 
 Chaque cabinet et chaque laboratoire peut pourtant faire le compte. Une couronne refaite, c’est au moins un rendez-vous de plus, une nouvelle empreinte et une nouvelle fabrication.
 
 ## Que fait Let It Flow ?
 
-Let It Flow agit là où les couronnes reviennent le plus souvent, au bord. Quand le prothésiste ouvre le cas dans exocad, la limite sous-gingivale est déjà mise en évidence et tracée selon les réglages du laboratoire, et le scan d’origine est là pour comparer. Nous mesurerons l’effet sur les couronnes refaites avec nos laboratoires partenaires avant de publier un chiffre.
+Let It Flow agit là où beaucoup de couronnes reviennent, au bord. Quand le prothésiste ouvre le cas dans exocad, la limite sous-gingivale est déjà mise en évidence et tracée selon les réglages du laboratoire, et le scan d’origine est là pour comparer. Nous mesurerons l’effet sur les couronnes refaites avec nos laboratoires partenaires avant de publier un chiffre.
 
 ### Comment avons-nous travaillé ?
 
@@ -169,7 +169,7 @@ Les grandes études donnent entre 4 et 7 couronnes sur 100, 3,8 % chez 205 denti
 
 ### Quelle est la première raison ?
 
-Le bord de la couronne qui ne ferme pas sur la dent, à la limite. C’était la première raison dans les laboratoires de Riyad (37,5 % des couronnes refaites) et la deuxième aux États-Unis, juste après le contact avec la dent voisine.
+Le bord de la couronne qui ne ferme pas sur la dent, à la limite. C’était la première raison dans les laboratoires de Riyad (37,5 % des couronnes refaites) et la deuxième aux États-Unis, juste après l’ajustement ou le contact avec la dent voisine.
 
 ### Let It Flow réduit-il le nombre de couronnes refaites ?
 
