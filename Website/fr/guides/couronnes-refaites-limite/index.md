@@ -1,6 +1,6 @@
 ---
-title: "Pourquoi des couronnes sont refaites, et le rôle de la limite | Let It Flow"
-description: "Les taux de couronnes refaites et leurs causes dans les études publiées, ce que le laboratoire apprend de la limite, et la place de Let It Flow."
+title: "Couronnes refaites : le rôle de la limite | Let It Flow"
+description: "À quelle fréquence et pourquoi des couronnes sont refaites selon les études, ce que le laboratoire sait de la limite, et la place de Let It Flow."
 url: https://letitflow.tech/fr/guides/couronnes-refaites-limite/
 language: fr
 ---
@@ -11,21 +11,23 @@ language: fr
 
 Mis à jour le 18 décembre 2026
 
-Chaque couronne refaite renvoie le laboratoire à la conception, à l’usinage ou à l’impression, puis à la finition. Les études publiées retrouvent la limite parmi les toutes premières causes.
+Le défaut d’adaptation à la limite est l’une des causes les plus fréquentes de couronne refaite. Dans une étude de 2026, 37,5 % des 1 518 couronnes refaites avaient été renvoyées pour un défaut d’adaptation à la limite, plus que pour toute autre raison ([Alkadi et al., 2026](https://doi.org/10.1007/s44445-025-00110-2)). Dans un réseau américain de 205 dentistes, 3,8 % de 3 750 couronnes unitaires ont été refaites, les erreurs de limite figurant parmi les motifs les plus fréquents ([McCracken et al., 2019](https://doi.org/10.1111/jopr.12995)).
 
-## À quelle fréquence, et pourquoi
+## À quelle fréquence, et pourquoi ?
 
 Dans un réseau de recherche de cabinets américains, 205 dentistes ont suivi 3 750 couronnes unitaires. Le taux de couronnes refaites était de 3,8 %, et les motifs de refus les plus fréquents étaient un défaut d’adaptation proximale, des erreurs de limite et des échecs esthétiques ([McCracken et al., Journal of Prosthodontics, 2019](https://doi.org/10.1111/jopr.12995)). Dans une enquête auprès de 1 777 dentistes du même réseau, le défaut d’adaptation à la limite arrivait en moyenne en tête des raisons de refaire une couronne ([McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015)).
 
-Dans une étude de 2026, 37,5 % des 1 518 couronnes refaites avaient été renvoyées pour un défaut d’adaptation à la limite, plus que pour toute autre raison ([Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)).
+Dans une étude de 2026 portant sur 1 518 couronnes refaites, 37,5 % avaient été renvoyées pour un défaut d’adaptation à la limite, plus que pour toute autre raison ([Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)).
 
-L’empreinte joue son rôle. Dans le réseau américain, 96,2 % des 3 730 couronnes étaient cliniquement acceptables, 99,5 % de celles faites à partir de scans, et la technique du double fil allait avec moins d’empreintes à refaire quand la limite était sous-gingivale ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)). Ce sont des associations observées dans un réseau, pas le résultat d’un essai.
+## L’empreinte joue-t-elle un rôle ?
 
-## Ce que le laboratoire apprend de la limite
+Dans le même réseau américain, 96,2 % des 3 730 couronnes étaient cliniquement acceptables, et 99,5 % de celles faites à partir de scans. La technique du double fil allait avec moins d’empreintes à refaire quand la limite était sous-gingivale ([Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)). Ce sont des associations observées dans un réseau, pas le résultat d’un essai.
 
-La fiche de liaison en dit souvent peu. En Inde, 85 prothésistes indiquaient que la limite souhaitée n’était renseignée que sur 25 % à 50 % des prescriptions ([Shetty et al., Journal of Indian Prosthodontic Society, 2020](https://doi.org/10.4103/jips.jips_475_19)). À Riyad, une enquête auprès de 66 laboratoires relevait un manque de communication sur le dessin de la limite ([Tulbah et al., Saudi Dental Journal, 2017](https://doi.org/10.1016/j.sdentj.2017.05.002)).
+## Que dit-on de la limite au laboratoire ?
 
-## Ce que fait Let It Flow
+La fiche de liaison en dit souvent peu. Dans une enquête en Inde, 85 prothésistes indiquaient que la limite souhaitée, comme le dessin de l’intermédiaire et le schéma de teinte, n’était renseignée que sur 25 % à 50 % des prescriptions ([Shetty et al., Journal of Indian Prosthodontic Society, 2020](https://doi.org/10.4103/jips.jips_475_19)). À Riyad, une enquête auprès de 66 laboratoires relevait un manque de communication sur le dessin de la limite ([Tulbah et al., Saudi Dental Journal, 2017](https://doi.org/10.1016/j.sdentj.2017.05.002)).
+
+## Que fait Let It Flow ?
 
 Let It Flow commence par la limite. Quand le prothésiste ouvre le cas dans exocad, la limite sous-gingivale est déjà mise en évidence et tracée selon les réglages du laboratoire, et le scan d’origine est là pour comparer. L’effet sur le nombre de couronnes refaites sera mesuré avec nos laboratoires partenaires avant qu’un chiffre soit publié.
 
@@ -41,13 +43,13 @@ Le défaut d’adaptation à la limite arrive en tête dans plusieurs études. E
 
 ### Let It Flow réduit-il le nombre de couronnes refaites ?
 
-Let It Flow met en évidence et trace la limite sous-gingivale sur chaque cas et fournit le scan d’origine pour vérifier. Son effet sur les couronnes refaites n’a pas encore été mesuré. Il le sera avec des laboratoires partenaires avant qu’un chiffre soit publié.
+Cela n’a pas encore été mesuré. Let It Flow met en évidence et trace la limite sous-gingivale sur chaque cas et fournit le scan d’origine pour vérifier. Son effet sur les couronnes refaites sera mesuré avec des laboratoires partenaires avant qu’un chiffre soit publié.
 
 ## Études citées
 
+- [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
 - [McCracken et al., Journal of Prosthodontics, 2019](https://doi.org/10.1111/jopr.12995)
 - [McCracken et al., JADA, 2017](https://doi.org/10.1016/j.adaj.2017.06.015)
-- [Alkadi et al., Saudi Dental Journal, 2026](https://doi.org/10.1007/s44445-025-00110-2)
 - [Lawson et al., Journal of Prosthetic Dentistry, 2020](https://doi.org/10.1016/j.prosdent.2019.05.016)
 - [Shetty et al., Journal of Indian Prosthodontic Society, 2020](https://doi.org/10.4103/jips.jips_475_19)
 - [Tulbah et al., Saudi Dental Journal, 2017](https://doi.org/10.1016/j.sdentj.2017.05.002)

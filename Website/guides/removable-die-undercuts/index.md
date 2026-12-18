@@ -1,6 +1,6 @@
 ---
-title: "Removable dies and undercuts on models from intraoral scans | Let It Flow"
-description: "What studies show about printed models with removable dies, die trimming and the digital filling of undercuts, and how Let It Flow cuts the die for exocad."
+title: "Removable dies and undercuts from scans | Let It Flow"
+description: "How accurate printed models with removable dies are, why die trimming and undercut filling matter, and how Let It Flow cuts the die for exocad."
 url: https://letitflow.tech/guides/removable-die-undercuts/
 language: en
 ---
@@ -11,23 +11,23 @@ language: en
 
 Updated 18 December 2026
 
-Once the margin is traced, the scan becomes a model. The lab cuts a removable die, trims it under the margin and fills the undercuts before the crown is designed. Each of these steps has been measured.
+Printed models with removable dies can serve as working models, but their accuracy depends heavily on the printer and the process, and a die does not always go back to the same place. A systematic review of 28 laboratory studies found full-arch accuracies from under 100 µm to over 500 µm ([Etemad-Shahidi et al., 2020](https://doi.org/10.3390/jcm9103357)). Once the margin is traced, the lab cuts the die, trims it under the margin and fills the undercuts, and each of these steps has been studied.
 
-## Printed models and removable dies
+## How accurate are printed models with removable dies?
 
-A systematic review of 28 studies found that the accuracy of 3D printed full-arch models ranged from under 100 µm to over 500 µm, with layer thickness, base design, post-processing and storage all playing a part ([Etemad-Shahidi et al., Journal of Clinical Medicine, 2020](https://doi.org/10.3390/jcm9103357)). A second review of six studies concluded that printed models can serve as working models if specific printing parameters are followed, and that the field still lacks a standard ([Khaw et al., Journal of the Mechanical Behavior of Biomedical Materials, 2023](https://doi.org/10.1016/j.jmbbm.2023.106057)).
+The review of 28 studies found that the accuracy of 3D printed full-arch models ranged from under 100 µm to over 500 µm, with layer thickness, base design, post-processing and storage all playing a part ([Etemad-Shahidi et al., Journal of Clinical Medicine, 2020](https://doi.org/10.3390/jcm9103357)). A second review, of six laboratory studies, concluded that printed models can serve as working models if specific printing parameters are followed, and that the field still lacks a standard ([Khaw et al., Journal of the Mechanical Behavior of Biomedical Materials, 2023](https://doi.org/10.1016/j.jmbbm.2023.106057)).
 
-The die itself moves. On 80 printed dies from two milling centers, the mean displacement after 10 repositioning cycles was 78 µm at one center and 526 µm at the other ([Schwindling et al., Journal of Dentistry, 2025](https://doi.org/10.1016/j.jdent.2025.105986)).
+The die itself can move. In a laboratory study on 80 printed dies of prepared typodont teeth, made by two milling centers, the mean displacement after 10 repositioning cycles was 78 µm at one center and 526 µm at the other ([Schwindling et al., Journal of Dentistry, 2025](https://doi.org/10.1016/j.jdent.2025.105986)).
 
-## Trimming under the margin
+## Why does trimming under the margin matter?
 
-Stereolithography dies trimmed under the margin were more concave than the teeth they copied and did not reproduce the subgingival contour of natural incisors and molars ([Agrawal et al., Journal of Prosthetic Dentistry, 2017](https://doi.org/10.1016/j.prosdent.2016.10.027)). The trimmed die is the shape on which the technician reads the margin, so its form counts.
+In a laboratory study on 20 extracted teeth, stereolithography dies trimmed under the margin were more concave than the teeth they copied and did not reproduce the subgingival contour of natural incisors and molars ([Agrawal et al., Journal of Prosthetic Dentistry, 2017](https://doi.org/10.1016/j.prosdent.2016.10.027)). The trimmed die is the shape on which the technician reads the margin, so its form counts.
 
-## Filling the undercuts
+## What happens when undercuts are filled digitally?
 
-When undercuts on reverse-tapered preparations were filled digitally before design, the marginal fit of zirconia crowns stayed between 42.1 and 58.2 µm, within clinically accepted values ([Carbajal Mejia et al., Journal of Prosthodontics, 2019](https://doi.org/10.1111/jopr.12715)).
+In a laboratory study on printed abutments with walls tapered as far as minus 8 degrees, scanned with a TRIOS scanner, the undercuts were filled digitally before zirconia crowns were designed with a 50 µm cement space. The marginal fit ranged from 42.1 to 58.2 µm, the widest value being on the most tapered preparation, and the authors found both marginal and internal fit within clinically accepted values ([Carbajal Mejia et al., Journal of Prosthodontics, 2019](https://doi.org/10.1111/jopr.12715)).
 
-## What Let It Flow does
+## What does Let It Flow do?
 
 Let It Flow reads the settings of your exocad projects and learns how your lab prepares its dies. For every case it traces the subgingival margin and the insertion axis, cuts the removable die the way your lab cuts its own, ready to print, fills the undercuts and then adds the cement gap. The case opens in exocad for checking.
 
@@ -35,11 +35,11 @@ Let It Flow reads the settings of your exocad projects and learns how your lab p
 
 ### How accurate are 3D printed dental models?
 
-It depends on the printer and the process. A systematic review of 28 studies found accuracies from under 100 µm to over 500 µm (Etemad-Shahidi et al., 2020).
+It depends on the printer and the process. A systematic review of 28 laboratory studies found full-arch accuracies from under 100 µm to over 500 µm (Etemad-Shahidi et al., 2020).
 
 ### Do removable dies go back to the same place on printed models?
 
-Not always. After 10 repositioning cycles, mean die displacement was 78 µm on models from one milling center and 526 µm on models from another (Schwindling et al., 2025).
+Not always. In a laboratory study, mean die displacement after 10 repositioning cycles was 78 µm on models from one milling center and 526 µm on models from another (Schwindling et al., 2025).
 
 ### Does Let It Flow fill the undercuts?
 

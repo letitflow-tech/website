@@ -1,6 +1,6 @@
 ---
-title: "Détection automatique de la limite de préparation sur scan intra-oral | Let It Flow"
-description: "Ce que disent les études publiées sur la détection automatique de la limite de préparation, là où elle échoue encore, et comment Let It Flow trace la limite sous-gingivale pour exocad."
+title: "Détection de la limite de préparation | Let It Flow"
+description: "La détection automatique de la limite est-elle fiable ? Ce que mesurent les études, là où elle échoue encore, et comment Let It Flow trace la limite."
 url: https://letitflow.tech/fr/guides/detection-limite-de-preparation/
 language: fr
 ---
@@ -11,23 +11,25 @@ language: fr
 
 Mis à jour le 18 décembre 2026
 
-La limite de préparation, qu’on appelle aussi limite cervicale ou ligne de finition, est l’endroit où la couronne s’arrêtera sur la dent. Sur un scan intra-oral, le prothésiste la trace en général à la main dans le logiciel de CAO, une dent préparée après l’autre. La détection automatique est étudiée depuis plusieurs années. Ses résultats sont assez bons pour être pris au sérieux, et assez inégaux pour que le prothésiste vérifie toujours chaque ligne.
+La détection automatique de la limite de préparation fonctionne aujourd’hui sur la plupart des scans dans les études publiées, mais pas sur tous. Dans une étude de 2025, un modèle d’apprentissage profond 3D a placé la limite à moins de 200 µm de celle du prothésiste dans 70 cas de test sur 78 ([Alsheghri et al., 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)). Les limites arrondies, interrompues ou sous-gingivales restent les cas difficiles, et c’est pour cela que le prothésiste vérifie toujours chaque ligne.
 
-## Ce que les études ont mesuré
+La limite de préparation, qu’on appelle aussi limite cervicale ou ligne de finition, est l’endroit où la couronne s’arrête sur la dent. Sur un scan intra-oral, le prothésiste la trace en général à la main dans le logiciel de CAO, une dent préparée après l’autre.
 
-L’étude récente la plus large a entraîné un modèle d’apprentissage profond 3D sur 1 113 scans de dents préparées, avec pour référence les limites tracées par des prothésistes. Sur 78 cas de test, la ligne prédite restait à moins de 200 µm de celle du prothésiste dans 70 cas, et à moins de 100 µm dans 62 ([Alsheghri et al., Computers in Biology and Medicine, 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)).
+## Quelle est la précision de la détection automatique ?
 
-Un réseau plus ancien étiquetait les points autour de la limite avec une précision moyenne de 97,43 %. Ses auteurs décrivent le tracé manuel comme compliqué et peu efficace ([Zhang et al., International Journal for Numerical Methods in Biomedical Engineering, 2019](https://doi.org/10.1002/cnm.3241)).
+Dans l’étude de 2025, le modèle a appris sur 1 035 scans de dents préparées et a été testé sur 78 autres, avec pour référence les limites tracées par des prothésistes. La ligne prédite restait à moins de 200 µm de celle du prothésiste dans 70 des 78 cas de test, et à moins de 100 µm dans 62 ([Alsheghri et al., Computers in Biology and Medicine, 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)).
 
-## Là où la détection automatique échoue encore
+Un réseau plus ancien, publié en 2019, étiquetait les points autour de la limite avec une précision moyenne de 97,43 %. Ses auteurs décrivent le tracé manuel comme compliqué et peu efficace ([Zhang et al., International Journal for Numerical Methods in Biomedical Engineering, 2019](https://doi.org/10.1002/cnm.3241)).
 
-Les outils automatiques intégrés aux logiciels de CAO font moins bien sur les bords difficiles. Sur 150 enregistrements dans exocad et R2CAD, la méthode automatique faisait plus d’erreurs que le tracé manuel quand le bord de la préparation était arrondi ou obtus ([Mai et al., Journal of Prosthodontic Research, 2023](https://doi.org/10.2186/jpr.JPR_D_21_00344)). Une autre étude montre que la précision change quand la limite est interrompue par un défaut de 0,5 à 1,5 mm ([Park et Lee, International Journal of Computerized Dentistry, 2023](https://doi.org/10.3290/j.ijcd.b3840393)).
+## Où la détection automatique échoue-t-elle encore ?
 
-Ce sont les cas que tout laboratoire connaît. La limite est arrondie, interrompue, ou cachée sous la gencive, le sang ou la salive.
+Les outils automatiques intégrés aux logiciels de CAO font moins bien sur les bords difficiles. Dans une étude de laboratoire portant sur 150 enregistrements de modèles dentaires numériques dans exocad et R2CAD, la méthode automatique faisait plus d’erreurs que le tracé manuel quand le bord de la préparation était arrondi ou obtus ([Mai et al., Journal of Prosthodontic Research, 2023](https://doi.org/10.2186/jpr.JPR_D_21_00344)). Dans une autre étude de laboratoire, sur une molaire extraite, la précision changeait quand la limite était interrompue par un défaut de 0,5 à 1,5 mm ([Park et Lee, International Journal of Computerized Dentistry, 2023](https://doi.org/10.3290/j.ijcd.b3840393)).
 
-## Ce que fait Let It Flow
+Sur un scan envoyé par un cabinet, la même difficulté vient d’une limite arrondie, coupée par un défaut, ou cachée sous la gencive, le sang ou la salive.
 
-Let It Flow trouve la limite sur chaque dent préparée du scan intra-oral, y compris quand elle est sous la gencive. Il écarte la gencive qui recouvre la ligne, met en évidence la limite sous-gingivale et la trace, avec l’axe d’insertion, selon les réglages de votre laboratoire. Le cas s’ouvre dans exocad DentalCAD avec le scan d’origine intact à côté, et le prothésiste vérifie la ligne au lieu de la dessiner.
+## Que fait Let It Flow ?
+
+Let It Flow trouve la limite sur chaque dent préparée du scan intra-oral, y compris quand elle est sous la gencive. Il écarte la gencive qui recouvre la ligne, met en évidence la limite sous-gingivale et la trace, avec l’axe d’insertion, selon les réglages de votre laboratoire. Le cas s’ouvre dans exocad DentalCAD à côté du scan d’origine intact, où le prothésiste vérifie la ligne et peut la corriger.
 
 Cette page ne cite que des études publiées. Les chiffres de Let It Flow y seront ajoutés une fois mesurés face aux limites tracées par des prothésistes.
 
@@ -35,11 +37,11 @@ Cette page ne cite que des études publiées. Les chiffres de Let It Flow y sero
 
 ### L’IA peut-elle détecter la limite de préparation sur un scan intra-oral ?
 
-Dans les études publiées, oui. Un modèle d’apprentissage profond 3D a placé la limite à moins de 200 µm de celle du prothésiste dans 70 cas de test sur 78 (Alsheghri et al., 2025). Les bords arrondis ou interrompus restent plus difficiles, et c’est pour cela que le prothésiste vérifie chaque ligne.
+Dans les études publiées, oui, sur la plupart des cas. Un modèle d’apprentissage profond 3D a placé la limite à moins de 200 µm de celle du prothésiste dans 70 cas de test sur 78 (Alsheghri et al., 2025). Les bords arrondis ou interrompus restent plus difficiles, et c’est pour cela que le prothésiste vérifie chaque ligne.
 
 ### L’outil automatique du logiciel de CAO est-il aussi précis que le tracé à la main ?
 
-Pas sur toutes les préparations. Sur des bords arrondis ou obtus, l’enregistrement automatique dans exocad et R2CAD faisait plus d’erreurs que le tracé manuel (Mai et al., 2023).
+Pas sur toutes les préparations. Dans une étude de laboratoire, l’enregistrement automatique dans exocad et R2CAD faisait plus d’erreurs que le tracé manuel sur des bords arrondis ou obtus (Mai et al., 2023).
 
 ### Let It Flow fonctionne-t-il sur les limites sous-gingivales ?
 

@@ -55,14 +55,16 @@ def para(t):
 
 def links(t):
     """The external links of a guide's text, in order, once each: the studies it quotes."""
-    found, seen = [], set()
+    found, seen = [], {}
     for p in t["intro"] + [x for _, ps in t["sections"] for x in ps]:
         rest = p
         while "](" in rest and "[" in rest:
             a = rest.index("["); b = rest.index("](", a); c = rest.index(")", b)
             name, url = rest[a + 1:b], rest[b + 2:c]
             if url.startswith("http") and url not in seen:
-                seen.add(url); found.append({"name": name, "url": url})
+                seen[url] = len(found); found.append({"name": name, "url": url})
+            elif url in seen and len(name) > len(found[seen[url]]["name"]):
+                found[seen[url]]["name"] = name  # keep the full citation, not the short one of the intro
             rest = rest[c + 1:]
     return found
 

@@ -1,6 +1,6 @@
 ---
-title: "Automatic margin line detection on intraoral scans | Let It Flow"
-description: "What published studies say about automatic detection of the preparation margin, where it still fails, and how Let It Flow traces the subgingival margin for exocad."
+title: "Margin line detection on intraoral scans | Let It Flow"
+description: "How accurate is automatic margin line detection? What published studies measured, where it still fails, and how Let It Flow traces the margin."
 url: https://letitflow.tech/guides/margin-line-detection/
 language: en
 ---
@@ -11,23 +11,25 @@ language: en
 
 Updated 18 December 2026
 
-The preparation margin, also called the finish line or margin line, is where the crown will end on the tooth. On an intraoral scan the technician usually traces it by hand in the CAD software, one prepared tooth after another. Automatic detection has been studied for several years. The results are good enough to take seriously, and uneven enough that a technician still checks every line.
+Automatic detection of the preparation margin now works on most scans in published studies, though not on all of them. In a 2025 study, a 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases ([Alsheghri et al., 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)). Rounded, interrupted and subgingival margins remain the hard cases, which is why a technician still checks every line.
 
-## What the studies measured
+The preparation margin, also called the finish line or margin line, is where the crown ends on the tooth. On an intraoral scan the technician usually traces it by hand in the CAD software, one prepared tooth after another.
 
-The largest recent study trained a 3D deep learning model on 1,113 scans of prepared teeth, with margins drawn by dental technicians as the reference. On 78 test cases, the predicted line stayed within 200 µm of the technician’s line in 70 cases, and within 100 µm in 62 ([Alsheghri et al., Computers in Biology and Medicine, 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)).
+## How accurate is automatic margin detection?
 
-An earlier network labelled the points around the margin with an average accuracy of 97.43%. Its authors describe manual tracing as complicated and inefficient ([Zhang et al., International Journal for Numerical Methods in Biomedical Engineering, 2019](https://doi.org/10.1002/cnm.3241)).
+In the 2025 study, the model learned from 1,035 scans of prepared teeth and was tested on 78 others, with margins drawn by dental technicians as the reference. The predicted line stayed within 200 µm of the technician’s line in 70 of the 78 test cases, and within 100 µm in 62 ([Alsheghri et al., Computers in Biology and Medicine, 2025](https://doi.org/10.1016/j.compbiomed.2025.110960)).
 
-## Where automatic detection still fails
+An earlier network, published in 2019, labelled the points around the margin with an average accuracy of 97.43%. Its authors describe manual tracing as complicated and inefficient ([Zhang et al., International Journal for Numerical Methods in Biomedical Engineering, 2019](https://doi.org/10.1002/cnm.3241)).
 
-The automatic tools built into CAD software do less well on difficult edges. Over 150 registrations in exocad and R2CAD, the automatic method made larger errors than manual tracing when the edge of the preparation was rounded or obtuse ([Mai et al., Journal of Prosthodontic Research, 2023](https://doi.org/10.2186/jpr.JPR_D_21_00344)). Another study found that accuracy changes when the finish line is interrupted by a defect of 0.5 to 1.5 mm ([Park and Lee, International Journal of Computerized Dentistry, 2023](https://doi.org/10.3290/j.ijcd.b3840393)).
+## Where does automatic detection still fail?
 
-These are the cases every lab knows. The margin is rounded, interrupted, or hidden under gingiva, blood or saliva.
+The automatic tools built into CAD software do less well on difficult edges. In a laboratory study of 150 registrations on digital tooth models in exocad and R2CAD, the automatic method made larger errors than manual tracing when the edge of the preparation was rounded or obtuse ([Mai et al., Journal of Prosthodontic Research, 2023](https://doi.org/10.2186/jpr.JPR_D_21_00344)). In another laboratory study, on an extracted molar, accuracy changed when the finish line was interrupted by a defect of 0.5 to 1.5 mm ([Park and Lee, International Journal of Computerized Dentistry, 2023](https://doi.org/10.3290/j.ijcd.b3840393)).
 
-## What Let It Flow does
+On a scan sent by a practice, the same difficulty comes from a margin that is rounded, broken by a defect, or hidden under gingiva, blood or saliva.
 
-Let It Flow finds the margin on every prepared tooth of the intraoral scan, also when it lies under the gingiva. It moves aside the gingiva that covers the line, highlights the subgingival margin and traces it, with the insertion axis, to the settings of your lab. The case opens in exocad DentalCAD with the untouched original scan next to it, so the technician checks the line instead of drawing it.
+## What does Let It Flow do?
+
+Let It Flow finds the margin on every prepared tooth of the intraoral scan, also when it lies under the gingiva. It moves aside the gingiva that covers the line, highlights the subgingival margin and traces it, with the insertion axis, to the settings of your lab. The case opens in exocad DentalCAD next to the untouched original scan, where the technician checks the line and can correct it.
 
 This page quotes published studies only. Let It Flow’s own figures will be added once they are measured against margins traced by technicians.
 
@@ -35,11 +37,11 @@ This page quotes published studies only. Let It Flow’s own figures will be add
 
 ### Can AI detect the margin line on an intraoral scan?
 
-In published studies, yes. A 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases (Alsheghri et al., 2025). Rounded or interrupted edges remain harder, which is why the technician still checks each line.
+In published studies, yes, on most cases. A 3D deep learning model placed the margin within 200 µm of the technician’s line in 70 of 78 test cases (Alsheghri et al., 2025). Rounded or interrupted edges remain harder, which is why the technician still checks each line.
 
 ### Is the automatic margin tool of CAD software as accurate as tracing by hand?
 
-Not on every preparation. On rounded or obtuse edges, automatic registration in exocad and R2CAD made larger errors than manual tracing (Mai et al., 2023).
+Not on every preparation. In a laboratory study, automatic registration in exocad and R2CAD made larger errors than manual tracing on rounded or obtuse edges (Mai et al., 2023).
 
 ### Does Let It Flow work on subgingival margins?
 
