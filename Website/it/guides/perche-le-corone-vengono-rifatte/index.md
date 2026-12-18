@@ -137,8 +137,6 @@ Evidenziamo e tracciamo il margine sottogengivale su ogni caso e forniamo la sca
 - [Blatchford, Dental Economics, 2005](https://dentaleconomics.com/practice/practice-management-software/article/16395046/what-does-a-crown-cost)
 - [Glidewell, condizioni di garanzia](https://glidewelldental.com/policies-and-warranties)
 
-## Altre guide
-
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
 [Informativa sulla privacy](https://letitflow.tech/confidentialite.html) [Note legali](https://letitflow.tech/mentions-legales.html)

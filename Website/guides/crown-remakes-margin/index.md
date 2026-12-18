@@ -147,8 +147,6 @@ It highlights and traces the subgingival margin on every case and provides the o
 - [Pigliacelli, Dental Economics, 2015](https://www.dentaleconomics.com/science-tech/article/16391638/the-true-cost-of-doing-it-for-yourself)
 - [Glidewell, warranty terms](https://glidewelldental.com/policies-and-warranties)
 
-## Other guides
-
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
 [Privacy policy](https://letitflow.tech/confidentialite.html) [Legal notice](https://letitflow.tech/mentions-legales.html)

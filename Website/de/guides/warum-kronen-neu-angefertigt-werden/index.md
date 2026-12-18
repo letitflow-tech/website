@@ -139,8 +139,6 @@ Wir heben die subgingivale Grenze auf jedem Fall hervor, zeichnen sie nach und s
 - [Blatchford, Dental Economics, 2005](https://dentaleconomics.com/practice/practice-management-software/article/16395046/what-does-a-crown-cost)
 - [Glidewell, Garantiebedingungen](https://glidewelldental.com/policies-and-warranties)
 
-## Weitere Leitfäden
-
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
 [Datenschutz](https://letitflow.tech/confidentialite.html) [Impressum](https://letitflow.tech/mentions-legales.html)

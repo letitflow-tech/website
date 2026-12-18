@@ -137,8 +137,6 @@ Evidențiem și trasăm limita subgingivală pe fiecare caz și oferim scanarea 
 - [Blatchford, Dental Economics, 2005](https://dentaleconomics.com/practice/practice-management-software/article/16395046/what-does-a-crown-cost)
 - [Glidewell, condiții de garanție](https://glidewelldental.com/policies-and-warranties)
 
-## Alte ghiduri
-
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
 [Politica de confidențialitate](https://letitflow.tech/confidentialite.html) [Mențiuni legale](https://letitflow.tech/mentions-legales.html)

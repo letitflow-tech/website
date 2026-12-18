@@ -963,5 +963,16 @@ a.cite-link:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px;
   .guide-hero .gcmp { width: 125%; margin-left: -12.5%; }
   .guide-hero .gcmp-l { left: calc(10% + 10px); }
   .guide-hero .gcmp-r { right: calc(10% + 10px); }
+  /* the close-up: 1.3 times, centred on the premolar on the right, both tags stay in view */
+  .guide-stack .gfig-cmp { overflow: hidden; }
+  .guide-stack .gfig-cmp .gcmp { width: 130%; margin-left: -24%; }
+  .guide-stack .gfig-cmp .gcmp-l { left: calc(18.5% + 10px); }
+  .guide-stack .gfig-cmp .gcmp-r { right: calc(4.6% + 10px); }
   .guide-stack .guide-hero .gfig-src, .guide-stack .gfig-cmp .gfig-src { padding: 0 16px; }
 }
+
+/* Guide pages: the language picker is a <details>, one flag that opens the list */
+.glang summary { list-style: none; }
+.glang summary::-webkit-details-marker { display: none; }
+.glang[open] .lang-list { display: flex; }
+.glang .lang-list { min-width: 170px; }

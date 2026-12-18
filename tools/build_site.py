@@ -178,10 +178,23 @@ def inline_css(h):
                   lambda m: "<!--CSS-INLINE-START--><style>" + css + "</style><!--CSS-INLINE-END-->", h, flags=re.S)
 
 
+def card_langs(page):
+    """Give each publication card the guide's address in every language, so main.js can open it
+    in the language of the reader's device."""
+    import re
+    page = re.sub(r' data-langs=\'[^\']*\'', "", page)
+    for g in build_guides.GUIDES:
+        langs = json.dumps({l: build_guides.guide_path(g, l) for l in build_guides.glangs(g)}, separators=(",", ":"))
+        for l in build_guides.glangs(g):
+            page = page.replace(f'<a class="pub-card" href="{build_guides.guide_path(g, l)}">',
+                                f'<a class="pub-card" href="{build_guides.guide_path(g, l)}" data-langs=\'{langs}\'>')
+    return page
+
+
 def build():
     en_path = SITE / "index.html"
     en = inline_css(set_common(en_path.read_text(encoding="utf8"), "en"))
-    en_path.write_text(en, encoding="utf8", newline="\n")
+    en_path.write_text(card_langs(en), encoding="utf8", newline="\n")
     for lang in LANGS[1:]:
         page = localize_paths(set_common(en, lang), lang)
         if lang not in build_guides.ilangs():   # a language without guides links to the English ones
@@ -190,6 +203,7 @@ def build():
         for g in build_guides.GUIDES:   # the publication cards open the guide in the page's language when it exists
             if lang in g:
                 page = page.replace(f'href="{build_guides.guide_path(g, "en")}"', f'href="{build_guides.guide_path(g, lang)}"')
+        page = card_langs(page)
         if lang == "ro":  # its hero title has an ă: fetch the latin-ext font early on that page only
             lat = '<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin/>'
             assert page.count(lat) == 1

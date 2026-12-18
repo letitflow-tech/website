@@ -151,8 +151,6 @@ Il met en évidence et trace la limite sous-gingivale sur chaque cas et fournit 
 - [Glidewell, conditions de garantie](https://glidewelldental.com/policies-and-warranties)
 - [Assurance Maladie, tarifs 2026](https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/tarifs-conventionnels/tarifs)
 
-## Les autres guides
-
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
 [Politique de confidentialité](https://letitflow.tech/confidentialite.html) [Mentions légales](https://letitflow.tech/mentions-legales.html)

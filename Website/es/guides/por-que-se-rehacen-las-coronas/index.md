@@ -137,8 +137,6 @@ Nuestro servicio resalta y traza el margen subgingival en cada caso y proporcion
 - [Blatchford, Dental Economics, 2005](https://dentaleconomics.com/practice/practice-management-software/article/16395046/what-does-a-crown-cost)
 - [Glidewell, condiciones de garantía](https://glidewelldental.com/policies-and-warranties)
 
-## Otras guías
-
 Let It Flow Dental Tech SAS, Pamiers, France. [support@letitflow.tech](mailto:support@letitflow.tech)
 
 [Política de privacidad](https://letitflow.tech/confidentialite.html) [Aviso legal](https://letitflow.tech/mentions-legales.html)
