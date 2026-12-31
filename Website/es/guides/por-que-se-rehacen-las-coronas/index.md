@@ -1,5 +1,5 @@
 ---
-title: "¿Por qué se rehacen las coronas? | Let It Flow"
+title: "Coronas rehechas en laboratorio: tasa y causas | Let It Flow"
 description: "Alrededor de una de cada diez coronas vuelve al laboratorio, casi siempre porque su borde no cierra sobre el diente. Lo que muestran los estudios, de dónde viene el error y lo que cuesta."
 url: https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/
 language: es
@@ -9,7 +9,7 @@ language: es
 
 # ¿Por qué se rehacen las coronas?
 
-Actualizado el 18 de diciembre de 2026
+Actualizado el 31 de diciembre de 2026
 
 ![Render 3D de un caso real, el primer molar y el segundo premolar superiores izquierdos (dientes 26 y 25), cada uno cubierto por una corona blanca asentada sobre su diente tallado, en gris azulado. En el escaneo, la línea de terminación se colocó demasiado alta, de modo que cada corona termina antes del borde de la preparación. Entre el borde de la corona y el diente queda una franja abierta, marcada en rojo y señalada como «Espacio». El cepillo no llega allí, y es ahí donde se instalan la placa y la caries.](https://letitflow.tech/img/guides/couronne-ouverte.webp)
 

@@ -1,6 +1,6 @@
 ---
 title: "Leitfäden für Dentallabore, mit den Studien | Let It Flow"
-description: "Leitfäden für Dentallabore, jeder auf veröffentlichte Studien gestützt."
+description: "Leitfäden für Dentallabore auf Basis veröffentlichter Studien. Der erste: wie viele Kronen neu angefertigt werden, warum, und was das kostet."
 url: https://letitflow.tech/de/guides/
 language: de
 ---
@@ -9,7 +9,7 @@ language: de
 
 # Leitfäden für Dentallabore
 
-Jeder Leitfaden beantwortet eine Frage, die uns Labore stellen, mit der veröffentlichten Studie hinter jeder Zahl und dem Link dazu. Weitere Leitfäden gibt es auf Englisch.
+Jeder Leitfaden beantwortet eine Frage, die uns Labore stellen, mit der veröffentlichten Studie hinter jeder Zahl und dem Link dazu.
 
 ## [Warum werden Kronen neu angefertigt?](https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/)
 

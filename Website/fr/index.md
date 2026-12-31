@@ -143,7 +143,7 @@ Si vous souhaitez en parler avant le salon, [écrivez-nous](mailto:support@letit
 
 ## Lisez nos publications
 
-[Pourquoi les couronnes sont-elles refaites ? Une couronne sur vingt revient au laboratoire, le plus souvent parce que son bord ne ferme pas sur la dent. Ce que disent les études, et ce que cela coûte. Lire la suite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
+[Pourquoi les couronnes sont-elles refaites ? Entre 4 et 10 couronnes sur 100 reviennent au laboratoire, le plus souvent parce que leur bord ne ferme pas sur la dent. Ce que disent les études, et ce que cela coûte. Lire la suite](https://letitflow.tech/fr/guides/couronnes-refaites-limite/)
 
 ## Devenez laboratoire partenaire de développement
 

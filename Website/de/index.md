@@ -143,7 +143,7 @@ Wenn Sie schon vor der Messe mit uns sprechen möchten, [schreiben Sie uns](mail
 
 ## Lesen Sie unsere Beiträge
 
-[Warum werden Kronen neu angefertigt? Jede zwanzigste Krone geht zurück ins Labor, meist weil ihr Rand nicht auf dem Zahn schließt. Was die Studien zeigen und was es kostet. Weiterlesen](https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/)
+[Warum werden Kronen neu angefertigt? Zwischen 4 und 10 von 100 Kronen gehen zurück ins Labor, meist weil ihr Rand nicht auf dem Zahn schließt. Was die Studien zeigen und was es kostet. Weiterlesen](https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/)
 
 ## Werden Sie Partnerlabor in der Entwicklung
 

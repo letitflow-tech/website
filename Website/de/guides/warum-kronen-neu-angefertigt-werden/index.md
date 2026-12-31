@@ -1,5 +1,5 @@
 ---
-title: "Warum werden Kronen neu angefertigt? | Let It Flow"
+title: "Neuanfertigung von Kronen: Quote und Gründe | Let It Flow"
 description: "Etwa jede zehnte Krone geht zurück ins Labor, meist weil ihr Rand nicht auf dem Zahn schließt. Was die Studien zeigen, woher der Fehler kommt und was er kostet."
 url: https://letitflow.tech/de/guides/warum-kronen-neu-angefertigt-werden/
 language: de
@@ -9,7 +9,7 @@ language: de
 
 # Warum werden Kronen neu angefertigt?
 
-Aktualisiert am 18. Dezember 2026
+Aktualisiert am 31. Dezember 2026
 
 ![3D-Darstellung eines echten Falls, der erste Molar und der zweite Prämolar oben links (Zähne 26 und 25), jeder mit einer weißen Krone auf seinem beschliffenen Zahn, in Blaugrau dargestellt. Auf dem Scan wurde die Präparationsgrenze zu hoch gesetzt, sodass jede Krone vor dem Rand der Präparation endet. Zwischen Kronenrand und Zahn bleibt ein offener Streifen, rot markiert und mit „Spalt“ beschriftet. Keine Zahnbürste erreicht ihn, und genau dort setzen sich Plaque und Karies fest.](https://letitflow.tech/img/guides/couronne-ouverte.webp)
 

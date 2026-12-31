@@ -1,5 +1,5 @@
 ---
-title: "Why are crowns remade? | Let It Flow"
+title: "Crown remakes in dental labs: rate and reasons | Let It Flow"
 description: "About one crown in ten goes back to the lab, most often because its margin does not close on the tooth. What the studies show, where the error comes from, and what it costs."
 url: https://letitflow.tech/guides/crown-remakes-margin/
 language: en
@@ -9,7 +9,7 @@ language: en
 
 # Why are crowns remade?
 
-Updated 18 December 2026
+Updated 31 December 2026
 
 ![3D render of a real case, the upper left first molar and second premolar, each covered by a white crown seated on its prepared tooth, shown in blue grey. On the scan, the margin was placed too high, so each crown stops short of the edge of the preparation. Between the edge of the crown and the tooth an open band remains, marked in red and labelled “Gap”. A toothbrush cannot reach it, and this is where plaque and decay settle.](https://letitflow.tech/img/guides/couronne-ouverte.webp)
 

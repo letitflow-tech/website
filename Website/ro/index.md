@@ -143,7 +143,7 @@ Dacă doriți să discutăm înainte de târg, [scrieți-ne](mailto:support@leti
 
 ## Citiți publicațiile noastre
 
-[De ce se refac coroanele? Una din douăzeci de coroane se întoarce în laborator, de cele mai multe ori pentru că marginea ei nu se închide pe dinte. Ce arată studiile și cât costă. Citiți mai mult](https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/)
+[De ce se refac coroanele? Între 4 și 10 coroane din 100 se întorc în laborator, de cele mai multe ori pentru că marginea lor nu se închide pe dinte. Ce arată studiile și cât costă. Citiți mai mult](https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/)
 
 ## Deveniți laborator partener de dezvoltare
 

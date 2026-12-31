@@ -1,5 +1,5 @@
 ---
-title: "De ce se refac coroanele? | Let It Flow"
+title: "Coroane refăcute în laborator: rată și cauze | Let It Flow"
 description: "Aproximativ una din zece coroane se întoarce în laborator, de cele mai multe ori pentru că marginea ei nu se închide pe dinte. Ce arată studiile, de unde vine eroarea și cât costă."
 url: https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/
 language: ro
@@ -9,7 +9,7 @@ language: ro
 
 # De ce se refac coroanele?
 
-Actualizat la 18 decembrie 2026
+Actualizat la 31 decembrie 2026
 
 ![Randare 3D a unui caz real, primul molar și al doilea premolar superior stâng (dinții 26 și 25), fiecare acoperit de o coroană albă așezată pe dintele său șlefuit, în gri albăstrui. Pe scanare, limita a fost plasată prea sus, astfel încât fiecare coroană se oprește înainte de marginea preparației. Între marginea coroanei și dinte rămâne o bandă deschisă, marcată cu roșu și numită „Spațiu”. Periuța nu ajunge acolo, iar acolo se instalează placa bacteriană și caria.](https://letitflow.tech/img/guides/couronne-ouverte.webp)
 
