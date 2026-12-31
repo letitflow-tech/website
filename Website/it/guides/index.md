@@ -1,6 +1,6 @@
 ---
 title: "Guide per laboratori odontotecnici, con gli studi | Let It Flow"
-description: "Guide per laboratori odontotecnici, ognuna basata su studi pubblicati."
+description: "Guide per laboratori odontotecnici basate su studi pubblicati. La prima: quante corone vengono rifatte, perché e quanto costa."
 url: https://letitflow.tech/it/guides/
 language: it
 ---
@@ -9,7 +9,7 @@ language: it
 
 # Guide per laboratori odontotecnici
 
-Ogni guida risponde a una domanda che ci fanno i laboratori, con lo studio pubblicato dietro ogni cifra e il suo link. Altre guide sono disponibili in inglese.
+Ogni guida risponde a una domanda che ci fanno i laboratori, con lo studio pubblicato dietro ogni cifra e il suo link.
 
 ## [Perché le corone vengono rifatte?](https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/)
 

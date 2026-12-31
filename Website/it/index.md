@@ -143,7 +143,7 @@ Se desiderate parlarne prima della fiera, [scriveteci](mailto:support@letitflow.
 
 ## Leggete le nostre pubblicazioni
 
-[Perché le corone vengono rifatte? Una corona su venti torna al laboratorio, il più delle volte perché il suo margine non chiude sul dente. Cosa mostrano gli studi e quanto costa. Continua a leggere](https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/)
+[Perché le corone vengono rifatte? Tra 4 e 10 corone su 100 tornano al laboratorio, il più delle volte perché il loro margine non chiude sul dente. Cosa mostrano gli studi e quanto costa. Continua a leggere](https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/)
 
 ## Diventate laboratorio partner nello sviluppo
 

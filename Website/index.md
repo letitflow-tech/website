@@ -143,7 +143,7 @@ If you would like to talk before the fair, [write to us](mailto:support@letitflo
 
 ## Read our publications
 
-[Why are crowns remade? One crown in twenty goes back to the lab, most often because its margin does not close on the tooth. What the studies show, and what it costs. Read more](https://letitflow.tech/guides/crown-remakes-margin/)
+[Why are crowns remade? Between 4 and 10 crowns in 100 go back to the lab, most often because the margin does not close on the tooth. What the studies show, and what it costs. Read more](https://letitflow.tech/guides/crown-remakes-margin/)
 
 ## Become a development partner lab
 

@@ -1,6 +1,6 @@
 ---
 title: "Guías para laboratorios dentales, con los estudios | Let It Flow"
-description: "Guías para laboratorios dentales, cada una basada en estudios publicados."
+description: "Guías para laboratorios dentales basadas en estudios publicados. La primera: cuántas coronas se rehacen, por qué y cuánto cuesta."
 url: https://letitflow.tech/es/guides/
 language: es
 ---
@@ -9,7 +9,7 @@ language: es
 
 # Guías para laboratorios dentales
 
-Cada guía responde a una pregunta que nos hacen los laboratorios, con el estudio publicado detrás de cada cifra y su enlace. Hay más guías en inglés.
+Cada guía responde a una pregunta que nos hacen los laboratorios, con el estudio publicado detrás de cada cifra y su enlace.
 
 ## [¿Por qué se rehacen las coronas?](https://letitflow.tech/es/guides/por-que-se-rehacen-las-coronas/)
 

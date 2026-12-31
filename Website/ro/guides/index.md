@@ -1,6 +1,6 @@
 ---
 title: "Ghiduri pentru laboratoarele de tehnică dentară, cu studiile | Let It Flow"
-description: "Ghiduri pentru laboratoarele de tehnică dentară, fiecare bazat pe studii publicate."
+description: "Ghiduri pentru laboratoarele de tehnică dentară, bazate pe studii publicate. Primul: câte coroane se refac, de ce și cât costă."
 url: https://letitflow.tech/ro/guides/
 language: ro
 ---
@@ -9,7 +9,7 @@ language: ro
 
 # Ghiduri pentru laboratoarele de tehnică dentară
 
-Fiecare ghid răspunde unei întrebări pe care ne-o pun laboratoarele, cu studiul publicat din spatele fiecărei cifre și linkul său. Mai multe ghiduri sunt disponibile în engleză.
+Fiecare ghid răspunde unei întrebări pe care ne-o pun laboratoarele, cu studiul publicat din spatele fiecărei cifre și linkul său.
 
 ## [De ce se refac coroanele?](https://letitflow.tech/ro/guides/de-ce-se-refac-coroanele/)
 

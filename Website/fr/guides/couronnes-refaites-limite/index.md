@@ -1,5 +1,5 @@
 ---
-title: "Pourquoi les couronnes sont-elles refaites ? | Let It Flow"
+title: "Couronnes refaites au laboratoire : taux et causes | Let It Flow"
 description: "Environ une couronne sur dix revient au laboratoire, le plus souvent parce que son bord ne ferme pas sur la dent. Ce que montrent les grandes études, d’où vient l’erreur, et ce qu’elle coûte."
 url: https://letitflow.tech/fr/guides/couronnes-refaites-limite/
 language: fr
@@ -9,7 +9,7 @@ language: fr
 
 # Pourquoi les couronnes sont-elles refaites ?
 
-Mis à jour le 18 décembre 2026
+Mis à jour le 31 décembre 2026
 
 ![Rendu 3D d’un cas réel, la première molaire et la deuxième prémolaire du haut à gauche (dents 26 et 25), chacune couverte d’une couronne blanche posée sur sa dent taillée, en gris bleu. Sur le scan, la limite a été placée trop haut, si bien que chaque couronne s’arrête avant le bord de la préparation. Entre le bord de la couronne et la dent reste une bande ouverte, marquée en rouge et signalée « Espace ». La brosse à dents n’y entre pas, et c’est là que s’installent la plaque et la carie.](https://letitflow.tech/img/guides/couronne-ouverte.webp)
 

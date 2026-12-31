@@ -1,6 +1,6 @@
 ---
 title: "Guides for dental labs, with the studies | Let It Flow"
-description: "Six guides for dental labs on the margin line, subgingival margins, remakes, dies, the cement gap and scanners for exocad, each built on published studies."
+description: "Guides for dental labs built on published studies. First one online: how many crowns are remade, why, and what a remake costs."
 url: https://letitflow.tech/guides/
 language: en
 ---

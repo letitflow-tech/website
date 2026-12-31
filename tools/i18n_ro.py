@@ -93,7 +93,7 @@ RO = {
     'pub-good':             'Bine adaptată',
     'pub-gap':              'Spațiu',
     'pub-sealed':           'Etanșă',
-    'pub-remakes-desc':     'Una din douăzeci de coroane se întoarce în laborator, de cele mai multe ori pentru că marginea ei nu se închide pe dinte. Ce arată studiile și cât costă.',
+    'pub-remakes-desc':     'Între 4 și 10 coroane din 100 se întorc în laborator, de cele mai multe ori pentru că marginea lor nu se închide pe dinte. Ce arată studiile și cât costă.',
     'pubs-more':            'Citiți mai mult',
     'beta-text':           'Vă primim o jumătate de oră la standul nostru pentru a discuta despre laboratorul dumneavoastră și despre o posibilă colaborare.',
     'cd-label':            'IDS începe peste',

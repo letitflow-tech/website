@@ -1,5 +1,5 @@
 ---
-title: "Perché le corone vengono rifatte? | Let It Flow"
+title: "Corone rifatte in laboratorio: tasso e cause | Let It Flow"
 description: "Circa una corona su dieci torna al laboratorio, il più delle volte perché il suo margine non chiude sul dente. Cosa mostrano gli studi, da dove viene l’errore e quanto costa."
 url: https://letitflow.tech/it/guides/perche-le-corone-vengono-rifatte/
 language: it
@@ -9,7 +9,7 @@ language: it
 
 # Perché le corone vengono rifatte?
 
-Aggiornato il 18 dicembre 2026
+Aggiornato il 31 dicembre 2026
 
 ![Rendering 3D di un caso reale, il primo molare e il secondo premolare superiori sinistri (denti 26 e 25), ciascuno coperto da una corona bianca appoggiata sul suo dente preparato, in grigio azzurro. Sulla scansione il margine è stato posto troppo in alto, così ogni corona si ferma prima del bordo della preparazione. Tra il bordo della corona e il dente resta una fascia aperta, segnata in rosso e indicata come «Spazio». Lo spazzolino non ci arriva, ed è lì che si depositano la placca e la carie.](https://letitflow.tech/img/guides/couronne-ouverte.webp)
 

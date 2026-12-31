@@ -1,6 +1,6 @@
 ---
 title: "Guides pour laboratoires de prothèse | Let It Flow"
-description: "Six guides sur la limite, la limite sous-gingivale, les couronnes refaites, les moignons, l’espace ciment et les scanners pour exocad, avec leurs études."
+description: "Des guides pour les laboratoires de prothèse, fondés sur des études publiées. Le premier : combien de couronnes sont refaites, pourquoi, et à quel coût."
 url: https://letitflow.tech/fr/guides/
 language: fr
 ---
